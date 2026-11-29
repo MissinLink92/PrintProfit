@@ -84534,6 +84534,160 @@
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
       "expectedVariantTitle": "Red / Red / Blue",
       "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
+    },
+    "candidate-16b4798db0462b7e6b8e": {
+      "priceUrl": "https://uk.store.sunlu.com/products/silk-v2-filament-1kg-higher-shine-stronger-layer-bonding",
+      "variantId": 68258287419711,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/17957519969952.png?v=1795765307",
+      "expectedProductTitle": "[New Arrival] SILK 2.0 Filament 1KG, High Gloss Shiny Silk 3D Printer Filament",
+      "expectedVariantTitle": "SILK 2.0 / Christmas Colour Palette（5 colours*1kg)"
+    },
+    "candidate-afec0b74feb11deb98bd": {
+      "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
+      "variantId": 68234278928703,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Cream_Yellow.jpg?v=1795660410",
+      "expectedProductTitle": "PETG 3D Printer Filament 1KG",
+      "expectedVariantTitle": "PETG / PETG Pastel / Cream Yellow"
+    },
+    "candidate-05eb8e705093791442e9": {
+      "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
+      "variantId": 68234339647807,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Nude_Pink.jpg?v=1795660410",
+      "expectedProductTitle": "PETG 3D Printer Filament 1KG",
+      "expectedVariantTitle": "PETG / PETG Pastel / Nude Pink"
+    },
+    "candidate-bd14067f64a03e346b99": {
+      "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
+      "variantId": 68234370711871,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Peach_Pink.jpg?v=1795660410",
+      "expectedProductTitle": "PETG 3D Printer Filament 1KG",
+      "expectedVariantTitle": "PETG / PETG Pastel / Peach Pink"
+    },
+    "candidate-ef0670e161f07e0c1a00": {
+      "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
+      "variantId": 68234437263679,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Lilac.jpg?v=1795660410",
+      "expectedProductTitle": "PETG 3D Printer Filament 1KG",
+      "expectedVariantTitle": "PETG / PETG Pastel / Lilac"
+    },
+    "candidate-04c1c9846e9f00d8d00e": {
+      "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
+      "variantId": 68234719199551,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Pastel_Blue.jpg?v=1795660409",
+      "expectedProductTitle": "PETG 3D Printer Filament 1KG",
+      "expectedVariantTitle": "PETG / PETG Pastel / Pastel Blue"
+    },
+    "candidate-f7a5d1137081b29146ae": {
+      "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
+      "variantId": 68235100160319,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Pistachio_Green.jpg?v=1795660410",
+      "expectedProductTitle": "PETG 3D Printer Filament 1KG",
+      "expectedVariantTitle": "PETG / PETG Pastel / Pistachio Green"
+    },
+    "candidate-e5e36c392fe1d54e6654": {
+      "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
+      "variantId": 68235132010815,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/sage_green.jpg?v=1795665077",
+      "expectedProductTitle": "PETG 3D Printer Filament 1KG",
+      "expectedVariantTitle": "PETG / PETG Pastel / Sage Green"
+    },
+    "candidate-bb855bb30a500fd374f7": {
+      "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
+      "variantId": 68235282022719,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Earth_Green.jpg?v=1795660410",
+      "expectedProductTitle": "PETG 3D Printer Filament 1KG",
+      "expectedVariantTitle": "PETG / PETG Vibrant / Earth Green"
+    },
+    "candidate-0eb141ce915736257c43": {
+      "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
+      "variantId": 68235293098303,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Plum_purple.jpg?v=1795660410",
+      "expectedProductTitle": "PETG 3D Printer Filament 1KG",
+      "expectedVariantTitle": "PETG / PETG Vibrant / Plum Purple"
+    },
+    "candidate-d25f4a5c2d3bd1bf6d7e": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961372953,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "White / Carbon Fiber Purple"
+    },
+    "candidate-2cb1fcef4d4a67400478": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
+      "variantId": 68742775013657,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
+      "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
+      "expectedVariantTitle": "Red / Red / Red"
+    },
+    "candidate-8e923931c2c44d27b252": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961405721,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "White / Carbon Fiber Brown"
+    },
+    "candidate-7ae6115bffe94f934be2": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
+      "variantId": 68742775046425,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
+      "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
+      "expectedVariantTitle": "Red / Red / Orange"
+    },
+    "candidate-e034af3333c6338b41de": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52480478544153,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Black / Carbon Fiber Black"
+    },
+    "candidate-59d0f596c16921f239cf": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
+      "variantId": 68742775111961,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
+      "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
+      "expectedVariantTitle": "Red / Red / Space Grey"
+    },
+    "candidate-45ea1bcc7ea16741f397": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961438489,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Black / Carbon Fiber Grey"
+    },
+    "candidate-ddc7df72ce3bfa783485": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
+      "variantId": 68742775144729,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
+      "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
+      "expectedVariantTitle": "Red / Red / Sea Green"
+    },
+    "candidate-d0ef92095e08ac8706ae": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961471257,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Black / Carbon Fiber Red"
+    },
+    "candidate-34cdd2fff54fe9927c54": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
+      "variantId": 52974455554329,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
+      "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
+      "expectedVariantTitle": "Brown / Black / Black"
+    },
+    "candidate-49e7dde0d3adb0f9d989": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961504025,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Black / Carbon Fiber Blue"
+    },
+    "candidate-13b9516f2745a4ef89ec": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
+      "variantId": 52974455587097,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
+      "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
+      "expectedVariantTitle": "Brown / Black / White"
     }
   },
   "approvedProductDetails": {},

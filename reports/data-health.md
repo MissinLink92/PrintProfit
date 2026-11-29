@@ -1,6 +1,6 @@
 # PrintProfit data health
 
-2026-11-28T06:35:04.226136+00:00
+2026-11-29T05:44:53.055290+00:00
 
 ## Attention needed
 - inpost: failed; last verified 2026-10-29
@@ -42,7 +42,7 @@
 | 3DGBIRE | 630 | 627 |
 | Bambu Lab UK | 234 | 234 |
 | Creality UK | 12 | 6 |
-| ELEGOO UK | 2739 | 2631 |
+| ELEGOO UK | 2751 | 2643 |
 | Amazon UK | 0 | 0 |
 | Prusa Research | 0 | 0 |
 | Subliblanks | 6 | 6 |
@@ -55,7 +55,7 @@
 | Flashforge UK | 27 | 21 |
 | Sovol UK | 20 | 20 |
 | Snapmaker UK | 1 | 0 |
-| SUNLU UK | 1763 | 371 |
+| SUNLU UK | 1773 | 381 |
 | Polymaker UK | 0 | 0 |
 | eSUN UK | 0 | 0 |
 | 3DQF UK | 0 | 0 |

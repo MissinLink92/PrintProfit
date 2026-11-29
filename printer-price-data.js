@@ -1590,5 +1590,17 @@ window.PRINTPROFIT_PRINTER_PRICES={
   "Centauri 2 Combo: Precision Study Tools Bundle — Red / Red / Black": 313.96,
   "Centauri 2 Combo: Precision Study Tools Bundle — Red / Red / White": 313.96,
   "Centauri 2 Combo: Precision Study Tools Bundle — Red / Red / Grey": 313.96,
-  "Centauri 2 Combo: Precision Study Tools Bundle — Red / Red / Blue": 313.96
+  "Centauri 2 Combo: Precision Study Tools Bundle — Red / Red / Blue": 313.96,
+  "Centauri Carbon 2 All-in-One Bundle — White / Carbon Fiber Purple": 397.92,
+  "Centauri 2 Combo: Precision Study Tools Bundle — Red / Red / Red": 313.96,
+  "Centauri Carbon 2 All-in-One Bundle — White / Carbon Fiber Brown": 397.92,
+  "Centauri 2 Combo: Precision Study Tools Bundle — Red / Red / Orange": 313.96,
+  "Centauri Carbon 2 All-in-One Bundle — Black / Carbon Fiber Black": 397.92,
+  "Centauri 2 Combo: Precision Study Tools Bundle — Red / Red / Space Grey": 313.96,
+  "Centauri Carbon 2 All-in-One Bundle — Black / Carbon Fiber Grey": 397.92,
+  "Centauri 2 Combo: Precision Study Tools Bundle — Red / Red / Sea Green": 313.96,
+  "Centauri Carbon 2 All-in-One Bundle — Black / Carbon Fiber Red": 397.92,
+  "Centauri 2 Combo: Precision Study Tools Bundle — Brown / Black / Black": 313.96,
+  "Centauri Carbon 2 All-in-One Bundle — Black / Carbon Fiber Blue": 397.92,
+  "Centauri 2 Combo: Precision Study Tools Bundle — Brown / Black / White": 313.96
 };
