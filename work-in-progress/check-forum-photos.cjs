@@ -13,6 +13,7 @@ await assertFails(uploadBytes(ref(a.storage(),path),new Uint8Array(2097153),jpeg
 await assertSucceeds(uploadBytes(ref(a.storage(),path),bytes,jpeg));
 await assertFails(uploadBytes(ref(a.storage(),path),bytes,jpeg));
 await assertSucceeds(getBytes(ref(guest.storage(),path)));
+const objectRef=ref(a.storage(),path);const response=await fetch('http://'+process.env.FIREBASE_STORAGE_EMULATOR_HOST+'/v0/b/'+objectRef.bucket+'/o/'+encodeURIComponent(path)+'?alt=media');if(response.status!==200)throw Error('Public browser image request returned '+response.status);
 await assertFails(uploadBytes(ref(b.storage(),'forum/t1/replies/not-r1/bob/photo.jpg'),bytes,jpeg));
 await assertSucceeds(uploadBytes(ref(b.storage(),replypath),bytes,jpeg));
 await env.withSecurityRulesDisabled(async ctx=>{await updateDoc(doc(ctx.firestore(),'forumTopics','t1'),{removed:true})});
