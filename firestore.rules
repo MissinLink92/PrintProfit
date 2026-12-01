@@ -258,7 +258,7 @@ match /forumTopics/{topicId} {
   allow update: if forumVerified() && (resource.data.authorId == request.auth.uid || forumModerator()) && !resource.data.removed
     && topicValid(request.resource.data) && stable() && request.resource.data.updatedAt == request.time
     && request.resource.data.category == resource.data.category && request.resource.data.removed == true;
-  allow delete: if false;
+  allow delete: if forumModerator();
   match /replies/{replyId} {
     function parent() { return /databases/$(database)/documents/forumTopics/$(topicId); }
     allow get: if exists(parent());
@@ -269,7 +269,7 @@ match /forumTopics/{topicId} {
       && request.resource.data.removed == false && posted('forumTopics/' + topicId + '/replies/' + replyId);
     allow update: if forumVerified() && (resource.data.authorId == request.auth.uid || forumModerator()) && !resource.data.removed
       && replyValid(request.resource.data) && stable() && request.resource.data.updatedAt == request.time && request.resource.data.removed == true;
-    allow delete: if false;
+    allow delete: if forumModerator();
   }
 }
 // Moderator grants can only be managed by trusted administrators in Firebase.

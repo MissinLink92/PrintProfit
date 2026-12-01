@@ -39,6 +39,12 @@ async function main(){
  await assertSucceeds(deleteDoc(doc(alice,'forumReports','r1')));
  await assertSucceeds(updateDoc(doc(alice,'forumTopics','topic1'),{title:'[Removed topic]',body:'',removed:true,updatedAt:serverTimestamp()}));
  await assertFails(getDoc(doc(guest,'users','alice','projects','one')));
+ await env.withSecurityRulesDisabled(async context=>{await setDoc(doc(context.firestore(),'forumTopics','delete-test'),{title:'Test',body:'Test discussion',removed:false,authorId:'bob'});await setDoc(doc(context.firestore(),'forumTopics','delete-test','replies','r1'),{body:'reply',authorId:'bob',removed:false})});
+ await assertFails(deleteDoc(doc(bob,'forumTopics','delete-test')));
+ await assertFails(deleteDoc(doc(bob,'forumTopics','delete-test','replies','r1')));
+ await assertSucceeds(deleteDoc(doc(alice,'forumTopics','delete-test','replies','r1')));
+ await assertSucceeds(deleteDoc(doc(alice,'forumTopics','delete-test')));
+ await assertFails(getDocs(query(collection(guest,'forumTopics','delete-test','replies'),limit(30))));
  console.log('PASS Firestore rules: guest reads, verification, ownership, cooldown, replies, private reports and moderator access');
  }finally{await env.cleanup()}
 }
