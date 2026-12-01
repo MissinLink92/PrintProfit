@@ -3,6 +3,7 @@
 // Replies: body, authorId, authorName, createdAt, updatedAt, removed.
 // forumPosting/{uid}: lastAt and target; guards atomic writes against rapid posting.
 function forumVerified() { return request.auth != null && request.auth.token.email_verified == true; }
+function forumModerator() { return forumVerified() && exists(/databases/$(database)/documents/forumModerators/$(request.auth.uid)); }
 function textIn(s, lo, hi) { return s is string && s.size() >= lo && s.size() <= hi; }
 function posted(target) {
   let p = /databases/$(database)/documents/forumPosting/$(request.auth.uid);
@@ -43,7 +44,7 @@ match /forumTopics/{topicId} {
   allow create: if forumVerified() && topicValid(request.resource.data) && request.resource.data.authorId == request.auth.uid
     && request.resource.data.createdAt == request.time && request.resource.data.updatedAt == request.time
     && request.resource.data.removed == false && posted('forumTopics/' + topicId);
-  allow update: if forumVerified() && resource.data.authorId == request.auth.uid && !resource.data.removed
+  allow update: if forumVerified() && (resource.data.authorId == request.auth.uid || forumModerator()) && !resource.data.removed
     && topicValid(request.resource.data) && stable() && request.resource.data.updatedAt == request.time
     && request.resource.data.category == resource.data.category && request.resource.data.removed == true;
   allow delete: if false;
@@ -55,8 +56,29 @@ match /forumTopics/{topicId} {
       && replyValid(request.resource.data) && request.resource.data.authorId == request.auth.uid
       && request.resource.data.createdAt == request.time && request.resource.data.updatedAt == request.time
       && request.resource.data.removed == false && posted('forumTopics/' + topicId + '/replies/' + replyId);
-    allow update: if forumVerified() && resource.data.authorId == request.auth.uid && !resource.data.removed
+    allow update: if forumVerified() && (resource.data.authorId == request.auth.uid || forumModerator()) && !resource.data.removed
       && replyValid(request.resource.data) && stable() && request.resource.data.updatedAt == request.time && request.resource.data.removed == true;
     allow delete: if false;
   }
+}
+// Moderator grants can only be managed by trusted administrators in Firebase.
+match /forumModerators/{uid} {
+  allow get: if forumVerified() && request.auth.uid == uid;
+  allow list, write: if false;
+}
+match /forumReports/{reportId} {
+  function reportValid(d) {
+    return d.keys().hasAll(['topicId','replyId','reason','reporterId','createdAt'])
+      && d.keys().hasOnly(['topicId','replyId','reason','reporterId','createdAt'])
+      && textIn(d.topicId,1,128) && textIn(d.replyId,0,128)
+      && textIn(d.reason,10,1000) && textIn(d.reporterId,1,128) && d.createdAt == request.time;
+  }
+  allow get: if forumModerator() || (forumVerified() && resource.data.reporterId == request.auth.uid);
+  allow list: if forumModerator() && request.query.limit != null && request.query.limit <= 50;
+  allow create: if forumVerified() && reportValid(request.resource.data)
+    && request.resource.data.reporterId == request.auth.uid
+    && exists(/databases/$(database)/documents/forumTopics/$(request.resource.data.topicId))
+    && posted('forumReports/' + reportId);
+  allow update: if false;
+  allow delete: if forumModerator();
 }
