@@ -232,14 +232,14 @@ function stable() {
 }
 function topicValid(d) {
   return d.keys().hasAll(['title','category','body','authorId','authorName','createdAt','updatedAt','removed'])
-    && d.keys().hasOnly(['title','category','body','authorId','authorName','createdAt','updatedAt','removed'])
+    && d.keys().hasOnly(['title','category','body','authorId','authorName','createdAt','updatedAt','removed','imagePath'])
     && identity(d) && d.category in ['Help & troubleshooting','Tips & tricks','Printers & materials','Show your prints','PrintProfit suggestions']
     && textIn(d.title,5,120) && textIn(d.body,0,5000)
     && (d.removed ? d.title == '[Removed topic]' && d.body == '' : d.body.size() >= 10);
 }
 function replyValid(d) {
   return d.keys().hasAll(['body','authorId','authorName','createdAt','updatedAt','removed'])
-    && d.keys().hasOnly(['body','authorId','authorName','createdAt','updatedAt','removed'])
+    && d.keys().hasOnly(['body','authorId','authorName','createdAt','updatedAt','removed','imagePath'])
     && identity(d) && textIn(d.body,0,5000) && (d.removed ? d.body == '' : d.body.size() >= 2);
 }
 match /forumPosting/{uid} {
@@ -254,10 +254,10 @@ match /forumTopics/{topicId} {
   allow list: if request.query.limit != null && request.query.limit <= 50;
   allow create: if forumVerified() && topicValid(request.resource.data) && request.resource.data.authorId == request.auth.uid
     && request.resource.data.createdAt == request.time && request.resource.data.updatedAt == request.time
-    && request.resource.data.removed == false && posted('forumTopics/' + topicId);
+    && request.resource.data.removed == false && (!('imagePath' in request.resource.data) || request.resource.data.imagePath == 'forum/' + topicId + '/topic/' + request.auth.uid + '/photo.jpg') && posted('forumTopics/' + topicId);
   allow update: if forumVerified() && (resource.data.authorId == request.auth.uid || forumModerator()) && !resource.data.removed
     && topicValid(request.resource.data) && stable() && request.resource.data.updatedAt == request.time
-    && request.resource.data.category == resource.data.category && request.resource.data.removed == true;
+    && request.resource.data.category == resource.data.category && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['title','body','removed','updatedAt']) && request.resource.data.removed == true;
   allow delete: if false;
   match /replies/{replyId} {
     function parent() { return /databases/$(database)/documents/forumTopics/$(topicId); }
@@ -266,9 +266,9 @@ match /forumTopics/{topicId} {
     allow create: if forumVerified() && exists(parent()) && get(parent()).data.removed == false
       && replyValid(request.resource.data) && request.resource.data.authorId == request.auth.uid
       && request.resource.data.createdAt == request.time && request.resource.data.updatedAt == request.time
-      && request.resource.data.removed == false && posted('forumTopics/' + topicId + '/replies/' + replyId);
+      && request.resource.data.removed == false && (!('imagePath' in request.resource.data) || request.resource.data.imagePath == 'forum/' + topicId + '/replies/' + replyId + '/' + request.auth.uid + '/photo.jpg') && posted('forumTopics/' + topicId + '/replies/' + replyId);
     allow update: if forumVerified() && (resource.data.authorId == request.auth.uid || forumModerator()) && !resource.data.removed
-      && replyValid(request.resource.data) && stable() && request.resource.data.updatedAt == request.time && request.resource.data.removed == true;
+      && replyValid(request.resource.data) && stable() && request.resource.data.updatedAt == request.time && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['body','removed','updatedAt']) && request.resource.data.removed == true;
     allow delete: if false;
   }
 }
