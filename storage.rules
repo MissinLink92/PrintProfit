@@ -8,7 +8,7 @@ service firebase.storage {
    function record(){return firestore.get(/databases/(default)/documents/forumTopics/$(topicId)).data;}
    function referenced(){return record().removed == false && record().authorId == uid && record().imagePath == 'forum/' + topicId + '/topic/' + uid + '/photo.jpg';}
    allow read: if referenced();
-   allow create: if verified() && request.auth.uid == uid && permittedImage() && referenced();
+   allow create: if resource == null && verified() && request.auth.uid == uid && permittedImage() && referenced();
    allow update: if false;
    allow delete: if verified() && (request.auth.uid == uid || moderator());
   }
@@ -17,7 +17,7 @@ service firebase.storage {
    function parent(){return firestore.get(/databases/(default)/documents/forumTopics/$(topicId)).data;}
    function referenced(){return record().removed == false && record().authorId == uid && record().imagePath == 'forum/' + topicId + '/replies/' + replyId + '/' + uid + '/photo.jpg' && parent().removed == false;}
    allow read: if referenced();
-   allow create: if verified() && request.auth.uid == uid && permittedImage() && referenced();
+   allow create: if resource == null && verified() && request.auth.uid == uid && permittedImage() && referenced();
    allow update: if false;
    allow delete: if verified() && (request.auth.uid == uid || moderator());
   }
