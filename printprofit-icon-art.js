@@ -14,7 +14,7 @@ style.textContent=[
 '#ppVisualMaster .pvm-nav button{gap:7px!important}',
 '#ppVisualMaster .pvm-nav .pvm-icon{display:block!important;width:34px!important;height:34px!important;min-width:34px!important;flex:0 0 34px!important;border-radius:10px!important;overflow:hidden!important}',
 '#ppVisualMaster .pvm-nav .pvm-icon svg{display:none!important}',
-'#ppVisualMaster .pvm-nav [data-a="forum"] .pvm-icon svg{display:block!important;width:100%!important;height:100%!important}',
+'#ppVisualMaster .pvm-nav [data-a="forum"] .pvm-icon svg,#ppVisualMaster .pvm-nav [data-a="account"] .pvm-icon svg{display:block!important;width:100%!important;height:100%!important}',
 '#resultTabs .pp-reference-tab-icon{display:inline-block!important;width:22px!important;height:22px!important;min-width:22px!important;margin-right:7px!important;vertical-align:middle!important;overflow:hidden!important}',
 '#resultTabs .pp-reference-tab-icon svg{display:block!important;width:100%!important;height:100%!important;fill:none!important;stroke:currentColor!important;stroke-width:2.4!important;stroke-linecap:round!important;stroke-linejoin:round!important}',
 '#calc>.pp-reference-calc-button-icon{display:inline-grid!important;place-items:center!important;width:22px!important;height:22px!important;min-width:22px!important;margin-right:8px!important;vertical-align:middle!important}',
@@ -43,7 +43,7 @@ root.querySelectorAll('.pvm-journey .jicon').forEach((el,i)=>{
 el.setAttribute('aria-hidden','true');
 setSprite(el,'printprofit-step-icons.webp',4,Math.min(i,3));
 });
-const navArt={home:0,workspace:1,compare:2,guide:3,settings:4,account:4};
+const navArt={home:0,workspace:1,compare:2,guide:3,settings:4};
 root.querySelectorAll('.pvm-nav .pvm-icon').forEach(el=>{
 const index=navArt[el.parentElement.dataset.a];
 if(Number.isInteger(index))setSprite(el,'printprofit-nav-icons.webp',5,index);
