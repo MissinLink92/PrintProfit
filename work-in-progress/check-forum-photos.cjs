@@ -1,9 +1,10 @@
 const {initializeTestEnvironment,assertSucceeds,assertFails}=require('@firebase/rules-unit-testing');
-const {doc,setDoc,updateDoc,serverTimestamp}=require('firebase/firestore');
+const {doc,setDoc,updateDoc,serverTimestamp,writeBatch}=require('firebase/firestore');
 const {ref,uploadBytes,getBytes,deleteObject}=require('firebase/storage');
 const fs=require('fs');
 (async()=>{const env=await initializeTestEnvironment({projectId:'demo-printprofit-forum',firestore:{rules:fs.readFileSync('firestore.rules','utf8')},storage:{rules:fs.readFileSync('storage.rules','utf8')}});
 try{const a=env.authenticatedContext('alice',{email_verified:true}),b=env.authenticatedContext('bob',{email_verified:true}),guest=env.unauthenticatedContext();
+const forged=writeBatch(a.firestore());forged.set(doc(a.firestore(),'forumTopics','bad'),{title:'Bad image path',body:'A valid body for test',category:'Tips & tricks',authorId:'alice',authorName:'Maker',createdAt:serverTimestamp(),updatedAt:serverTimestamp(),removed:false,imagePath:'forum/other/topic/alice/photo.jpg'});forged.set(doc(a.firestore(),'forumPosting','alice'),{lastAt:serverTimestamp(),target:'forumTopics/bad'});await assertFails(forged.commit());
 const path='forum/t1/topic/alice/photo.jpg',replypath='forum/t1/replies/r1/bob/photo.jpg';
 await env.withSecurityRulesDisabled(async ctx=>{await setDoc(doc(ctx.firestore(),'forumTopics','t1'),{authorId:'alice',removed:false,imagePath:path});await setDoc(doc(ctx.firestore(),'forumTopics','t1','replies','r1'),{authorId:'bob',removed:false,imagePath:replypath});});
 const bytes=new Uint8Array([255,216,255,217]),jpeg={contentType:'image/jpeg'};
