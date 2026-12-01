@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-11-30T06:12:55.136834+00:00",
+  "checkedAt": "2026-12-01T14:10:38.047158+00:00",
   "warnings": [
     "inpost: failed; last verified 2026-10-29",
     "royalmail-first: failed; last verified 2026-10-29",
@@ -48,12 +48,12 @@
     },
     {
       "name": "123-3D UK",
-      "listed": 1741,
-      "verified": 1715,
+      "listed": 1740,
+      "verified": 1714,
       "categories": {
         "filament": 1551,
         "accessory": 4,
-        "printer": 72,
+        "printer": 71,
         "resin-material": 92,
         "raw-material": 15,
         "equipment": 7
@@ -91,7 +91,7 @@
     {
       "name": "Creality UK",
       "listed": 12,
-      "verified": 6,
+      "verified": 5,
       "categories": {
         "filament": 1,
         "printer": 11
@@ -99,11 +99,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 2776,
-      "verified": 2668,
+      "listed": 2835,
+      "verified": 2725,
       "categories": {
-        "printer": 1445,
-        "filament": 949,
+        "printer": 1485,
+        "filament": 968,
         "resin-material": 343,
         "accessory": 35,
         "equipment": 4
@@ -163,10 +163,10 @@
     },
     {
       "name": "Anycubic UK",
-      "listed": 812,
-      "verified": 763,
+      "listed": 813,
+      "verified": 764,
       "categories": {
-        "filament": 479,
+        "filament": 480,
         "printer": 149,
         "resin-material": 145,
         "accessory": 39
@@ -174,10 +174,10 @@
     },
     {
       "name": "QIDI UK Store",
-      "listed": 125,
-      "verified": 108,
+      "listed": 123,
+      "verified": 106,
       "categories": {
-        "filament": 87,
+        "filament": 85,
         "printer": 38
       }
     },
@@ -248,13 +248,13 @@
   ],
   "manualVerifications": [],
   "exchangeRates": {
-    "date": "2026-11-27",
+    "date": "2026-11-30",
     "status": "verified",
     "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
   "offers": {
     "configured": 7,
-    "activeApproved": 5,
+    "activeApproved": 0,
     "checkoutVerified": false
   }
 }
