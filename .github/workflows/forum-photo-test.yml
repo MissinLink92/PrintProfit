@@ -20,4 +20,4 @@ jobs:
           java-version: '21'
       - run: npm install --no-save --no-package-lock firebase@12.19.0 @firebase/rules-unit-testing@5 firebase-tools@latest
       - name: Verify photo and existing forum security
-        run: npx firebase emulators:exec --project demo-printprofit-forum --only firestore,storage --config work-in-progress/firebase-test.json "node work-in-progress/check-firestore.cjs && node work-in-progress/check-forum-photos.cjs"
+        run: npx firebase emulators:exec --project demo-printprofit-forum --only firestore,storage --config firebase.photos-test.json "node work-in-progress/check-firestore.cjs && node work-in-progress/check-forum-photos.cjs"
