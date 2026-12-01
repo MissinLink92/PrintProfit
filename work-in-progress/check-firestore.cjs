@@ -6,7 +6,7 @@ async function main(){
  const fragment=fs.readFileSync('work-in-progress/forum-rules-draft.txt','utf8');
  const marker='    // Deny access to all other documents';
  if(!root.includes(marker))throw Error('Could not locate existing default-deny rule');
- const rules=root.replace(marker,fragment+'\n'+marker);
+ const rules=root.includes('function forumVerified()') ? root : root.replace(marker,fragment+'\n'+marker);
  const env=await initializeTestEnvironment({projectId:'demo-printprofit-forum',firestore:{rules}});
  try{
  const guest=env.unauthenticatedContext().firestore();
@@ -28,6 +28,10 @@ async function main(){
  await assertFails(updateDoc(doc(alice,'forumTopics','topic1','replies','reply1'),{body:'',removed:true,updatedAt:serverTimestamp()}));
  await assertSucceeds(updateDoc(doc(bob,'forumTopics','topic1','replies','reply1'),{body:'',removed:true,updatedAt:serverTimestamp()}));
  await assertFails(getDoc(doc(guest,'forumReports','report1')));
+ await env.withSecurityRulesDisabled(async context=>{await setDoc(doc(context.firestore(),'forumPosting','bob'),{lastAt:new Date(0),target:'old'})});
+ let report=writeBatch(bob);report.set(doc(bob,'forumReports','r2'),{topicId:'topic1',replyId:'reply1',reason:'Inappropriate content',reporterId:'bob',createdAt:serverTimestamp()});report.set(doc(bob,'forumPosting','bob'),{lastAt:serverTimestamp(),target:'forumReports/r2'});await assertSucceeds(report.commit());
+ await assertFails(getDoc(doc(guest,'forumReports','r2')));
+ await assertFails(deleteDoc(doc(bob,'forumReports','r2')));
  await assertFails(setDoc(doc(alice,'forumModerators','alice'),{enabled:true}));
  await env.withSecurityRulesDisabled(async context=>{await setDoc(doc(context.firestore(),'forumModerators','alice'),{enabled:true});await setDoc(doc(context.firestore(),'forumReports','r1'),{topicId:'topic1',replyId:'',reason:'A moderation report',reporterId:'bob',createdAt:new Date()})});
  await assertSucceeds(getDocs(query(collection(alice,'forumReports'),limit(30))));
