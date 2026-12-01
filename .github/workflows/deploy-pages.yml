@@ -9,6 +9,8 @@ on:
       - 'legacy-index.html'
       - 'print-farm.js'
       - 'price-finder.html'
+      - 'forum.html'
+      - 'forum.js'
       - 'deals.html'
       - 'deals.js'
       - 'deals.css'
