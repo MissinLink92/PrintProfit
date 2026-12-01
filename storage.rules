@@ -1,0 +1,25 @@
+rules_version = '2';
+service firebase.storage {
+ match /b/{bucket}/o {
+  function verified(){return request.auth != null && request.auth.token.email_verified == true;}
+  function moderator(){return verified() && firestore.exists(/databases/(default)/documents/forumModerators/$(request.auth.uid));}
+  function permittedImage(){return request.time < timestamp.date(2027, 1, 15) && request.resource.size > 0 && request.resource.size <= 2097152 && request.resource.contentType == 'image/jpeg';}
+  match /forum/{topicId}/topic/{uid}/photo.jpg {
+   function record(){return firestore.get(/databases/(default)/documents/forumTopics/$(topicId)).data;}
+   function referenced(){return record().removed == false && record().authorId == uid && record().imagePath == 'forum/' + topicId + '/topic/' + uid + '/photo.jpg';}
+   allow read: if referenced();
+   allow create: if verified() && request.auth.uid == uid && permittedImage() && referenced();
+   allow update: if false;
+   allow delete: if verified() && (request.auth.uid == uid || moderator());
+  }
+  match /forum/{topicId}/replies/{replyId}/{uid}/photo.jpg {
+   function record(){return firestore.get(/databases/(default)/documents/forumTopics/$(topicId)/replies/$(replyId)).data;}
+   function parent(){return firestore.get(/databases/(default)/documents/forumTopics/$(topicId)).data;}
+   function referenced(){return record().removed == false && record().authorId == uid && record().imagePath == 'forum/' + topicId + '/replies/' + replyId + '/' + uid + '/photo.jpg' && parent().removed == false;}
+   allow read: if referenced();
+   allow create: if verified() && request.auth.uid == uid && permittedImage() && referenced();
+   allow update: if false;
+   allow delete: if verified() && (request.auth.uid == uid || moderator());
+  }
+ }
+}
