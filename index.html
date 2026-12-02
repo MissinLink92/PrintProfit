@@ -50,6 +50,22 @@ body[data-pp-ready="true"] .pp-loading{display:none}
 @media(max-width:650px){.pp-legal-links{padding-bottom:90px}}
 body[data-pp-theme="light"] .pp-legal-links a{color:#006d88!important}
 body[data-pp-theme="light"] .pp-legal-links{color:#536671!important}
+
+/* Keep all three actions within reach without covering the work area. */
+#ppFloatingReset{min-width:78px;width:78px;padding:0 8px;gap:6px}
+#ppFloatingReset .pp-reset-sub{display:none}
+#ppFloatingCalculate{position:fixed;right:108px;bottom:22px;height:50px;padding:0 16px;border:1px solid #ff9a34;border-radius:14px;background:linear-gradient(145deg,#ffad42,#f17418);color:#201006;font:800 13px/1 Inter,Segoe UI,system-ui,sans-serif;cursor:pointer;z-index:9999;box-shadow:0 10px 28px #000b}
+#ppFloatingCalculate:hover{filter:brightness(1.1)}
+#ppFloatingCalculate:focus-visible{outline:2px solid #fff;outline-offset:3px}
+body[data-pp-modal-open="true"] #ppFloatingCalculate,body:not([data-pp-ready="true"]) #ppFloatingCalculate{display:none!important}
+@media(max-width:650px){
+ #ppFloatingSave{left:10px;bottom:14px;min-width:64px;width:64px;padding:0 5px;gap:4px}
+ #ppFloatingSave .pp-save-sub{display:none}
+ #ppFloatingReset{right:10px;bottom:14px;min-width:67px;width:67px;padding:0 4px;gap:3px}
+ #ppFloatingReset .pp-reset-icon,#ppFloatingSave .pp-save-icon{width:25px!important;height:25px!important}
+ #ppFloatingReset .pp-reset-main,#ppFloatingSave .pp-save-main{font-size:10px}
+ #ppFloatingCalculate{right:85px;bottom:14px;height:44px;padding:0 10px;font-size:12px;border-radius:12px}
+}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -68,7 +84,7 @@ body[data-pp-theme="light"] .pp-legal-links{color:#536671!important}
 <iframe allow="camera 'self'" id="app" title="PrintProfit 3D Printing Cost & Pricing Calculator" src="./legacy-index.html?v=20261030-brand-unified1" style="width:100%;border:0;display:block"></iframe>
 </main>
 <footer class="pp-legal-links" aria-label="Legal information"><a href="./privacy.html">Privacy Notice</a><a href="./terms.html">Terms of Use</a><a href="./guide.html#account-privacy">Account privacy &amp; help</a></footer>
-<button id="ppFloatingSave" type="button" aria-label="Save project" title="Save project"><span class="pp-save-icon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="./assets/printprofit-icon-master.svg#pp-save"></use></svg></span><span class="pp-save-text"><span class="pp-save-main">SAVE</span><span class="pp-save-sub">PROJECT</span></span></button><button id="ppFloatingReset" type="button" aria-label="Reset calculator" title="Reset calculator"><span class="pp-reset-icon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="./assets/printprofit-icon-master.svg#pp-undo"></use></svg></span><span class="pp-reset-text"><span class="pp-reset-main">RESET</span><span class="pp-reset-sub">CALCULATOR</span></span></button>
+<button id="ppFloatingSave" type="button" aria-label="Save project" title="Save project"><span class="pp-save-icon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="./assets/printprofit-icon-master.svg#pp-save"></use></svg></span><span class="pp-save-text"><span class="pp-save-main">SAVE</span><span class="pp-save-sub">PROJECT</span></span></button><button id="ppFloatingCalculate" type="button" aria-label="Calculate costs and show results" title="Calculate costs and show results">CALCULATE</button><button id="ppFloatingReset" type="button" aria-label="Reset calculator" title="Reset calculator"><span class="pp-reset-icon"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><use href="./assets/printprofit-icon-master.svg#pp-undo"></use></svg></span><span class="pp-reset-text"><span class="pp-reset-main">RESET</span><span class="pp-reset-sub">CALCULATOR</span></span></button>
 <script>
 (()=>{
 'use strict';
@@ -182,6 +198,21 @@ function openRequestedPanel(){
  if(opened){const url=new URL(location.href);url.searchParams.delete('open');history.replaceState(null,'',url.pathname+url.search+url.hash)}
 }
 resetButton.addEventListener('click',doReset);
+document.getElementById('ppFloatingCalculate').addEventListener('click',()=>{
+ try{
+  const d=frame.contentDocument;
+  const calculate=d?.getElementById('calc');
+  const results=d?.querySelector('.pp-step[data-tab="results"]');
+  if(!calculate||!results)return;
+  calculate.click();
+  results.click();
+  requestAnimationFrame(()=>{
+   fit();
+   const panel=d.querySelector('.pp-tab-panel[data-panel="results"]');
+   if(panel){const top=window.scrollY+frame.getBoundingClientRect().top+panel.getBoundingClientRect().top;window.scrollTo({top:Math.max(0,top-16),behavior:'smooth'});}
+  });
+ }catch(e){console.warn('PrintProfit calculation failed',e);}
+});
 const saveButton=document.getElementById('ppFloatingSave');
 saveButton.addEventListener('click',()=>{try{const d=frame.contentDocument;if(d)d.getElementById('saveProject')?.click();}catch(e){console.warn('PrintProfit save failed',e);}});
 frame.addEventListener('load',async()=>{
