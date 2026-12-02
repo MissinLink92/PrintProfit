@@ -76,6 +76,11 @@ body[data-pp-modal-open="true"] #ppFloatingCalculate,body:not([data-pp-ready="tr
  #ppFloatingReset{right:10px;bottom:14px}
  #ppFloatingCalculate{right:94px;bottom:14px}
 }
+
+/* Reserve a clear action rail on wider screens so buttons never cover the page. */
+@media(min-width:900px){
+ #main-content,.pp-legal-links{box-sizing:border-box;margin-right:210px}
+}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
