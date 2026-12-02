@@ -84956,385 +84956,748 @@
       "variantId": 51701639872793,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Purple / Black"
+      "expectedVariantTitle": "Grey / Purple / Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-65007f9699e98174f5ea": {
       "priceUrl": "https://uk.elegoo.com/products/orangestorm-giga-christmas-bundle-with-20kg-filament",
       "variantId": 51711790645529,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Giga5-V1-Xmas_65a1ca5b-d4f7-424d-b3c4-1a621184f091.jpg?v=1795502832",
       "expectedProductTitle": "OrangeStorm Giga Christmas Bundle (20 × 1kg Filament)",
-      "expectedVariantTitle": "Default Title"
+      "expectedVariantTitle": "Default Title",
+      "imageSourceUrl": "https://uk.elegoo.com/products/orangestorm-giga-christmas-bundle-with-20kg-filament"
     },
     "candidate-306c1b6558acd0ab20cd": {
       "priceUrl": "https://uk.elegoo.com/products/neptune-4-max-christmas-bundle",
       "variantId": 51711791956249,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/N4M-Xmas_990d46fb-7fe0-476f-996e-c13318d62de4.jpg?v=1795501298",
       "expectedProductTitle": "Neptune 4 Max Christmas Bundle",
-      "expectedVariantTitle": "Default Title"
+      "expectedVariantTitle": "Default Title",
+      "imageSourceUrl": "https://uk.elegoo.com/products/neptune-4-max-christmas-bundle"
     },
     "candidate-37ea8e57b4d23dc7ae4c": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-combo-christmas-bundle",
       "variantId": 68841454666009,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2C-Xmas.jpg?v=1795500336",
       "expectedProductTitle": "Centauri Carbon 2 Combo Christmas Bundle",
-      "expectedVariantTitle": "Default Title"
+      "expectedVariantTitle": "Default Title",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-combo-christmas-bundle"
     },
     "candidate-71783c19e6385d689faa": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841837822233,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Black / #Grey"
+      "expectedVariantTitle": "#Grey / #Black / #Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-97c3f2ad67c46258f570": {
       "priceUrl": "https://uk.elegoo.com/products/elegoo-emoji®-centauri-carbon-2-combo-christmas-bundle",
       "variantId": 68841475801369,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2Cemoji-Xmas_ddc0b181-1cc1-4a7d-b2fe-ee4ae7fdd320.jpg?v=1795500522",
       "expectedProductTitle": "ELEGOO × emoji® Centauri Carbon 2 Combo Christmas Bundle",
-      "expectedVariantTitle": "Default Title"
+      "expectedVariantTitle": "Default Title",
+      "imageSourceUrl": "https://uk.elegoo.com/products/elegoo-emoji®-centauri-carbon-2-combo-christmas-bundle"
     },
     "candidate-c3670a9d1788f3594105": {
       "priceUrl": "https://uk.elegoo.com/products/neptune-4-christmas-bundle",
       "variantId": 51755719655705,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/N4-Xmas.jpg?v=1795500810",
       "expectedProductTitle": "Neptune 4 Christmas Bundle",
-      "expectedVariantTitle": "Default Title"
+      "expectedVariantTitle": "Default Title",
+      "imageSourceUrl": "https://uk.elegoo.com/products/neptune-4-christmas-bundle"
     },
     "candidate-f43b417574a519cb1d87": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-christmas-bundle",
       "variantId": 68840709718297,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-Xmas_f9dde285-222b-45ba-a592-b4120cbbb183.jpg?v=1795493818",
       "expectedProductTitle": "Centauri Carbon 2 Christmas Bundle",
-      "expectedVariantTitle": "Default Title"
+      "expectedVariantTitle": "Default Title",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-christmas-bundle"
     },
     "candidate-cd99d8c0a9f070a28c6a": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962126617,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Red / Carbon Fiber Green"
+      "expectedVariantTitle": "Red / Carbon Fiber Green",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-ccc1ae60fc0a5768a5f1": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
       "variantId": 68742774128921,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
-      "expectedVariantTitle": "Red / Black / Red"
+      "expectedVariantTitle": "Red / Black / Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
     },
     "candidate-9d9e9fb062cbcffcd7e3": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842365813017,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Purple / White"
+      "expectedVariantTitle": "Grey / Purple / White",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-bca7aaa86d579a0a26ce": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841837855001,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Black / #Black"
+      "expectedVariantTitle": "#Grey / #Black / #Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-5ce694db1b1e4184a6ed": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962159385,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Red / Carbon Fiber Purple"
+      "expectedVariantTitle": "Red / Carbon Fiber Purple",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-e971ac61c88979b70842": {
       "priceUrl": "https://uk.anycubic3d.com/products/1-75mm-pla-sale-for-filament-3d-printer",
       "variantId": 54472762589497,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/6a87bd581150f6182875a69e0dd13d9d_d564b9af-88fb-4571-88ab-523fb5891b22.jpg?v=1788772769",
       "expectedProductTitle": "PLA Basic 10-100KG Deals",
-      "expectedVariantTitle": "Tropical Turquoise (#009CBD) / 20KG"
+      "expectedVariantTitle": "Tropical Turquoise (#009CBD) / 20KG",
+      "imageSourceUrl": "https://uk.anycubic3d.com/products/1-75mm-pla-sale-for-filament-3d-printer"
     },
     "candidate-e976a138750cd7812506": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
       "variantId": 68742774161689,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
-      "expectedVariantTitle": "Red / Black / Orange"
+      "expectedVariantTitle": "Red / Black / Orange",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
     },
     "candidate-138ebeaf81ff804febdf": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842365845785,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Purple / Grey"
+      "expectedVariantTitle": "Grey / Purple / Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-8405c2a16bdde572381b": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841837887769,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Black / #Translucent"
+      "expectedVariantTitle": "#Grey / #Black / #Translucent",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-644de258a6e8c2a8a4e6": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962192153,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Red / Carbon Fiber Brown"
+      "expectedVariantTitle": "Red / Carbon Fiber Brown",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-79789bee66f5fc71c9f7": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842365878553,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Purple / Blue"
+      "expectedVariantTitle": "Grey / Purple / Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-c3eae2ea29cfb646d893": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841838018841,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Black / #Maroon"
+      "expectedVariantTitle": "#Grey / #Black / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-92724fa598ae156ca9e2": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52480478675225,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Yellow / Carbon Fiber Black"
+      "expectedVariantTitle": "Yellow / Carbon Fiber Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-c1200331ff95d46b5a7e": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
       "variantId": 68742774227225,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
-      "expectedVariantTitle": "Red / Black / Space Grey"
+      "expectedVariantTitle": "Red / Black / Space Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
     },
     "candidate-227bd25b5ffe7dcb520d": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842365911321,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Purple / Red"
+      "expectedVariantTitle": "Grey / Purple / Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-227c0222c7f3aadf1ad1": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841838117145,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Clear Red / #Grey"
+      "expectedVariantTitle": "#Grey / #Clear Red / #Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-7b7b67d8e99734d8ed93": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962224921,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Yellow / Carbon Fiber Grey"
+      "expectedVariantTitle": "Yellow / Carbon Fiber Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-e4bf5f23d822703b764b": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
       "variantId": 68742774259993,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
-      "expectedVariantTitle": "Red / Black / Sea Green"
+      "expectedVariantTitle": "Red / Black / Sea Green",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
     },
     "candidate-7c8e505fe1b72c6fd2c7": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842365944089,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Purple / Space Grey"
+      "expectedVariantTitle": "Grey / Purple / Space Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-ebbbf2a97bb798e93fac": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841838149913,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Clear Red / #Black"
+      "expectedVariantTitle": "#Grey / #Clear Red / #Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-ff1a3cdf79873499d520": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962257689,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Yellow / Carbon Fiber Red"
+      "expectedVariantTitle": "Yellow / Carbon Fiber Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-adeb17a775ef0402de65": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
       "variantId": 68742774292761,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
-      "expectedVariantTitle": "Red / Neon Green / Black"
+      "expectedVariantTitle": "Red / Neon Green / Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
     },
     "candidate-09e051b57e30b317b21d": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842365976857,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Purple / Wood"
+      "expectedVariantTitle": "Grey / Purple / Wood",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-daeaa5972c17bfd42336": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841838182681,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Clear Red / #Translucent"
+      "expectedVariantTitle": "#Grey / #Clear Red / #Translucent",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-1788b919e73f291462be": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962290457,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Yellow / Carbon Fiber Blue"
+      "expectedVariantTitle": "Yellow / Carbon Fiber Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-a44779e362ea8fc08218": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
       "variantId": 52974456570137,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
-      "expectedVariantTitle": "Grey / Red / Red"
+      "expectedVariantTitle": "Grey / Red / Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
     },
     "candidate-c9ad103775b141591a3f": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842366042393,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Translucent / Black"
+      "expectedVariantTitle": "Grey / Translucent / Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-44cbc5ddb650a5e90e51": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841838313753,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Clear Red / #Maroon"
+      "expectedVariantTitle": "#Grey / #Clear Red / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-7cd0c9f569e8700bdd1d": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962323225,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Yellow / Carbon Fiber Green"
+      "expectedVariantTitle": "Yellow / Carbon Fiber Green",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-74ef35e35b95c4962f94": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
       "variantId": 52974457159961,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
-      "expectedVariantTitle": "White / Dark Blue / Red"
+      "expectedVariantTitle": "White / Dark Blue / Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
     },
     "candidate-0604e6432164978083a5": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842366075161,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Translucent / White"
+      "expectedVariantTitle": "Grey / Translucent / White",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-e9b2c8fd541358238ceb": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841838706969,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Mint Green / #Grey"
+      "expectedVariantTitle": "#Grey / #Mint Green / #Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-1bc9ef1035ac98511396": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962355993,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Yellow / Carbon Fiber Purple"
+      "expectedVariantTitle": "Yellow / Carbon Fiber Purple",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-7a00c6c1dec8e52dbd15": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
       "variantId": 52974457192729,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
-      "expectedVariantTitle": "White / Dark Blue / Orange"
+      "expectedVariantTitle": "White / Dark Blue / Orange",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
     },
     "candidate-211fba0abec531066aad": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842366107929,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Translucent / Grey"
+      "expectedVariantTitle": "Grey / Translucent / Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-48746ab4217a22c9d41c": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841838739737,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Mint Green / #Black"
+      "expectedVariantTitle": "#Grey / #Mint Green / #Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-a9c0ae0d99554d68f7f9": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962388761,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Yellow / Carbon Fiber Brown"
+      "expectedVariantTitle": "Yellow / Carbon Fiber Brown",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-e79ef6202a103b2c6e96": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
       "variantId": 52974457356569,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
-      "expectedVariantTitle": "White / Red / White"
+      "expectedVariantTitle": "White / Red / White",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
     },
     "candidate-0dce43c99d94fe126ba1": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842366140697,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Translucent / Blue"
+      "expectedVariantTitle": "Grey / Translucent / Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-8ad8cb724f6fc4eca1b4": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841838772505,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Mint Green / #Translucent"
+      "expectedVariantTitle": "#Grey / #Mint Green / #Translucent",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-437cbf6a649282a2afed": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52480478707993,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Orange / Carbon Fiber Black"
+      "expectedVariantTitle": "Orange / Carbon Fiber Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-3e792455c71f102a02f2": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
       "variantId": 52974457389337,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
-      "expectedVariantTitle": "White / Red / Grey"
+      "expectedVariantTitle": "White / Red / Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
     },
     "candidate-18da362db0c75abc5f1f": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842366173465,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Translucent / Red"
+      "expectedVariantTitle": "Grey / Translucent / Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-88b5ed636a38163ca16e": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841838903577,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Mint Green / #Maroon"
+      "expectedVariantTitle": "#Grey / #Mint Green / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-1a60a632b2dde82118f2": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962421529,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Orange / Carbon Fiber Grey"
+      "expectedVariantTitle": "Orange / Carbon Fiber Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-1764400b6f579883a168": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
       "variantId": 52974457422105,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
       "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
-      "expectedVariantTitle": "White / Red / Blue"
+      "expectedVariantTitle": "White / Red / Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools"
     },
     "candidate-76a5b5fade50a8fcda16": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842366206233,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Translucent / Space Grey"
+      "expectedVariantTitle": "Grey / Translucent / Space Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
+    },
+    "candidate-554c1b309c4335ffaa39": {
+      "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bulk-sale-pla-matte-filament-neatly-wound-filament",
+      "variantId": 68306025840959,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Yellow_be548458-bcb3-478a-83c7-a3eb3aba799a.jpg?v=1793699274",
+      "expectedProductTitle": "PLA Matte Filament 1KG",
+      "expectedVariantTitle": "PLA Matte / PLA Matte / Yellow"
+    },
+    "candidate-aaf9bd23208fa0dad7b0": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366239001,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Translucent / Wood"
+    },
+    "candidate-c2cc4db608fd7c2dccc7": {
+      "priceUrl": "https://uk.elegoo.com/products/tough-resin-v2-0-resin-10-kg",
+      "variantId": 68978756059417,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.103.0505-Toughresin2.0_-10KG.jpg?v=1796198049",
+      "expectedProductTitle": "Tough Resin V2.0 Resin 10 kg",
+      "expectedVariantTitle": "#Black"
+    },
+    "candidate-884503244601860d3104": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841839001881,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Black / #Grey"
+    },
+    "candidate-e8a2db26a12f1d937e3a": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579962454297,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Orange / Carbon Fiber Red"
+    },
+    "candidate-4bf7346e60f10238e296": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-precision-study-tools",
+      "variantId": 68742774325529,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/Centauri2Combo-bundle.jpg?v=1786420919",
+      "expectedProductTitle": "Centauri 2 Combo: Precision Study Tools Bundle",
+      "expectedVariantTitle": "Red / Neon Green / White"
+    },
+    "candidate-8dd14ee9ce5701b8fa9f": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366304537,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sky Blue / Black"
+    },
+    "candidate-ce02ed65659eb58208c3": {
+      "priceUrl": "https://uk.elegoo.com/products/tough-resin-v2-0-resin-10-kg",
+      "variantId": 68978756092185,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.103.0506-Toughresin2.0_-10KG.jpg?v=1796198049",
+      "expectedProductTitle": "Tough Resin V2.0 Resin 10 kg",
+      "expectedVariantTitle": "#Grey"
+    },
+    "candidate-a17ffb148f805507b7a1": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841839034649,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Black / #Black"
+    },
+    "candidate-15e62098f738d86499f4": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579962487065,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Orange / Carbon Fiber Blue"
+    },
+    "candidate-7fdc9ee3d74b8ef5cea9": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366337305,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sky Blue / White"
+    },
+    "candidate-334c559e63d13159767d": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841839067417,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Black / #Translucent"
+    },
+    "candidate-6833a6ebf0f92ce33b86": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579962519833,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Orange / Carbon Fiber Green"
+    },
+    "candidate-a5f367d3ad586ed2c479": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366370073,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sky Blue / Grey"
+    },
+    "candidate-80558e9f710a94bf8de1": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841839198489,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Black / #Maroon"
+    },
+    "candidate-4c654ceb5dc411bf2c7e": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579962552601,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Orange / Carbon Fiber Purple"
+    },
+    "candidate-228cddefc63a3f9ebee2": {
+      "priceUrl": "https://uk.anycubic3d.com/products/1-75mm-pla-sale-for-filament-3d-printer",
+      "variantId": 54472762622265,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/TropicalTurquoise_279cc0bf-6194-4b02-9e65-53445072b97e.png?v=1788772934",
+      "expectedProductTitle": "PLA Basic 10-100KG Deals",
+      "expectedVariantTitle": "Tropical Turquoise (#009CBD) / 50KG"
+    },
+    "candidate-09c583dca5a80f19a185": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366402841,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sky Blue / Blue"
+    },
+    "candidate-5511bb175f6f62450adf": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841839296793,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Clear Red / #Grey"
+    },
+    "candidate-cbc2833ddd75cc024afa": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579962585369,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Orange / Carbon Fiber Brown"
+    },
+    "candidate-c755e0f249d27535c7a4": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366435609,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sky Blue / Red"
+    },
+    "candidate-215d7ff3bf853bfc6515": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841839329561,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Clear Red / #Black"
+    },
+    "candidate-c3972efcfd48dad91c21": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52480478740761,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Pink / Carbon Fiber Black"
+    },
+    "candidate-2a567e7d863cc5cb9acb": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366468377,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sky Blue / Space Grey"
+    },
+    "candidate-75fbef2a9c21f5f2cf7e": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841839362329,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Clear Red / #Translucent"
+    },
+    "candidate-945ee2e9408a2065bc1e": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579962618137,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Pink / Carbon Fiber Grey"
+    },
+    "candidate-55f320fe417535658d71": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366501145,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sky Blue / Wood"
+    },
+    "candidate-6af6ff83452e469cafdc": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841839493401,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Clear Red / #Maroon"
+    },
+    "candidate-5c46365c2bbede10c471": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579962650905,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Pink / Carbon Fiber Red"
+    },
+    "candidate-9f7c405ffad89cbe903b": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366566681,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sea Green / Black"
+    },
+    "candidate-1a40e9e87855aa2bda48": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841839886617,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Mint Green / #Grey"
+    },
+    "candidate-591c2fa6b7c849010298": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579962683673,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Pink / Carbon Fiber Blue"
+    },
+    "candidate-678881e9a6d180a8b024": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366599449,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sea Green / White"
+    },
+    "candidate-d0b156e9fbe915c8fee7": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841839919385,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Mint Green / #Black"
+    },
+    "candidate-efb849c61da51046936b": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579962716441,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Pink / Carbon Fiber Green"
+    },
+    "candidate-a510434907b4538b3c85": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366632217,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sea Green / Grey"
+    },
+    "candidate-8b71b9015f70dd30fef2": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841839952153,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Mint Green / #Translucent"
+    },
+    "candidate-7d223fc7cbedd1fd9497": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579962749209,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Pink / Carbon Fiber Purple"
+    },
+    "candidate-bc82dc082efda81ba08b": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366664985,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sea Green / Blue"
+    },
+    "candidate-284123abd3acd73a3981": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841840083225,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Mint Green / #Maroon"
+    },
+    "candidate-88c773c5c56597cc05db": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579962781977,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Pink / Carbon Fiber Brown"
+    },
+    "candidate-da8964aef74efdafc9a1": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842366697753,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Grey / Sea Green / Red"
+    },
+    "candidate-e02267c4159f1e53afb5": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841840181529,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Red / #Black / #Grey"
+    },
+    "candidate-583df13aed7c00108aba": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52480478773529,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Purple / Carbon Fiber Black"
     }
   },
   "approvedProductDetails": {},
