@@ -66,6 +66,16 @@ body[data-pp-modal-open="true"] #ppFloatingCalculate,body:not([data-pp-ready="tr
  #ppFloatingReset .pp-reset-main,#ppFloatingSave .pp-save-main{font-size:10px}
  #ppFloatingCalculate{right:85px;bottom:14px;height:44px;padding:0 10px;font-size:12px;border-radius:12px}
 }
+
+/* Compact matching actions, with room for their labels. */
+#ppFloatingReset{box-sizing:border-box;right:14px;bottom:16px;width:76px;min-width:76px;height:44px;padding:0 6px;gap:4px;border-radius:11px}
+#ppFloatingReset .pp-reset-icon{width:22px!important;height:22px!important;flex:0 0 22px;border-radius:7px!important}
+#ppFloatingReset .pp-reset-main{font-size:11px;letter-spacing:0}
+#ppFloatingCalculate{box-sizing:border-box;right:98px;bottom:16px;width:96px;height:44px;padding:0 6px;border-radius:11px;font-size:11px}
+@media(max-width:650px){
+ #ppFloatingReset{right:10px;bottom:14px}
+ #ppFloatingCalculate{right:94px;bottom:14px}
+}
 </style>
 <link rel="manifest" href="/manifest.webmanifest">
 <meta name="apple-mobile-web-app-capable" content="yes">
