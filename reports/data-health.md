@@ -1,6 +1,6 @@
 # PrintProfit data health
 
-2026-12-02T20:11:33.290052+00:00
+2026-12-03T23:58:15.416379+00:00
 
 ## Attention needed
 - inpost: failed; last verified 2026-10-29
@@ -36,7 +36,7 @@
 | Retailer | Listings | Verified |
 |---|---:|---:|
 | 3DJake UK | 7 | 3 |
-| 3D Prima UK | 17 | 11 |
+| 3D Prima UK | 17 | 8 |
 | 123-3D UK | 1739 | 1650 |
 | iDig3Dprinting | 4 | 1 |
 | 3DGBIRE | 630 | 627 |
