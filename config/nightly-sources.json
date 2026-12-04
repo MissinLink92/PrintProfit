@@ -1488,7 +1488,7 @@
     },
     "elegoo-centauri-2": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-2",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/C2-2-BFCM.jpg?v=1794558355",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/C2-XMAS.jpg?v=1796383019",
       "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2",
       "variantId": 52496229105945,
       "expectedVariantTitle": "Default Title",
@@ -1503,16 +1503,16 @@
       "expectedProductTitle": "Centauri Carbon 2"
     },
     "elegoo-centauri-carbon-2-combo": {
-      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-combo-4",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2C-BFCM.jpg?v=1794558281",
-      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-combo-4",
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-combo",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2C-XMAS_e00c54c6-0f40-4118-a4d3-4e2c62fbb7a6.jpg?v=1796382759",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-combo",
       "variantId": 52881079894297,
       "expectedVariantTitle": "Default Title",
       "expectedProductTitle": "Centauri Carbon 2 Combo"
     },
     "elegoo-saturn-4-ultra-16k": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-10inch-monochrome-lcd-resin-3d-printer",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U16-BFCM_64cf3e88-da8b-4973-b236-b634b463c958.jpg?v=1794558207",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U16-XMAS_e5d6b29d-e542-48e4-b96f-efe3d6ee8c17.jpg?v=1796383169",
       "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-10inch-monochrome-lcd-resin-3d-printer",
       "imageVariantId": 50003946733849,
       "variantId": 50003946733849,
@@ -1521,7 +1521,7 @@
     },
     "elegoo-saturn-4-ultra": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-12k-10inch-monochrome-lcd-resin-3d-printer",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-BFCM.jpg?v=1794558240",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-XMAS_8e08248d-7721-4b19-a4ae-9c13243f0cb4.jpg?v=1796383255",
       "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-12k-10inch-monochrome-lcd-resin-3d-printer",
       "imageVariantId": 48897881669913,
       "variantId": 48897881669913,
@@ -1530,7 +1530,7 @@
     },
     "elegoo-saturn-4": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-12k-10inch-monochrome-lcd-resin-3d-printer",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4-BFCM.jpg?v=1794558083",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4-XMAS.jpg?v=1796383324",
       "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-12k-10inch-monochrome-lcd-resin-3d-printer",
       "imageVariantId": 48897886978329,
       "variantId": 48897886978329,
@@ -1557,7 +1557,7 @@
     },
     "elegoo-mars-5-ultra": {
       "priceUrl": "https://uk.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer",
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/M5U-BFCM.jpg?v=1794557805",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/M5U-BFCM_a3b5a492-983f-4218-b18c-8db45b853aec.jpg?v=1796383418",
       "imageSourceUrl": "https://uk.elegoo.com/products/mars-5-ultra-9k-7inch-monochrome-lcd-resin-3d-printer",
       "imageVariantId": 49138509775129,
       "variantId": 49138509775129,
@@ -28706,12 +28706,12 @@
       "imageSourceUrl": "https://3dgbire.com/products/dsm-novamid-id1030-cf-carbon-filled-pa6-66-black-1-75mm-750g"
     },
     "candidate-655d1601d1a97a85d73a": {
-      "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo-3",
+      "priceUrl": "https://uk.elegoo.com/products/centauri-2-combo",
       "variantId": 52496229138713,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/C2C-1-BFCM.jpg?v=1794558418",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/C2C-2-BFCM.jpg?v=1796382880",
       "expectedProductTitle": "Centauri 2 Combo",
       "expectedVariantTitle": "Default Title",
-      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo-3"
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-2-combo"
     },
     "candidate-06515704caf6cac07fab": {
       "priceUrl": "https://nseimports.co.uk/products/jayo-pla-plus-10kg",
@@ -41920,7 +41920,7 @@
     "candidate-d9a2818dcd346d4b61ab": {
       "priceUrl": "https://uk.elegoo.com/products/mars-5-4k-6-6inch-monochrome-lcd-resin-3d-printer",
       "variantId": 49138566594841,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/M5-BFCM.jpg?v=1794557775",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/M5-XMAS.jpg?v=1796383359",
       "expectedProductTitle": "Mars 5",
       "expectedVariantTitle": "Default Title",
       "imageSourceUrl": "https://uk.elegoo.com/products/mars-5-4k-6-6inch-monochrome-lcd-resin-3d-printer"
@@ -42128,7 +42128,7 @@
     "candidate-f2ad360985da24e17777": {
       "priceUrl": "https://uk.elegoo.com/products/elegoo-mars-4-ultra-msla-resin-3d-printer-with-9k-mono-lcd",
       "variantId": 49137539940633,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/M4U-XMAS.jpg?v=1794557701",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/M4U-XMAS_6c0ff85a-85a6-40c6-a673-92c8791485e3.jpg?v=1796383498",
       "expectedProductTitle": "Mars 4 Ultra",
       "expectedVariantTitle": "Default Title",
       "imageSourceUrl": "https://uk.elegoo.com/products/elegoo-mars-4-ultra-msla-resin-3d-printer-with-9k-mono-lcd"

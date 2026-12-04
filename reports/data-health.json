@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-03T23:58:15.416379+00:00",
+  "checkedAt": "2026-12-04T13:10:55.921945+00:00",
   "warnings": [
     "inpost: failed; last verified 2026-10-29",
     "royalmail-first: failed; last verified 2026-10-29",
@@ -41,7 +41,7 @@
     {
       "name": "3D Prima UK",
       "listed": 17,
-      "verified": 8,
+      "verified": 11,
       "categories": {
         "filament": 17
       }

@@ -1,21 +1,21 @@
 # PrintProfit nightly update
 
-Checked: 2026-12-03T23:18:04+00:00
+Checked: 2026-12-04T12:30:45+00:00
 
-- Existing prices verified: 7096 / 8801
-- Existing prices retained without verification: 1705
-- Changed existing prices: 170
-- Refreshed image files: 37
+- Existing prices verified: 7099 / 8801
+- Existing prices retained without verification: 1702
+- Changed existing prices: 78
+- Refreshed image files: 76
 - Verified products added: 0
-- Unresolved source notices: 524
-- Failed or incomplete checks: 7916
+- Unresolved source notices: 498
+- Failed or incomplete checks: 7969
 
 ## Source checks
 
 | Retailer | Price checks | Discovery | Candidates |
 |---|---|---|---|
 | 3DJake UK | 3 / 7 | failed | 0 |
-| 3D Prima UK | 8 / 17 | failed | 0 |
+| 3D Prima UK | 11 / 17 | failed | 0 |
 | 123-3D UK | 1650 / 1739 | failed | 0 |
 | iDig3Dprinting | 1 / 4 | failed | 0 |
 | 3DGBIRE | 627 / 630 | failed | 0 |
@@ -74,9 +74,6 @@ Checked: 2026-12-03T23:18:04+00:00
 - image / 123-3d-pla-bright-pink: HTTP Error 404: Not Found
 - product / bambu-lab-pla-basic-1-75mm-1kg-black: HTTP Error 403: Forbidden
 - product / bambu-lab-pla-basic-1-75mm-1kg-jade-white: HTTP Error 403: Forbidden
-- product / creality-hyper-rfid-pla-black-1-75mm-1kg: The read operation timed out
-- product / creality-hyper-rfid-pla-white-1-75mm-1kg: The read operation timed out
-- product / creality-hyper-rfid-pla-blue-1-75mm-1kg: The read operation timed out
 - product / polymaker-polylite-abs-black-1-75mm-1kg: HTTP Error 403: Forbidden
 - product / copymaster3d-pla-glitter-blue-1-75mm-1kg: HTTP Error 404: Not Found
 - product / copymaster3d-pla-rainbow-magic-silk-1-75mm-1kg: Exact model/colour/pack product offer unavailable on the recorded page
@@ -1905,166 +1902,44 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-64903dfc48c3039b2bc9: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-7b148a97166231752eac: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-21299c1b580ecd7f8afd: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-21299c1b580ecd7f8afd: Nightly time budget reached; remaining values retained
-- image / candidate-4c628f8bcf146e7d5a42: Nightly time budget reached; remaining values retained
 - product / candidate-4c94e114db064d16b357: Source does not state the material pack weight; listing skipped
-- image / candidate-4c94e114db064d16b357: Nightly time budget reached; remaining values retained
-- image / candidate-2720e4302d9766aebc4a: Nightly time budget reached; remaining values retained
 - product / candidate-2e52d6d1912eb6959e03: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-2e52d6d1912eb6959e03: Nightly time budget reached; remaining values retained
-- image / candidate-7e0a23d60534a197d114: Nightly time budget reached; remaining values retained
-- image / candidate-d9b8ab061646023082b8: Nightly time budget reached; remaining values retained
-- image / candidate-3a71d697af6c58ab06d5: Nightly time budget reached; remaining values retained
-- image / candidate-5382e4e8f8f6d582fc0b: Nightly time budget reached; remaining values retained
 - product / candidate-efa40eed801f38c75c78: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-efa40eed801f38c75c78: Nightly time budget reached; remaining values retained
-- image / candidate-50942459a38ff1789470: Nightly time budget reached; remaining values retained
-- image / candidate-d12b94aa689dd22e64fc: Nightly time budget reached; remaining values retained
-- image / candidate-b8210ae221b1444df49a: Nightly time budget reached; remaining values retained
-- image / candidate-df2ceb1022cd1d283e0f: Nightly time budget reached; remaining values retained
 - product / candidate-c70491b671b31d3b32c3: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-34283b6186aa18a0290a: Nightly time budget reached; remaining values retained
-- image / candidate-e5db8e773557f4c8f601: Nightly time budget reached; remaining values retained
-- image / candidate-d654a8f3b7baac39504d: Nightly time budget reached; remaining values retained
-- image / candidate-f58e60b3dc2d1bec33c7: Nightly time budget reached; remaining values retained
-- image / candidate-0d40ccc26471c9e8232b: Nightly time budget reached; remaining values retained
-- image / candidate-f0741eb49ad8a16a83e8: Nightly time budget reached; remaining values retained
-- image / candidate-71e3cfd5de6fa7d14f6d: Nightly time budget reached; remaining values retained
-- image / candidate-ae1d92d7a716004371e1: Nightly time budget reached; remaining values retained
-- image / candidate-c75d22f654f8d508a2a1: Nightly time budget reached; remaining values retained
-- image / candidate-25eded0eed29b99bb15b: Nightly time budget reached; remaining values retained
-- image / candidate-209033881964bd649e4b: Nightly time budget reached; remaining values retained
 - product / candidate-06cc9c4d288d8289a357: Source does not state the material pack weight; listing skipped
-- image / candidate-06cc9c4d288d8289a357: Nightly time budget reached; remaining values retained
-- image / candidate-80dac65944485afb5ea6: Nightly time budget reached; remaining values retained
-- image / candidate-db63357dd57677490669: Nightly time budget reached; remaining values retained
 - product / candidate-0ae1b3311f70e1e93f1e: Source does not state the material pack weight; listing skipped
-- image / candidate-0ae1b3311f70e1e93f1e: Nightly time budget reached; remaining values retained
-- image / candidate-fa17cd79fb5f1947567f: Nightly time budget reached; remaining values retained
-- image / candidate-f0bcd1d4487073e1b0d6: Nightly time budget reached; remaining values retained
-- image / candidate-86eb8ffec1dfa685939d: Nightly time budget reached; remaining values retained
 - product / candidate-408663a3833a98f03445: Source does not state the material pack weight; listing skipped
-- image / candidate-408663a3833a98f03445: Nightly time budget reached; remaining values retained
 - product / candidate-54339f5b200152c6eced: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-54339f5b200152c6eced: Nightly time budget reached; remaining values retained
-- image / candidate-b7776520e4e2cb6c2911: Nightly time budget reached; remaining values retained
 - product / candidate-652a58a3872004ed51c1: Source does not state the material pack weight; listing skipped
-- image / candidate-652a58a3872004ed51c1: Nightly time budget reached; remaining values retained
 - product / candidate-00836fa24dbca8e00e70: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-00836fa24dbca8e00e70: Nightly time budget reached; remaining values retained
-- image / candidate-7ffd59b6078864ac0d22: Nightly time budget reached; remaining values retained
 - product / candidate-96ac8aec7507943257d7: Source does not state the material pack weight; listing skipped
-- image / candidate-96ac8aec7507943257d7: Nightly time budget reached; remaining values retained
-- image / candidate-dd701913935d349ef842: Nightly time budget reached; remaining values retained
-- image / candidate-cec8abe89fbd512e5cac: Nightly time budget reached; remaining values retained
 - product / candidate-4bde6d16849325f5d561: Source does not state the material pack weight; listing skipped
-- image / candidate-4bde6d16849325f5d561: Nightly time budget reached; remaining values retained
-- image / candidate-46c32cb36ad4b29e79ba: Nightly time budget reached; remaining values retained
-- image / candidate-e188632b8af9d894d908: Nightly time budget reached; remaining values retained
 - product / candidate-1bc2f176e6532b748ad0: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-1bc2f176e6532b748ad0: Nightly time budget reached; remaining values retained
-- image / candidate-bdfada4daf7663aa5a1b: Nightly time budget reached; remaining values retained
 - product / candidate-1f7dec45844599a407de: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-1f7dec45844599a407de: Nightly time budget reached; remaining values retained
-- image / candidate-1bf1ab1fe8de7bcb39b3: Nightly time budget reached; remaining values retained
-- image / candidate-16e530b720dfdca0a22d: Nightly time budget reached; remaining values retained
-- image / candidate-4a4c901b0fa82b607b1e: Nightly time budget reached; remaining values retained
-- image / candidate-8d9a288b199e74d03231: Nightly time budget reached; remaining values retained
 - product / candidate-8181f7feabf812d2b817: Source does not state the material pack weight; listing skipped
-- image / candidate-8181f7feabf812d2b817: Nightly time budget reached; remaining values retained
-- image / candidate-16825361e47f91dcc76f: Nightly time budget reached; remaining values retained
-- image / candidate-baeeebc722596b6d2735: Nightly time budget reached; remaining values retained
 - product / candidate-a7bbc37c32a4fd6aef58: Source does not state the material pack weight; listing skipped
-- image / candidate-a7bbc37c32a4fd6aef58: Nightly time budget reached; remaining values retained
 - product / candidate-52198e6f35209199d9cf: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-9ad9a893d17d9ff7ed96: Nightly time budget reached; remaining values retained
 - product / candidate-c4fedc44cabc3cbb1caf: Source does not state the material pack weight; listing skipped
-- image / candidate-c4fedc44cabc3cbb1caf: Nightly time budget reached; remaining values retained
 - product / candidate-b84154e1bc54d55d51f8: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-b84154e1bc54d55d51f8: Nightly time budget reached; remaining values retained
-- image / candidate-0005b24bc5c8ce3bf563: Nightly time budget reached; remaining values retained
 - product / candidate-f8104fdf66923e368e22: Source does not state the material pack weight; listing skipped
-- image / candidate-f8104fdf66923e368e22: Nightly time budget reached; remaining values retained
 - product / candidate-122f38f22be115e7f9ec: Exact variant no longer appears in the retailer catalogue
-- image / candidate-1579753eb15b78580302: Nightly time budget reached; remaining values retained
 - product / candidate-e2d90cd3263a74cabf3f: Source does not state the material pack weight; listing skipped
-- image / candidate-e2d90cd3263a74cabf3f: Nightly time budget reached; remaining values retained
-- image / candidate-3d0c59a1ce13a6b2de60: Nightly time budget reached; remaining values retained
-- image / candidate-c07eeb974c2b17f29c8e: Nightly time budget reached; remaining values retained
 - product / candidate-9503160722b85f47d92d: Source does not state the material pack weight; listing skipped
-- image / candidate-9503160722b85f47d92d: Nightly time budget reached; remaining values retained
 - product / candidate-5f89f1a90dfdaf8d10e7: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-5f89f1a90dfdaf8d10e7: Nightly time budget reached; remaining values retained
-- image / candidate-d5966361e1b2aa9e84e9: Nightly time budget reached; remaining values retained
 - product / candidate-ab168fafdc3f36e95d8d: Source does not state the material pack weight; listing skipped
-- image / candidate-ab168fafdc3f36e95d8d: Nightly time budget reached; remaining values retained
 - product / candidate-5d88145a69c19e9d706e: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-b4c83b448a1f3757b3e3: Nightly time budget reached; remaining values retained
-- image / candidate-96c9770dab39d6fecbb9: Nightly time budget reached; remaining values retained
 - product / candidate-972b0a9e36d2666058c4: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-972b0a9e36d2666058c4: Nightly time budget reached; remaining values retained
-- image / candidate-1d6867d947f0537d86e8: Nightly time budget reached; remaining values retained
-- image / candidate-5ad3bc559cebea6dacfb: Nightly time budget reached; remaining values retained
 - product / candidate-b5de488e451df8bb2cd2: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-b5de488e451df8bb2cd2: Nightly time budget reached; remaining values retained
-- image / candidate-d2b3608c32ca8d5a183a: Nightly time budget reached; remaining values retained
-- image / candidate-0d0dae0fe21db4e7d9eb: Nightly time budget reached; remaining values retained
-- image / candidate-d611ef5d2a006b6f8eca: Nightly time budget reached; remaining values retained
-- image / candidate-c597b254f1c9c0b7e513: Nightly time budget reached; remaining values retained
-- image / candidate-7404cf5e3227d1aa41f7: Nightly time budget reached; remaining values retained
-- image / candidate-7f05852d7a03a849824f: Nightly time budget reached; remaining values retained
-- image / candidate-85cd3131248208db1f14: Nightly time budget reached; remaining values retained
-- image / candidate-06515704caf6cac07fab: Nightly time budget reached; remaining values retained
-- image / candidate-dae262c88a60589e4a47: Nightly time budget reached; remaining values retained
-- image / candidate-3494260ee702f61afe7c: Nightly time budget reached; remaining values retained
-- image / candidate-7f565d18bb35972684f0: Nightly time budget reached; remaining values retained
-- image / candidate-cb74860ea94bfcefcde1: Nightly time budget reached; remaining values retained
 - product / candidate-9af429db64422c5bda85: Pack weight is ambiguous; listing skipped
-- image / candidate-9af429db64422c5bda85: Nightly time budget reached; remaining values retained
 - product / candidate-039e2bd0505555e54417: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-039e2bd0505555e54417: Nightly time budget reached; remaining values retained
-- image / candidate-8f2a7fc23e5474946667: Nightly time budget reached; remaining values retained
-- image / candidate-9774ed92117298cbf877: Nightly time budget reached; remaining values retained
-- image / candidate-7ae147261035dff238ba: Nightly time budget reached; remaining values retained
 - product / candidate-f19464381266e058bc7e: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-f19464381266e058bc7e: Nightly time budget reached; remaining values retained
-- image / candidate-4f5bb2944881f79d3f94: Nightly time budget reached; remaining values retained
-- image / candidate-87e2e99616694d1b91d2: Nightly time budget reached; remaining values retained
-- image / candidate-ba5ee1b2c183823d51dd: Nightly time budget reached; remaining values retained
 - product / candidate-dd1b5f034f59c649b66b: Recorded model title changed; product identity needs review
-- image / candidate-dd1b5f034f59c649b66b: Nightly time budget reached; remaining values retained
-- image / candidate-3aecced7dca8271bedf4: Nightly time budget reached; remaining values retained
-- image / candidate-63113c3292097668fc2b: Nightly time budget reached; remaining values retained
 - product / candidate-846debcc5f9a461363e4: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-846debcc5f9a461363e4: Nightly time budget reached; remaining values retained
-- image / candidate-46281ec27e2d633d71c3: Nightly time budget reached; remaining values retained
-- image / candidate-64c4b41910b3ebbf3621: Nightly time budget reached; remaining values retained
-- image / candidate-6852c6e093901f1c1c79: Nightly time budget reached; remaining values retained
-- image / candidate-bacc4d4beef72358b948: Nightly time budget reached; remaining values retained
 - product / candidate-0c2ce469218b87658cfa: Recorded model title changed; product identity needs review
-- image / candidate-0c2ce469218b87658cfa: Nightly time budget reached; remaining values retained
-- image / candidate-fd9dbf3b6ea4b9711296: Nightly time budget reached; remaining values retained
-- image / candidate-e0453d4243683ae5a0c7: Nightly time budget reached; remaining values retained
-- image / candidate-f5633c32a54388fc6b4b: Nightly time budget reached; remaining values retained
 - product / candidate-0d37c491cab39c926aee: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-0d37c491cab39c926aee: Nightly time budget reached; remaining values retained
-- image / candidate-e366c6f544dbae1b9948: Nightly time budget reached; remaining values retained
-- image / candidate-0ecd703342fb3fcd2ea1: Nightly time budget reached; remaining values retained
-- image / candidate-b7979a4a1ef4bbfd5b2c: Nightly time budget reached; remaining values retained
-- image / candidate-1da4c127a88998fd115a: Nightly time budget reached; remaining values retained
 - product / candidate-abbcaa5f3a59dca1350e: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-abbcaa5f3a59dca1350e: Nightly time budget reached; remaining values retained
-- image / candidate-73cbdb0f5bd1457f44e9: Nightly time budget reached; remaining values retained
-- image / candidate-7740ff690fb12ba34323: Nightly time budget reached; remaining values retained
 - product / candidate-b17ca9413d0156a33249: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-b17ca9413d0156a33249: Nightly time budget reached; remaining values retained
-- image / candidate-3642b58e4b4010c0107b: Nightly time budget reached; remaining values retained
-- image / candidate-63ce5fbe929899e25b31: Nightly time budget reached; remaining values retained
-- image / candidate-77919e7d7b056c7fa53d: Nightly time budget reached; remaining values retained
 - product / candidate-9c883e19e3b8d91f78c9: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-9c883e19e3b8d91f78c9: Nightly time budget reached; remaining values retained
-- image / candidate-8c0d1ed208174482cb38: Nightly time budget reached; remaining values retained
-- image / candidate-58d738338d5495d3be0f: Nightly time budget reached; remaining values retained
 - product / candidate-87f7c8f440885be84614: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-f376ac539dc7530e16fe: Recorded model title changed; product identity needs review
 - product / candidate-b3a8df0dc7d5ab4b37d9: Exact variant no longer appears in the retailer catalogue
@@ -2073,11 +1948,8 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-0e65cede8315ff474949: Exact variant no longer appears in the retailer catalogue
 - product / candidate-299cb76cc62fd29f24b5: Exact variant no longer appears in the retailer catalogue
 - product / candidate-aacfd6977afa9ee2c50d: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-c4ae0c338a197502c032: Nightly time budget reached; remaining values retained
 - product / candidate-10d2e4750889954bf5b6: Recorded model title changed; product identity needs review
-- image / candidate-708641d822d030e444c9: Nightly time budget reached; remaining values retained
 - product / candidate-6e38c57f3b6a49546c8f: Recorded variant title changed; review the colour/pack before updating
-- image / candidate-8275be6fe650ae6aeb5e: Nightly time budget reached; remaining values retained
 - product / candidate-5a59f72611a7bd68f7dc: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-f680c3eb4057104c7307: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-3a93370223884718ef5f: Exact variant no longer appears in the retailer catalogue
@@ -2598,26 +2470,90 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-047b01fa328abf8273c2: Recorded model title changed; product identity needs review
 - product / candidate-e71dec268560e56d48a0: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-dabe35a147152399b2f9: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-dabe35a147152399b2f9: Nightly time budget reached; remaining values retained
+- image / candidate-46f213b2979aed7800bc: Nightly time budget reached; remaining values retained
+- image / candidate-9409ddf894030a1ebf1c: Nightly time budget reached; remaining values retained
+- image / candidate-5693f53178da3354cd72: Nightly time budget reached; remaining values retained
 - product / candidate-f805df878945f4153f36: Recorded model title changed; product identity needs review
+- image / candidate-f805df878945f4153f36: Nightly time budget reached; remaining values retained
+- image / candidate-055457a394f2aeed7899: Nightly time budget reached; remaining values retained
+- image / candidate-a04e76a12d13e09b9acc: Nightly time budget reached; remaining values retained
+- image / candidate-839d90f5dcd439e80126: Nightly time budget reached; remaining values retained
+- image / candidate-b39df4c3aff82fe0c6c7: Nightly time budget reached; remaining values retained
+- image / candidate-efd0ba36ee629e155510: Nightly time budget reached; remaining values retained
+- image / candidate-3ec0a6e0842f3b400c1d: Nightly time budget reached; remaining values retained
+- image / candidate-c78f267b6d6d22d8663f: Nightly time budget reached; remaining values retained
 - product / candidate-f97896eba59280adc7f4: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-f97896eba59280adc7f4: Nightly time budget reached; remaining values retained
+- image / candidate-01d49601987f37a0cae2: Nightly time budget reached; remaining values retained
+- image / candidate-c2aa0cfae695590c004e: Nightly time budget reached; remaining values retained
+- image / candidate-dbcaabad81fa4d9e6f7d: Nightly time budget reached; remaining values retained
+- image / candidate-7e48b46fe3ccc9639524: Nightly time budget reached; remaining values retained
+- image / candidate-80a353f5e85b0eb38d1a: Nightly time budget reached; remaining values retained
+- image / candidate-60e8cc96bcf4055be4e0: Nightly time budget reached; remaining values retained
 - product / candidate-c519637bc752642336d1: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-952683a5886ed182f7b1: Nightly time budget reached; remaining values retained
+- image / candidate-421f0b11853548a287e5: Nightly time budget reached; remaining values retained
 - product / candidate-a3e90d87d4a8794cfe42: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-a3e90d87d4a8794cfe42: Nightly time budget reached; remaining values retained
+- image / candidate-71dbeb554c2a6b0338d4: Nightly time budget reached; remaining values retained
+- image / candidate-789575646c17bc4ef6be: Nightly time budget reached; remaining values retained
 - product / candidate-a85a0cfaadb522bb83b5: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-a85a0cfaadb522bb83b5: Nightly time budget reached; remaining values retained
+- image / candidate-842a3143dc0d23807d20: Nightly time budget reached; remaining values retained
+- image / candidate-93879c010f7c3c7ad1cc: Nightly time budget reached; remaining values retained
 - product / candidate-b36f4626822123be2045: Recorded model title changed; product identity needs review
+- image / candidate-b36f4626822123be2045: Nightly time budget reached; remaining values retained
+- image / candidate-4f0a105bae9063461f23: Nightly time budget reached; remaining values retained
 - product / candidate-cd3861850a70d80a43b7: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-cd3861850a70d80a43b7: Nightly time budget reached; remaining values retained
+- image / candidate-2bff7568936551c499ea: Nightly time budget reached; remaining values retained
+- image / candidate-a226c4c2f607c8fe3fb0: Nightly time budget reached; remaining values retained
 - product / candidate-d6bfb2263d624c1bdcb2: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-d6bfb2263d624c1bdcb2: Nightly time budget reached; remaining values retained
+- image / candidate-18f62699cc541c772dcb: Nightly time budget reached; remaining values retained
+- image / candidate-0bc2b497bc60e9f8f165: Nightly time budget reached; remaining values retained
+- image / candidate-7f54b763d40d6c0ebd55: Nightly time budget reached; remaining values retained
+- image / candidate-2fa0274af92f1419fdf5: Nightly time budget reached; remaining values retained
 - product / candidate-cedfd58ead51746b7e8c: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-cedfd58ead51746b7e8c: Nightly time budget reached; remaining values retained
+- image / candidate-c2a264bfe2e872c7a5ca: Nightly time budget reached; remaining values retained
+- image / candidate-ae29231a140ddb3d84d6: Nightly time budget reached; remaining values retained
 - product / candidate-edd53d24a4f7e5a2a6f0: Exact variant no longer appears in the retailer catalogue
+- image / candidate-ed7e960be5affd103746: Nightly time budget reached; remaining values retained
+- image / candidate-6299cead1adb35f5e993: Nightly time budget reached; remaining values retained
 - product / candidate-53700a4a99b844cef368: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-53700a4a99b844cef368: Nightly time budget reached; remaining values retained
+- image / candidate-a4cee43382b3fb92a481: Nightly time budget reached; remaining values retained
+- image / candidate-c1fbb50a2156df4f7540: Nightly time budget reached; remaining values retained
+- image / candidate-5dab789ad50350e108d0: Nightly time budget reached; remaining values retained
+- image / candidate-56ef3c9476984e2c6c35: Nightly time budget reached; remaining values retained
+- image / candidate-1e73fcb9b705ac52a6cd: Nightly time budget reached; remaining values retained
 - product / candidate-ac35dee4468bfd10a533: Exact variant no longer appears in the retailer catalogue
+- image / candidate-529f0dca3f10fffc387f: Nightly time budget reached; remaining values retained
+- image / candidate-6ee18efaa603f9e57b06: Nightly time budget reached; remaining values retained
 - product / candidate-10f234b756d9ac2be9b2: Source does not state the material pack weight; listing skipped
+- image / candidate-8990674f25927d767372: Nightly time budget reached; remaining values retained
+- image / candidate-d6a49c587734fa5cd220: Nightly time budget reached; remaining values retained
 - product / candidate-7afbf2869a838de895cc: Source does not state the material pack weight; listing skipped
+- image / candidate-7afbf2869a838de895cc: Nightly time budget reached; remaining values retained
 - product / candidate-f7f4b3e27dd6d8f8ba9f: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-f7f4b3e27dd6d8f8ba9f: Nightly time budget reached; remaining values retained
+- image / candidate-7fbca3db675050d4be07: Nightly time budget reached; remaining values retained
 - product / candidate-4f8c7c3b8cff1500c9d5: Exact variant no longer appears in the retailer catalogue
+- image / candidate-f2f86701ecb2945ebd10: Nightly time budget reached; remaining values retained
 - product / candidate-cbd1062b1c64671cbc6f: Exact variant no longer appears in the retailer catalogue
+- image / candidate-e47981f737deb2f0c7b6: Nightly time budget reached; remaining values retained
 - product / candidate-3960e179e1c8c2a77a90: Recorded model title changed; product identity needs review
+- image / candidate-3960e179e1c8c2a77a90: Nightly time budget reached; remaining values retained
+- image / candidate-57560d78f2e1646420cd: Nightly time budget reached; remaining values retained
 - product / candidate-4585240bf809000eb4bf: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-4585240bf809000eb4bf: Nightly time budget reached; remaining values retained
+- image / candidate-eef9c3772339ea106754: Nightly time budget reached; remaining values retained
+- image / candidate-6426cc310f1e59b90f56: Nightly time budget reached; remaining values retained
 - product / candidate-d8244f92e5c2d5e450bb: Exact variant no longer appears in the retailer catalogue
+- image / candidate-fd110e99b54e12cfb906: Nightly time budget reached; remaining values retained
+- image / candidate-ee600983ffd1e2830342: Nightly time budget reached; remaining values retained
 - product / candidate-09914f7b3c03d894d4ca: Exact variant no longer appears in the retailer catalogue
 - product / candidate-4530b505c7bf84fa09a7: Exact variant no longer appears in the retailer catalogue
 - product / candidate-ad09470bb43da05a2b1b: Recorded variant title changed; review the colour/pack before updating
@@ -3579,6 +3515,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-cc3dc8081fcfcb88c41f: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-990342462acbfb143ef7: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-dc5aabf30af5f5f27f65: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-94ccfc00df2e21158b20: Nightly time budget reached; remaining values retained
 - product / candidate-5bef455fcee82b65aba2: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-9433fd35ecf612365491: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-76ecd17159fcdf8e5504: Recorded variant title changed; review the colour/pack before updating
@@ -3634,6 +3571,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-2f3e48b973bfe1ee3045: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-9d6997426c32e73492c1: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-be9b6d508ce771d4a1a7: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-0864db40b12f76901564: Nightly time budget reached; remaining values retained
 - product / candidate-546ddc8bbd0b7c24f2fb: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-c5708e1d8e8a24609c8f: Source does not state the material pack weight; listing skipped
 - product / candidate-470b94a37ab83918d6c4: Source does not state the material pack weight; listing skipped
@@ -3655,6 +3593,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-40b9effb1a6767f44ded: Exact variant no longer appears in the retailer catalogue
 - product / candidate-0b5c7ef4365fef0192de: Exact variant no longer appears in the retailer catalogue
 - product / candidate-8116384453c82b7ec31a: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-fb9c09aca5851861e50b: Nightly time budget reached; remaining values retained
 - product / candidate-6f3dd5d978461e3624e6: Source does not state the material pack weight; listing skipped
 - product / candidate-5aef8749aa361131aa25: Exact variant no longer appears in the retailer catalogue
 - product / candidate-31308d5ca044b1b49f84: Source does not state the material pack weight; listing skipped
@@ -3665,6 +3604,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-8ab751e1ccac14b4a8fc: Exact variant no longer appears in the retailer catalogue
 - product / candidate-d828a5b72fb74598dd58: Exact variant no longer appears in the retailer catalogue
 - product / candidate-ea74d0f83cba772a3eb3: Exact variant no longer appears in the retailer catalogue
+- image / candidate-aa357c54577f112d07ca: Nightly time budget reached; remaining values retained
 - product / candidate-c03c9fa03e1d0a1e3ad3: Source does not state the material pack weight; listing skipped
 - product / candidate-6cf254807b268f8711a2: Exact variant no longer appears in the retailer catalogue
 - product / candidate-e2588ed9c8fbe1941310: Source does not state the material pack weight; listing skipped
@@ -3674,6 +3614,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-7683c22c611316fa2d11: Exact variant no longer appears in the retailer catalogue
 - product / candidate-db9a826727211e3535d0: Exact variant no longer appears in the retailer catalogue
 - product / candidate-394295978e8011573ca8: Exact variant no longer appears in the retailer catalogue
+- image / candidate-1fce8fb30be6679d72e7: Nightly time budget reached; remaining values retained
 - product / candidate-49ed89f545874ba674ce: Source does not state the material pack weight; listing skipped
 - product / candidate-4fe36b4059df84c1d227: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-b59ea3e1fb94774ec257: Exact variant no longer appears in the retailer catalogue
@@ -3688,12 +3629,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-8924ef0f4208237292de: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-c6ae0f890543b528d37e: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-6394aeb1e8ee03735ce8: Exact variant no longer appears in the retailer catalogue
+- image / candidate-82dd2dfac821855bc67d: Nightly time budget reached; remaining values retained
 - product / candidate-42d6f8f37cf0d1419511: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-a5032845bf0ca5dc5b80: Exact variant no longer appears in the retailer catalogue
 - product / candidate-5f36b3c491726799df21: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-0d789f046ede8f48b64e: Exact variant no longer appears in the retailer catalogue
 - product / candidate-c4acd180cee5e067a775: Exact variant no longer appears in the retailer catalogue
 - product / candidate-0d299a7fd1f176b48b7c: Exact variant no longer appears in the retailer catalogue
+- image / candidate-fffa01eb0e746cf2e362: Nightly time budget reached; remaining values retained
 - product / candidate-e5a2515706e67aad8b05: Source does not state the material pack weight; listing skipped
 - product / candidate-7c58a315512d40a9e968: Source does not state the material pack weight; listing skipped
 - product / candidate-8d04d792e386edc96bbf: Source does not state the material pack weight; listing skipped
@@ -3702,6 +3645,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-53d092c2a0d4969b0086: Exact variant no longer appears in the retailer catalogue
 - product / candidate-89d1376f11bcfa75b28d: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-99cec418ed617bfd6259: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-8ae8c997fc869bfc32a8: Nightly time budget reached; remaining values retained
 - product / candidate-a7ccfd90c86fc95a7999: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-080b6b43f5732f3c6b8d: Source does not state the material pack weight; listing skipped
 - product / candidate-10ea3c0ecbcf36ba7838: Source does not state the material pack weight; listing skipped
@@ -3709,30 +3653,45 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-132ca9786077b7ad1f78: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-a8a8814659a5567cf318: Exact variant no longer appears in the retailer catalogue
 - product / candidate-e8eb1dae7f0f27c7f547: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-b54d885cae9a2dabff74: Nightly time budget reached; remaining values retained
 - product / candidate-724a17c78b59d4ba7f00: Source does not state the material pack weight; listing skipped
 - product / candidate-3dc8fbbff88f49560685: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-21912ec0a2559db6fc41: Exact variant no longer appears in the retailer catalogue
 - product / candidate-8cb35a9b0d47f429b528: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-fa0ffe4234f4c064e637: Nightly time budget reached; remaining values retained
 - product / candidate-77636b44f29126b2f5b5: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-3d072a603282a140ae7d: Exact variant no longer appears in the retailer catalogue
+- image / candidate-6131045138e4318565bf: Nightly time budget reached; remaining values retained
 - product / candidate-1ada39485133cc52c225: Exact variant no longer appears in the retailer catalogue
 - product / candidate-97aab3cbfed33c952166: Exact variant no longer appears in the retailer catalogue
 - product / candidate-aebbd682156d2e7d1c90: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-7252de1d3a22d6c8202e: Nightly time budget reached; remaining values retained
 - product / candidate-9b968c91c08d315e6f2d: Exact variant no longer appears in the retailer catalogue
+- image / candidate-64d3da0368d25e095120: Nightly time budget reached; remaining values retained
 - product / candidate-18157105e940943cd7f0: Exact variant no longer appears in the retailer catalogue
 - product / candidate-9b857c7147532088f53b: Exact variant no longer appears in the retailer catalogue
+- image / candidate-ce9cc472c65dbbd088f3: Nightly time budget reached; remaining values retained
 - product / candidate-9556b4024c7d16cc0ee5: Exact variant no longer appears in the retailer catalogue
 - product / candidate-a82d1321f5ad628c543b: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-fe1a0005da1719f992c7: Nightly time budget reached; remaining values retained
 - product / candidate-b6d852e6f4f96eb3bb17: Exact variant no longer appears in the retailer catalogue
 - product / candidate-d8dfd2b3c252d00c10f4: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-0ec1c60c942d2f1cf745: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-895d2121157a88a02b5c: Nightly time budget reached; remaining values retained
+- image / candidate-6b82f22d319bf468e8cc: Nightly time budget reached; remaining values retained
 - product / candidate-380bfae02348b7a0e393: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-2bc4a17f84928ac6889b: Nightly time budget reached; remaining values retained
+- image / candidate-779b18cced640e4397d1: Nightly time budget reached; remaining values retained
+- image / candidate-a0395d225a7f06f57b53: Nightly time budget reached; remaining values retained
 - product / candidate-ffa3d30657f9241eb29f: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-96ff5e34fc434cf51ad6: Exact variant no longer appears in the retailer catalogue
+- image / candidate-0f8dfc3875d422e89192: Nightly time budget reached; remaining values retained
+- image / candidate-698255e0164f81af0f22: Nightly time budget reached; remaining values retained
 - product / candidate-dbb55eca9c67d403e312: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-0e74b6002af40fed1845: Exact variant no longer appears in the retailer catalogue
 - product / candidate-e2152fbc851c9019fea6: Exact variant no longer appears in the retailer catalogue
 - product / candidate-292c29d535e154709183: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-2f24a965596b5ca50770: Nightly time budget reached; remaining values retained
 - product / candidate-1c4aae59d7851c60edde: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-ceb2efa69d25acfc0b34: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-f13017ad519157a2786e: Recorded variant title changed; review the colour/pack before updating
@@ -3746,38 +3705,129 @@ Checked: 2026-12-03T23:18:04+00:00
 - product / candidate-62542492502d568e6955: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-a8ddaf2aac58b7518c9f: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-9929ef38ab6f91cda35d: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-ab4ce36f8eb0a5981b0f: Nightly time budget reached; remaining values retained
 - product / candidate-2dfaae5489c72edd07d7: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-c0c6b5fdfe0de00ba96c: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-257ef37e7a2254209d00: Recorded variant title changed; review the colour/pack before updating
 - product / candidate-c8f3e89cf47f99d95049: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-82cb51ed855ba48c0e62: Nightly time budget reached; remaining values retained
 - product / candidate-bf8a0b30e1a05919cd12: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-b94a18fb9764920b1e54: Nightly time budget reached; remaining values retained
+- image / candidate-c1c1bf3b863c7f65a0f1: Nightly time budget reached; remaining values retained
 - product / candidate-06e4c638c527283e9f60: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-91fad168bcaf4ceb9f46: Nightly time budget reached; remaining values retained
+- image / candidate-ced4b91a6d9fc8e6d087: Nightly time budget reached; remaining values retained
 - product / candidate-25a8e4c6398731a3027b: Exact variant no longer appears in the retailer catalogue
+- image / candidate-c05694df7243e671d3e8: Nightly time budget reached; remaining values retained
 - product / candidate-2d026f0f0fc2fe4b0ff8: Recorded variant title changed; review the colour/pack before updating
+- image / candidate-1539dd62d0ab89ef0523: Nightly time budget reached; remaining values retained
+- image / candidate-f576f06cd8fcffe2a705: Nightly time budget reached; remaining values retained
+- image / candidate-b86e89f5a8b84e3dd4b8: Nightly time budget reached; remaining values retained
+- image / candidate-0662c67d0c6b5c626d38: Nightly time budget reached; remaining values retained
+- image / candidate-1c5550c58bee35657699: Nightly time budget reached; remaining values retained
+- image / candidate-86fa0446e0570e65749e: Nightly time budget reached; remaining values retained
+- image / candidate-4e1c47cb165bab27b145: Nightly time budget reached; remaining values retained
+- image / candidate-2a443fe5638c28aaa8c4: Nightly time budget reached; remaining values retained
 - product / candidate-72687a5e8a934ab6e7b3: Exact variant no longer appears in the retailer catalogue
+- image / candidate-bc50ef15d7b532ba7104: Nightly time budget reached; remaining values retained
+- image / candidate-dcf485def957bc4335a1: Nightly time budget reached; remaining values retained
+- image / candidate-7d5aa7f6faf6fe9838dd: Nightly time budget reached; remaining values retained
+- image / candidate-19ee096b6ba5df26243c: Nightly time budget reached; remaining values retained
+- image / candidate-e64294e5ab209a04e1dd: Nightly time budget reached; remaining values retained
+- image / candidate-d6986aefb90e6329237d: Nightly time budget reached; remaining values retained
+- image / candidate-58c5fa9516dc3f932868: Nightly time budget reached; remaining values retained
+- image / candidate-946b35828fc56b5cd2cb: Nightly time budget reached; remaining values retained
+- image / candidate-fe5797f9e85e5f85df11: Nightly time budget reached; remaining values retained
 - product / candidate-37c35fb0712fb2faa48f: Exact variant no longer appears in the retailer catalogue
+- image / candidate-7b64290b488eaaa67146: Nightly time budget reached; remaining values retained
 - product / candidate-e8b9f6f8e090197a0659: Exact variant no longer appears in the retailer catalogue
 - product / candidate-ac4b99b7868f21a24da0: Exact variant no longer appears in the retailer catalogue
 - product / candidate-d38c46587506da691106: Exact variant no longer appears in the retailer catalogue
 - product / candidate-c63eabb5ea959c9d689c: Exact variant no longer appears in the retailer catalogue
 - product / candidate-27942bd5da9a218bcffa: Exact variant no longer appears in the retailer catalogue
+- image / candidate-71d27fd51b034ed436ae: Nightly time budget reached; remaining values retained
+- image / candidate-db967001ba0e0cfb5bbd: Nightly time budget reached; remaining values retained
+- image / candidate-2f71355b99d98dcba114: Nightly time budget reached; remaining values retained
+- image / candidate-b43442e45573469bed5a: Nightly time budget reached; remaining values retained
 - product / candidate-4b7b375cbb691cc2560e: Exact variant no longer appears in the retailer catalogue
+- image / candidate-e8927c8e7377763c2dbb: Nightly time budget reached; remaining values retained
+- image / candidate-b393f8054f197ef6ff1a: Nightly time budget reached; remaining values retained
+- image / candidate-251ee2f850c44b36c8af: Nightly time budget reached; remaining values retained
+- image / candidate-2a59aed58fccccc205cb: Nightly time budget reached; remaining values retained
+- image / candidate-a5ac976344ed06d33572: Nightly time budget reached; remaining values retained
+- image / candidate-ae1bfeab2474c971a61e: Nightly time budget reached; remaining values retained
+- image / candidate-988332ee2938e6c10525: Nightly time budget reached; remaining values retained
+- image / candidate-9a925fd7f70fdf2ef506: Nightly time budget reached; remaining values retained
+- image / candidate-8769e9b04db9af7afc3a: Nightly time budget reached; remaining values retained
 - product / candidate-d02fe8049d4ea311f33d: Exact variant no longer appears in the retailer catalogue
+- image / candidate-f3c1644948b61c868d23: Nightly time budget reached; remaining values retained
+- image / candidate-fedc3e17a4bdff75da8f: Nightly time budget reached; remaining values retained
+- image / candidate-4485135f74e0beaf19bb: Nightly time budget reached; remaining values retained
+- image / candidate-1834bc0f5721f0e2a22b: Nightly time budget reached; remaining values retained
+- image / candidate-05c0776a9038ef3ed8f2: Nightly time budget reached; remaining values retained
+- image / candidate-ad26414694a6040b8513: Nightly time budget reached; remaining values retained
+- image / candidate-c752618620b80d36f324: Nightly time budget reached; remaining values retained
+- image / candidate-1b24d9d93827f6185846: Nightly time budget reached; remaining values retained
+- image / candidate-49817adf515d275e3cb5: Nightly time budget reached; remaining values retained
 - product / candidate-ded124b3eb6de8c00d20: Exact variant no longer appears in the retailer catalogue
+- image / candidate-9eb36a2ef87aa29a1bef: Nightly time budget reached; remaining values retained
+- image / candidate-cfb37bb4d33913d87025: Nightly time budget reached; remaining values retained
+- image / candidate-fe5d48f9f2f927c18ec9: Nightly time budget reached; remaining values retained
+- image / candidate-0beb85bb82b82c2f3b2d: Nightly time budget reached; remaining values retained
+- image / candidate-83631890d2922933c70c: Nightly time budget reached; remaining values retained
+- image / candidate-ee7779811443d6e4841e: Nightly time budget reached; remaining values retained
+- image / candidate-8e14db0af351d9b25592: Nightly time budget reached; remaining values retained
+- image / candidate-1f00404acdeaeaab8fc9: Nightly time budget reached; remaining values retained
+- image / candidate-f9e910711584d5ae406a: Nightly time budget reached; remaining values retained
+- image / candidate-c60ce354a90da068d7c4: Nightly time budget reached; remaining values retained
 - product / candidate-ddbe1f093b663a982003: Exact variant no longer appears in the retailer catalogue
 - product / candidate-8e41a6f8f775a48211ef: Exact variant no longer appears in the retailer catalogue
 - product / candidate-d4f27ea514d2a7e19524: Exact variant no longer appears in the retailer catalogue
+- image / candidate-9454e1d14e043178da83: Nightly time budget reached; remaining values retained
+- image / candidate-7fbd7095454d68185fe4: Nightly time budget reached; remaining values retained
+- image / candidate-7d39d5b1f5ade18c4d02: Nightly time budget reached; remaining values retained
 - product / candidate-4c37cf8a48abb16b7055: Exact variant no longer appears in the retailer catalogue
+- image / candidate-6a5c0ccbc72bc2dd1538: Nightly time budget reached; remaining values retained
+- image / candidate-a49064cdd49ccc08ea32: Nightly time budget reached; remaining values retained
+- image / candidate-cc56be45781a039042d4: Nightly time budget reached; remaining values retained
+- image / candidate-d3eff2ba9bbad8ce5a6d: Nightly time budget reached; remaining values retained
+- image / candidate-3668a89fca5a42390056: Nightly time budget reached; remaining values retained
+- image / candidate-9a3b269e83b8089a609e: Nightly time budget reached; remaining values retained
+- image / candidate-8e8d5a5502b775b9810a: Nightly time budget reached; remaining values retained
+- image / candidate-a2e5efad7292119b5ecc: Nightly time budget reached; remaining values retained
 - product / candidate-f68cfac82e704a2ed531: Exact variant no longer appears in the retailer catalogue
+- image / candidate-f7b018a8d2f44fe8021c: Nightly time budget reached; remaining values retained
+- image / candidate-19ad08849466ebdf8336: Nightly time budget reached; remaining values retained
+- image / candidate-75ac5f77efbe24c44344: Nightly time budget reached; remaining values retained
 - product / candidate-8fe5853f5e117445fdc0: Exact variant no longer appears in the retailer catalogue
+- image / candidate-1c8f7153a14751ec69bf: Nightly time budget reached; remaining values retained
+- image / candidate-7ff859b015f810c45ddb: Nightly time budget reached; remaining values retained
+- image / candidate-849842d98de9f0d5bede: Nightly time budget reached; remaining values retained
 - product / candidate-1975c14e3a1dd5549dc0: Exact variant no longer appears in the retailer catalogue
+- image / candidate-13808a118f509c92520e: Nightly time budget reached; remaining values retained
+- image / candidate-8a901926bc252b1a59e9: Nightly time budget reached; remaining values retained
+- image / candidate-904d94413f539840697e: Nightly time budget reached; remaining values retained
 - product / candidate-1af7ae0d22b077ee9350: Exact variant no longer appears in the retailer catalogue
+- image / candidate-bcd2246ebacaaa83b4cf: Nightly time budget reached; remaining values retained
+- image / candidate-c1970c21230a3ea8be4e: Nightly time budget reached; remaining values retained
+- image / candidate-c9a6e38185b2263d49b5: Nightly time budget reached; remaining values retained
+- image / candidate-405aa32d7c95f5dc0b07: Nightly time budget reached; remaining values retained
+- image / candidate-ff49dd45ccda3ce51cc5: Nightly time budget reached; remaining values retained
+- image / candidate-56c50849a48a47c9d8bb: Nightly time budget reached; remaining values retained
+- image / candidate-20bdc154937896dc0590: Nightly time budget reached; remaining values retained
+- image / candidate-ba22abdaceb1db226207: Nightly time budget reached; remaining values retained
+- image / candidate-10e8af60f2ec3b4c4163: Nightly time budget reached; remaining values retained
 - product / candidate-e392de68a033310cfdde: Exact variant no longer appears in the retailer catalogue
+- image / candidate-407efda6e3d4de843423: Nightly time budget reached; remaining values retained
+- image / candidate-1743acc78038deef5da9: Nightly time budget reached; remaining values retained
+- image / candidate-54544fef6902f2c8adb4: Nightly time budget reached; remaining values retained
+- image / candidate-17e70ca759ba46f636ea: Nightly time budget reached; remaining values retained
 - image / candidate-8408d90f94cc337be5fe: Nightly time budget reached; remaining values retained
 - image / candidate-4ecf19b3451d0c863d58: Nightly time budget reached; remaining values retained
 - image / candidate-1b3df5f7950b65529d32: Nightly time budget reached; remaining values retained
 - image / candidate-834346aa9cd99df4d5f3: Nightly time budget reached; remaining values retained
 - image / candidate-793da551724b670ecfdb: Nightly time budget reached; remaining values retained
+- image / candidate-fd57357d0467b1c09371: Nightly time budget reached; remaining values retained
 - image / candidate-435a72958cc3eadaa602: Nightly time budget reached; remaining values retained
 - image / candidate-6ecbc812080aa4bf96ae: Nightly time budget reached; remaining values retained
 - image / candidate-26f53e9d1e65ff0fc1c7: Nightly time budget reached; remaining values retained
@@ -3785,11 +3835,13 @@ Checked: 2026-12-03T23:18:04+00:00
 - image / candidate-f3e147c02ca65e4eebec: Nightly time budget reached; remaining values retained
 - image / candidate-797191ddcbaf991f7dec: Nightly time budget reached; remaining values retained
 - image / candidate-700e01683fb154e15b7f: Nightly time budget reached; remaining values retained
+- image / candidate-f7819fea2efe5fcf7dec: Nightly time budget reached; remaining values retained
 - image / candidate-994cc29304d526198f6f: Nightly time budget reached; remaining values retained
 - image / candidate-4d595085b9ad91aeed68: Nightly time budget reached; remaining values retained
 - image / candidate-ef4c46747554b1a090a6: Nightly time budget reached; remaining values retained
 - image / candidate-3cca54f004e07d67d36d: Nightly time budget reached; remaining values retained
 - image / candidate-3c4f214e9e4f76fa397e: Nightly time budget reached; remaining values retained
+- image / candidate-4ec14787197a3915f43e: Nightly time budget reached; remaining values retained
 - image / candidate-dfb502bf3dba2153dfac: Nightly time budget reached; remaining values retained
 - image / candidate-cfe36929846ba8aad7e9: Nightly time budget reached; remaining values retained
 - image / candidate-f9f77f64a960a4de41c4: Nightly time budget reached; remaining values retained
@@ -3884,6 +3936,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - image / candidate-d66a551eeea422737dd1: Nightly time budget reached; remaining values retained
 - product / candidate-b9c5e66d61ce75a632eb: Exact variant no longer appears in the retailer catalogue
 - image / candidate-2fb82087a15f8614d58f: Nightly time budget reached; remaining values retained
+- image / candidate-4dc0e53c2eb3148c292e: Nightly time budget reached; remaining values retained
 - product / candidate-9335d49ecadf4e7d1a10: Exact variant no longer appears in the retailer catalogue
 - product / candidate-2de9d988be6acfa87c9e: Exact variant no longer appears in the retailer catalogue
 - product / candidate-63c7d0c989e0608c8b5e: Exact variant no longer appears in the retailer catalogue
@@ -3958,7 +4011,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - discovery / esun-uk: Nightly time budget reached; remaining values retained
 - discovery / 3dqf-uk: Nightly time budget reached; remaining values retained
 - discovery / 3d-printz: Nightly time budget reached; remaining values retained
-- new-product / candidate-f6afaf71dde181467738: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-6b508dac07ca638b7901: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-09082425bb1cb7089087: Cannot confirm that the product is a material or printer
 - new-product / candidate-c63cc1a9ce9516a8f607: Cannot confirm that the product is a material or printer
 - new-product / candidate-6c558d66fc27c9ddb595: Nightly time budget reached; remaining values retained
@@ -3969,16 +4022,16 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-3cdcf3c9a3610b9f14b6: Nightly time budget reached; remaining values retained
 - new-product / candidate-f50bd537cb319a30c3e0: Nightly time budget reached; remaining values retained
 - new-product / candidate-7269a2b1e64f09784422: No verified product image URL
-- new-product / candidate-5f16188d4d3f4bfed977: Nightly time budget reached; remaining values retained
+- new-product / candidate-9fa7ea4138a36295df20: Nightly time budget reached; remaining values retained
 - new-product / candidate-19b2add6caca11311855: Nightly time budget reached; remaining values retained
 - new-product / candidate-d38ef1e6e2b02d4e0cf9: Source does not state the material pack weight; listing skipped
 - new-product / candidate-2e96ddba614ea5e31167: Pack weight is ambiguous; listing skipped
 - new-product / candidate-5c9bad509369a8abeb6f: Nightly time budget reached; remaining values retained
 - new-product / candidate-0f7c7041a3528dd3f7d5: Nightly time budget reached; remaining values retained
 - new-product / candidate-c5b502c05fb8cd80fefb: Nightly time budget reached; remaining values retained
-- new-product / candidate-e5bd352c03068cd710e2: Nightly time budget reached; remaining values retained
+- new-product / candidate-1db4fbca1cf1ae2af223: Nightly time budget reached; remaining values retained
 - new-product / candidate-6ed6e12a49a216e7a31c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-759350363df071283761: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-6280151d9410ef8694dc: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-2de219742ffe920749ff: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-751c1133dfd24ae2a3ef: Cannot confirm that the product is a material or printer
 - new-product / candidate-cdef1de6d1730d03c279: Nightly time budget reached; remaining values retained
@@ -3989,7 +4042,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-ed398141cf9889704f77: Nightly time budget reached; remaining values retained
 - new-product / candidate-8caa010446f0e7ef4255: Nightly time budget reached; remaining values retained
 - new-product / candidate-2fbf10455172358cc8cd: Cannot confirm that the product is a material or printer
-- new-product / candidate-8d95fe998ada48255530: Nightly time budget reached; remaining values retained
+- new-product / candidate-e295b2b47567e7ce94f9: Nightly time budget reached; remaining values retained
 - new-product / candidate-3382073bb0021ee0aa2f: Nightly time budget reached; remaining values retained
 - new-product / candidate-7b4c238f26c30a9b9690: Source does not state the material pack weight; listing skipped
 - new-product / candidate-626f6ffb4ad79ca74fb4: Source does not state the material pack weight; listing skipped
@@ -3997,7 +4050,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-c64641a9b6f3391f5155: Nightly time budget reached; remaining values retained
 - new-product / candidate-3a2c8203e56e4caa5865: Nightly time budget reached; remaining values retained
 - new-product / candidate-0dfc22adcebe23c1d513: Source does not state the material pack weight; listing skipped
-- new-product / candidate-5663ca3eab2a4101c918: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-1e68d5aebee5bfaef600: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-2221aba97ffead630514: Cannot confirm that the product is a material or printer
 - new-product / candidate-c671fa478b7fe142c392: Cannot confirm that the product is a material or printer
 - new-product / candidate-4245bb7df03baf4777d3: Nightly time budget reached; remaining values retained
@@ -4008,16 +4061,16 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-8a144ce0fd1e775f869e: Nightly time budget reached; remaining values retained
 - new-product / candidate-a83530ea1ef297bbf6b2: Nightly time budget reached; remaining values retained
 - new-product / candidate-7af2a9ac7bffa63715f6: Cannot confirm that the product is a material or printer
-- new-product / candidate-02fb7834507faa7ab965: Nightly time budget reached; remaining values retained
+- new-product / candidate-c69badac3ba6529a197d: Nightly time budget reached; remaining values retained
 - new-product / candidate-7895ac55754f90a43c59: Nightly time budget reached; remaining values retained
 - new-product / candidate-f30fc7ab4115d53e3551: Source does not state the material pack weight; listing skipped
 - new-product / candidate-acf1a16df1e82233f96f: Pack weight is ambiguous; listing skipped
 - new-product / candidate-00d691390547fac947ad: Nightly time budget reached; remaining values retained
 - new-product / candidate-08840d77d7bacf07edde: Nightly time budget reached; remaining values retained
 - new-product / candidate-6a6fa77fd4be78d17565: Nightly time budget reached; remaining values retained
-- new-product / candidate-76fbe165198fd31fec96: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-12a4e44cf7d060ade039: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-837740bde275395aeae4: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c55f184fadee83c544d6: Pack weight outside the supported range
+- new-product / candidate-bc236d00aa28d79f6c6b: Pack weight outside the supported range
 - new-product / candidate-ab2dda6617b9216e8abe: Cannot confirm that the product is a material or printer
 - new-product / candidate-ba9bebde0ef572eff3a2: No verified product image URL
 - new-product / candidate-ab9a05d1b1533b08a4b3: Nightly time budget reached; remaining values retained
@@ -4028,16 +4081,16 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-dbf9de0175401ebdfb7a: Nightly time budget reached; remaining values retained
 - new-product / candidate-9ff5ee235ebff7197e3e: Nightly time budget reached; remaining values retained
 - new-product / candidate-3e6fd1e349d4a5b69754: Cannot confirm that the product is a material or printer
-- new-product / candidate-51e0479b668ec57a6303: Nightly time budget reached; remaining values retained
+- new-product / candidate-b64d474b04b78ce003b5: Nightly time budget reached; remaining values retained
 - new-product / candidate-8a4dcec7abd6d63a9948: Nightly time budget reached; remaining values retained
 - new-product / candidate-20811143d4c8d331c827: Source does not state the material pack weight; listing skipped
 - new-product / candidate-4bbea4f5c5b29a2f96d0: Pack weight is ambiguous; listing skipped
 - new-product / candidate-b11e4c94364add54ebec: Nightly time budget reached; remaining values retained
 - new-product / candidate-268efc0b49d232698da0: Nightly time budget reached; remaining values retained
 - new-product / candidate-16fd16d1b7e78514073e: Nightly time budget reached; remaining values retained
-- new-product / candidate-8b65b60365b9b33b9037: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-43307eb63ce7e237c4d7: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-06383d4b14e0c1eae2b4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-4653726fc28e9d1816f2: No verified product image URL
+- new-product / candidate-158829ef68ad27724685: No verified product image URL
 - new-product / candidate-1f3084e8b8d1d97bb651: Cannot confirm that the product is a material or printer
 - new-product / candidate-37b35ddb47116992a67c: Cannot confirm that the product is a material or printer
 - new-product / candidate-8110e594e4fa6f916d7e: Nightly time budget reached; remaining values retained
@@ -4048,16 +4101,16 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-61bc3ac8fbc3175d4930: Nightly time budget reached; remaining values retained
 - new-product / candidate-62bee27d999998dc1975: Nightly time budget reached; remaining values retained
 - new-product / candidate-6ad1d41a066ae3a92c71: Cannot confirm that the product is a material or printer
-- new-product / candidate-63948bca9f707b738e02: Nightly time budget reached; remaining values retained
+- new-product / candidate-f10b8a472f9ad5e359b7: Nightly time budget reached; remaining values retained
 - new-product / candidate-550c023853126dd6b38a: Nightly time budget reached; remaining values retained
 - new-product / candidate-e3b951e190310be5cc1d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-48e6426ee65e3c26e2b8: Pack weight is ambiguous; listing skipped
 - new-product / candidate-1c26615eb28cb254a26b: Nightly time budget reached; remaining values retained
 - new-product / candidate-0619b53c9ecf35136174: Nightly time budget reached; remaining values retained
 - new-product / candidate-0161c4068eaf541f2f19: Nightly time budget reached; remaining values retained
-- new-product / candidate-292fc7f09cd4bb63ebca: Pack weight is ambiguous; listing skipped
+- new-product / candidate-288e3071f4eacc6c638c: No verified product image URL
 - new-product / candidate-5247b4ff56f510968f5b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-5b81ff37d044b112ff26: No verified product image URL
+- new-product / candidate-e72aadb803a4f721248b: No verified product image URL
 - new-product / candidate-5b720cca83b8ed7351da: Cannot confirm that the product is a material or printer
 - new-product / candidate-437f3179d085d4b713fe: Cannot confirm that the product is a material or printer
 - new-product / candidate-326de91957426dcbbf23: Nightly time budget reached; remaining values retained
@@ -4067,15 +4120,15 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-ac7c3fb3c7c4bc32f1ac: Nightly time budget reached; remaining values retained
 - new-product / candidate-f06f55d11daeb8c1c5ab: Nightly time budget reached; remaining values retained
 - new-product / candidate-8f2e292e8d8c8a8c910c: Source does not state the material pack weight; listing skipped
-- new-product / candidate-c597a7ae764cbd9903da: Nightly time budget reached; remaining values retained
+- new-product / candidate-5089b444abab2742bfbc: Nightly time budget reached; remaining values retained
 - new-product / candidate-d03f088ee05818addedd: Nightly time budget reached; remaining values retained
 - new-product / candidate-8323ff41725696e16acb: Source does not state the material pack weight; listing skipped
 - new-product / candidate-525ae27b0c863fdfa280: Pack weight is ambiguous; listing skipped
 - new-product / candidate-1e2f0cf5c1ee67d431e6: Nightly time budget reached; remaining values retained
 - new-product / candidate-5bff1c7a7951a0b8ff9d: Nightly time budget reached; remaining values retained
 - new-product / candidate-cf631a7d86143107098b: Nightly time budget reached; remaining values retained
-- new-product / candidate-b3ecbd0217cfbc695aa6: No verified product image URL
-- new-product / candidate-21ce8e08538bf33b0466: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8f6d5acb86e5a6351b70: Pack weight is ambiguous; listing skipped
+- new-product / candidate-f268cf332475051feece: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7ad80c9f5cff5b72b023: Cannot confirm that the product is a material or printer
 - new-product / candidate-496655b483325e12f7ab: Cannot confirm that the product is a material or printer
 - new-product / candidate-5ca5b584be2228ca4bf1: Nightly time budget reached; remaining values retained
@@ -4086,16 +4139,16 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-5ac4a2eab95510bf56a3: Nightly time budget reached; remaining values retained
 - new-product / candidate-0cfb397fdf6356ade524: Nightly time budget reached; remaining values retained
 - new-product / candidate-dfd288081ba7fe209054: Source does not state the material pack weight; listing skipped
-- new-product / candidate-542a4639b4ddf302935c: Nightly time budget reached; remaining values retained
+- new-product / candidate-347535969e83183f2dc1: Nightly time budget reached; remaining values retained
 - new-product / candidate-21a5c88dcb9cedbca6dd: Nightly time budget reached; remaining values retained
 - new-product / candidate-29474a34e170d309ae78: Source does not state the material pack weight; listing skipped
 - new-product / candidate-59b3e60c98a700bea704: Pack weight is ambiguous; listing skipped
 - new-product / candidate-c2e3b4a5104fbd579850: Nightly time budget reached; remaining values retained
 - new-product / candidate-b67ad0f4a99416be5af1: Nightly time budget reached; remaining values retained
 - new-product / candidate-2c63f6eb0588c173087d: Nightly time budget reached; remaining values retained
-- new-product / candidate-d7d2edc50ad51a9f9ac1: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-08efdee71302ed32a42d: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-b41a9a24fa78cd18f50e: Source does not state the material pack weight; listing skipped
-- new-product / candidate-e0b4a4fc6b0cc0508ab7: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-4a8264e493543ff617f5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-900d31c49adb33b84ab5: Cannot confirm that the product is a material or printer
 - new-product / candidate-825d8d47aa33bae36bb3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d83134d0478c6c3c6552: Nightly time budget reached; remaining values retained
@@ -4106,14 +4159,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-d35a546f9ec5bad8cf6c: Nightly time budget reached; remaining values retained
 - new-product / candidate-077e05f7011ba673d296: Nightly time budget reached; remaining values retained
 - new-product / candidate-5394af0330aebb766ff5: Source does not state the material pack weight; listing skipped
-- new-product / candidate-2f516b2b80a823eaad35: Nightly time budget reached; remaining values retained
+- new-product / candidate-0d975107fca07cd392de: Nightly time budget reached; remaining values retained
 - new-product / candidate-b39835f77dd810f43de6: Source does not state the material pack weight; listing skipped
 - new-product / candidate-1af75270a2b170829c9b: Pack weight is ambiguous; listing skipped
 - new-product / candidate-324adf3504461e59faae: Nightly time budget reached; remaining values retained
 - new-product / candidate-6eae80c562ad8c61ae60: Nightly time budget reached; remaining values retained
-- new-product / candidate-e69a4e62276dd66c9b07: Cannot confirm that the product is a material or printer
+- new-product / candidate-fc8210beb071eceaa23c: Cannot confirm that the product is a material or printer
 - new-product / candidate-0614b0647aa7b9aed99b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-86793f88506691c9f255: No verified product image URL
+- new-product / candidate-921c52a21288223b5e56: No verified product image URL
 - new-product / candidate-8f1a513dd1fc9de9ed3f: Cannot confirm that the product is a material or printer
 - new-product / candidate-6bb556c8025616a8f32f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-30ee9779e728afaf49f9: Nightly time budget reached; remaining values retained
@@ -4124,14 +4177,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-f1b8c14898a242654934: Nightly time budget reached; remaining values retained
 - new-product / candidate-5346b795711ca8a883bd: Nightly time budget reached; remaining values retained
 - new-product / candidate-50f8d58ae7467565c0d8: Source does not state the material pack weight; listing skipped
-- new-product / candidate-4db05bf6ec2bbf32be63: Nightly time budget reached; remaining values retained
+- new-product / candidate-a862a047ce5ef6cf4acc: Nightly time budget reached; remaining values retained
 - new-product / candidate-30ca8f8cba8afc6f19a2: Source does not state the material pack weight; listing skipped
 - new-product / candidate-c9ac2b7fa5af248a85eb: Pack weight is ambiguous; listing skipped
 - new-product / candidate-d358eee9e37ae321b507: Nightly time budget reached; remaining values retained
 - new-product / candidate-2bdc8a8fc2e3dfee6731: Nightly time budget reached; remaining values retained
-- new-product / candidate-05f63a53c01258bfd804: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-63312cb3deb13ecff300: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-562ee51a03e913c69513: Source does not state the material pack weight; listing skipped
-- new-product / candidate-d5c0ee4326d4211a7ceb: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-ec83c3847838565db5d1: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-835c012af67ede7d41bd: Cannot confirm that the product is a material or printer
 - new-product / candidate-b1de0aedf6ba53c27154: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-31a1d44d92216663d9e4: Nightly time budget reached; remaining values retained
@@ -4142,13 +4195,13 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-3efb3718ce2e0e84930c: Nightly time budget reached; remaining values retained
 - new-product / candidate-dde82a73c19cf94510f9: Nightly time budget reached; remaining values retained
 - new-product / candidate-76560453537d20f624f9: Source does not state the material pack weight; listing skipped
-- new-product / candidate-682cfa3b6ef8fe6f1589: Nightly time budget reached; remaining values retained
+- new-product / candidate-065456f40fd77b704b43: Nightly time budget reached; remaining values retained
 - new-product / candidate-caa4f8846bbaac144058: Source does not state the material pack weight; listing skipped
 - new-product / candidate-0ac6fe9208deb2c07b20: Source does not state the material pack weight; listing skipped
 - new-product / candidate-e34d6ca000ecbb9ee12c: Nightly time budget reached; remaining values retained
 - new-product / candidate-90625358fcf8e1d310ef: Nightly time budget reached; remaining values retained
-- new-product / candidate-9a250bd1fa6c5db2dcfa: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c0dd904aaa7c4a346b41: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e8d743fda0b9474ac72c: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e41cd2c703a4e94c7b44: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-661a92e6429dcf056a2c: Cannot confirm that the product is a material or printer
 - new-product / candidate-20628a23ff0a0b728090: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a977be636e5e2acc659f: Nightly time budget reached; remaining values retained
@@ -4159,14 +4212,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-1775bf9d0c4a440fa3df: Nightly time budget reached; remaining values retained
 - new-product / candidate-15f9cd8e3353419264dd: Nightly time budget reached; remaining values retained
 - new-product / candidate-f08a2b51c0bdb3133a31: Source does not state the material pack weight; listing skipped
-- new-product / candidate-55e2bddc9c0bb84665c4: Nightly time budget reached; remaining values retained
+- new-product / candidate-59290e57888b8e6212ff: Nightly time budget reached; remaining values retained
 - new-product / candidate-95321f6e741327174404: Source does not state the material pack weight; listing skipped
 - new-product / candidate-2ce2c42994331522a268: Source does not state the material pack weight; listing skipped
 - new-product / candidate-4506b5d58c28e91e5236: Nightly time budget reached; remaining values retained
 - new-product / candidate-dc12685e1df40d28f34b: Nightly time budget reached; remaining values retained
-- new-product / candidate-373154c3d1bd204a1eb1: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-f1d18eea663a2c4e25d9: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-0e24e05e66beb8655d03: Source does not state the material pack weight; listing skipped
-- new-product / candidate-26210dd79274f0ddefed: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-72ff504d0dd052d962dc: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-381f6644b102998c72cc: Cannot confirm that the product is a material or printer
 - new-product / candidate-92a6c620c08556fcf02f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-66a8a61e68a3ea18649b: Nightly time budget reached; remaining values retained
@@ -4176,14 +4229,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-11ad2408487febe3e620: No verified product image URL
 - new-product / candidate-2b08eecc5afd0dc9be0c: Nightly time budget reached; remaining values retained
 - new-product / candidate-21c4150122e28b73a0a8: Nightly time budget reached; remaining values retained
-- new-product / candidate-c55d25c4ae1e24463da3: Nightly time budget reached; remaining values retained
+- new-product / candidate-cd24d8d2606f7cf83e3b: Nightly time budget reached; remaining values retained
 - new-product / candidate-4072bc25500cf2a92cb1: Source does not state the material pack weight; listing skipped
 - new-product / candidate-6dc942ebc1e112b3d2d3: Pack weight is ambiguous; listing skipped
 - new-product / candidate-cd9c9f2fdf6d6dabaf9d: Nightly time budget reached; remaining values retained
 - new-product / candidate-0fa0450970bea0651163: Nightly time budget reached; remaining values retained
 - new-product / candidate-d9c4173ff745dda144c1: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-2d860c67d0043dbb6bb3: Source does not state the material pack weight; listing skipped
-- new-product / candidate-9769c409bd4f02454db3: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e1305888c90b7b13e5b5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7d990452a1abdb9e084f: No verified product image URL
 - new-product / candidate-27405e3b3d32cc7d66b9: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b1d8504aadb279343fed: Nightly time budget reached; remaining values retained
@@ -4193,13 +4246,13 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-a99630ea9ccba11f3e5d: No verified product image URL
 - new-product / candidate-ad30c385b9c0bb5f98d3: Nightly time budget reached; remaining values retained
 - new-product / candidate-0ba7b6398ecb974b8033: Nightly time budget reached; remaining values retained
-- new-product / candidate-a6839bf31b464bc296f4: Nightly time budget reached; remaining values retained
+- new-product / candidate-56f9153770c0bad71c5f: Nightly time budget reached; remaining values retained
 - new-product / candidate-07eb17435d2dd31410a3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-57d45be50af66f522f8d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ed1b11db30ff15b5b299: Nightly time budget reached; remaining values retained
 - new-product / candidate-3c3026fff52bf2d91f78: Nightly time budget reached; remaining values retained
 - new-product / candidate-92e556163edc57cda79f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-16c602f6396e9362ad96: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-d84ef37c7aef34d763a2: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-193682a94843b6794723: No verified product image URL
 - new-product / candidate-7fd89bc10762210295c7: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-ebad08612651df174622: Nightly time budget reached; remaining values retained
@@ -4209,14 +4262,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-22bc79134290ed41546c: No verified product image URL
 - new-product / candidate-f21d1cfefe8ee4d87f9e: Nightly time budget reached; remaining values retained
 - new-product / candidate-3f8e67d003cdc49c75dc: Nightly time budget reached; remaining values retained
-- new-product / candidate-b2899f22d7dbf34de75c: Nightly time budget reached; remaining values retained
+- new-product / candidate-8fe7a7cdc52a03660572: Nightly time budget reached; remaining values retained
 - new-product / candidate-37e2b83a0dca3ad0de5c: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ebd76b7fbf1bf40ab032: Source does not state the material pack weight; listing skipped
 - new-product / candidate-624cc97d4e8dfee48cc5: Nightly time budget reached; remaining values retained
 - new-product / candidate-921589079216f695fd02: Nightly time budget reached; remaining values retained
 - new-product / candidate-71617d1a7fa90731f2d3: No verified product image URL
 - new-product / candidate-b049d81465fb04358060: Source does not state the material pack weight; listing skipped
-- new-product / candidate-b7ed669db7edf12b7913: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-168211b647173585677b: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-736398479bba7752fb64: No verified product image URL
 - new-product / candidate-2ae5b5a2e8a6b1ef98a6: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b8926aba23d228af78ef: Nightly time budget reached; remaining values retained
@@ -4226,14 +4279,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-77c70e13437c0ad9c6b3: No verified product image URL
 - new-product / candidate-5b6e063c94689a56a98f: Nightly time budget reached; remaining values retained
 - new-product / candidate-40d6a9195fbac907af29: Nightly time budget reached; remaining values retained
-- new-product / candidate-65e00dbf4c9b9f7060bd: Nightly time budget reached; remaining values retained
+- new-product / candidate-b1c0e57ef11a69509feb: Nightly time budget reached; remaining values retained
 - new-product / candidate-db39e822975c775f9f66: Source does not state the material pack weight; listing skipped
 - new-product / candidate-90277e946144dba5b0ef: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b4a960faab8357701e01: Nightly time budget reached; remaining values retained
 - new-product / candidate-27b0d2e92d84850a6ffa: Nightly time budget reached; remaining values retained
 - new-product / candidate-ebb1e0fb52275f48ed25: No verified product image URL
 - new-product / candidate-2014b6be7d1fb85155ec: Source does not state the material pack weight; listing skipped
-- new-product / candidate-610ee3a9302644d02251: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e89e29e3a40f11e916ca: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a6eb5b78550c5280e115: No verified product image URL
 - new-product / candidate-85aab4697386ea3cba38: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-93f8f0a00b1db83fc209: Nightly time budget reached; remaining values retained
@@ -4243,13 +4296,13 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-7511d735bbec6f64f050: No verified product image URL
 - new-product / candidate-3fc2135e9b9b2dc23f83: Nightly time budget reached; remaining values retained
 - new-product / candidate-083e6e1c0c891cc89033: Nightly time budget reached; remaining values retained
-- new-product / candidate-ac25519d5d6cd508abac: Nightly time budget reached; remaining values retained
+- new-product / candidate-5c0e0c3d05392e8bb93b: Nightly time budget reached; remaining values retained
 - new-product / candidate-294dee3df540b150933b: Source does not state the material pack weight; listing skipped
 - new-product / candidate-00ee6ccffc7473b96cd1: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f5560708283601091dc8: Nightly time budget reached; remaining values retained
 - new-product / candidate-07a27d5c210e46dd680e: Nightly time budget reached; remaining values retained
 - new-product / candidate-c1727000b90adf613e40: No verified product image URL
-- new-product / candidate-ac73372b960b6a1c8579: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8b0be41bd295f8653eab: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-3d5d0ff48d73527ffee8: Catalogue GBP price outside supported range
 - new-product / candidate-54a4e7a8d593fc621527: Cannot confirm that the product is a material or printer
 - new-product / candidate-4897525329b9f6e69df1: Nightly time budget reached; remaining values retained
@@ -4259,14 +4312,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-ad0afe76c25bea3c6c56: Cannot confirm that the product is a material or printer
 - new-product / candidate-009129cabb1d6437b71f: Nightly time budget reached; remaining values retained
 - new-product / candidate-ffe871292d74f7a28edf: Nightly time budget reached; remaining values retained
-- new-product / candidate-b1202f293507bbacddf9: Nightly time budget reached; remaining values retained
+- new-product / candidate-bef6f8db083d041cff46: Nightly time budget reached; remaining values retained
 - new-product / candidate-5ff0f37526ec50e3ca9f: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f42a53d531596ec9458a: Pack weight is ambiguous; listing skipped
 - new-product / candidate-b5c1a36216e1369da4f8: Nightly time budget reached; remaining values retained
 - new-product / candidate-b7098398be756088d725: Nightly time budget reached; remaining values retained
 - new-product / candidate-d9d0f4c361f89a0b9fce: Cannot confirm that the product is a material or printer
 - new-product / candidate-8494be143ca77b5976e3: Source does not state the material pack weight; listing skipped
-- new-product / candidate-2588607eeed3989673c3: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-04e0ccec136c65792794: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a5e8f46c712fc2ae8322: No verified product image URL
 - new-product / candidate-1c35248400fb89878d68: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-37082fdfa1e3cc25b50a: Nightly time budget reached; remaining values retained
@@ -4276,14 +4329,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-51db7c4c5a74090c9cf1: No verified product image URL
 - new-product / candidate-a303e9859d2d496d4ad2: Nightly time budget reached; remaining values retained
 - new-product / candidate-299307c345b07888caa1: Nightly time budget reached; remaining values retained
-- new-product / candidate-9aa6e9c6b2acabd2fcf9: Nightly time budget reached; remaining values retained
+- new-product / candidate-c79046c40d41c1267d30: Nightly time budget reached; remaining values retained
 - new-product / candidate-92fcce8d9db164b60fb2: Source does not state the material pack weight; listing skipped
 - new-product / candidate-c5d16cbc55e1e862cfb4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-00e111c00285ef98a0f1: Nightly time budget reached; remaining values retained
 - new-product / candidate-8ad88b1278e1e2303ef7: Nightly time budget reached; remaining values retained
 - new-product / candidate-65a65fe425ef78feda62: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-aedb2e6cc3fea73e2845: Source does not state the material pack weight; listing skipped
-- new-product / candidate-4f219c447c6d1d80ba44: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-ca7c3eac5782bf0b54b4: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-21969bf73671339efc23: No verified product image URL
 - new-product / candidate-2c96fa3baf3f9a6e5cd9: Nightly time budget reached; remaining values retained
 - new-product / candidate-9a05667089e22b748bd1: Exact variant no longer appears in the retailer catalogue
@@ -4292,13 +4345,13 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-2fd4b658256200526a43: No verified product image URL
 - new-product / candidate-e7dd6ebd48cd07f3b0d7: Nightly time budget reached; remaining values retained
 - new-product / candidate-71cbc633f00f9bd8fbd4: Nightly time budget reached; remaining values retained
-- new-product / candidate-167677fb89ee931881c6: Nightly time budget reached; remaining values retained
+- new-product / candidate-24892aa4d46cfd143bc7: Nightly time budget reached; remaining values retained
 - new-product / candidate-d431efdfeac6e1250860: Source does not state the material pack weight; listing skipped
 - new-product / candidate-2e6b8ac373bc66b2b007: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e6b3d73f8c19cb8c67c6: Nightly time budget reached; remaining values retained
 - new-product / candidate-03adeeb4ac9dea431419: Nightly time budget reached; remaining values retained
 - new-product / candidate-e714adc18f0acb9bb3b2: No verified product image URL
-- new-product / candidate-ce51b3abc6c03fef1830: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-12f8076a301250f69d27: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-1d944edb4f0263f7131a: No verified product image URL
 - new-product / candidate-3fff308800379a2b107a: Nightly time budget reached; remaining values retained
 - new-product / candidate-635d248e76e27cc86e2a: Exact variant no longer appears in the retailer catalogue
@@ -4307,14 +4360,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-9add7b1024399183e64a: No verified product image URL
 - new-product / candidate-aaebe9d8f89c2a6dd746: Nightly time budget reached; remaining values retained
 - new-product / candidate-40868c72c9d180ceba9f: Nightly time budget reached; remaining values retained
-- new-product / candidate-d1a25faaa7e218fea9eb: Nightly time budget reached; remaining values retained
+- new-product / candidate-e86323d05ba3c1df3dae: Nightly time budget reached; remaining values retained
 - new-product / candidate-f7746a373c29bf17e25c: Source does not state the material pack weight; listing skipped
 - new-product / candidate-abe8ee8f0e9e44bc3a38: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-93c9f5813de91534e838: Nightly time budget reached; remaining values retained
 - new-product / candidate-095409d82aa7be401065: Nightly time budget reached; remaining values retained
 - new-product / candidate-02afc5a6bbdadfe9fe97: No verified product image URL
 - new-product / candidate-93ba787b8fd934b316c7: Source does not state the material pack weight; listing skipped
-- new-product / candidate-91346232d1d3a76facff: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e02dbefcb15a9b4c386f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7db081cefbede08bc618: No verified product image URL
 - new-product / candidate-4de019b4aa884a5ddbee: Nightly time budget reached; remaining values retained
 - new-product / candidate-69ed49856fc923212e7a: Accessories and spare parts are not printers or printing materials
@@ -4323,14 +4376,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-25aeb30dc4fa9a26834e: No verified product image URL
 - new-product / candidate-95e70755b23fb7626620: Nightly time budget reached; remaining values retained
 - new-product / candidate-c2a23c5db3b5f484a4d8: Nightly time budget reached; remaining values retained
-- new-product / candidate-7ed4c27a1416e817d9df: Nightly time budget reached; remaining values retained
+- new-product / candidate-48c19234b104288d25ac: Nightly time budget reached; remaining values retained
 - new-product / candidate-b8b61754d606f4c9c882: Source does not state the material pack weight; listing skipped
 - new-product / candidate-6084b1cc9ee03a3cf671: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-159b1b90eb1b958d682f: Nightly time budget reached; remaining values retained
 - new-product / candidate-673bdf38bb3a589c654e: Nightly time budget reached; remaining values retained
 - new-product / candidate-0d1c2bc525111af551ee: No verified product image URL
 - new-product / candidate-67d4a490f7e02a35d56b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-dac914fcaa7748843e6c: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-702610c24a8f9d58bb19: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e75ec4ea9f550a9ce989: No verified product image URL
 - new-product / candidate-d8fd0bd09dbb0992b89d: Nightly time budget reached; remaining values retained
 - new-product / candidate-a034d0d9e7efacb01887: Accessories and spare parts are not printers or printing materials
@@ -4339,13 +4392,13 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-908ea9469be03b92552a: No verified product image URL
 - new-product / candidate-27fbc7a159e0431c1904: Nightly time budget reached; remaining values retained
 - new-product / candidate-452c41feedb96e26a816: Nightly time budget reached; remaining values retained
-- new-product / candidate-d0de000041429679f594: Nightly time budget reached; remaining values retained
+- new-product / candidate-b07d4a4c65222a86d662: Nightly time budget reached; remaining values retained
 - new-product / candidate-399af7be52483532dc59: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f9e798658a1467f2c3bd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e4d7dbcefd97e034ec28: Nightly time budget reached; remaining values retained
 - new-product / candidate-c39e5d221f2d4f2cb7cf: Nightly time budget reached; remaining values retained
 - new-product / candidate-0c8923fd3a15c27679c0: No verified product image URL
-- new-product / candidate-661fbfaf2383e35a481d: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-1c80d4aaf0849abcf08e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-5ec931c2a6a0fadad468: No verified product image URL
 - new-product / candidate-f90cd7ef53124d3efbc9: Nightly time budget reached; remaining values retained
 - new-product / candidate-470aeb37e5d42d218d1a: Accessories and spare parts are not printers or printing materials
@@ -4354,14 +4407,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-909973039a064126f13a: No verified product image URL
 - new-product / candidate-6d3f388557c8036e4f03: Nightly time budget reached; remaining values retained
 - new-product / candidate-1b2d301aeff0e2993238: Nightly time budget reached; remaining values retained
-- new-product / candidate-176139bc2b06a35f4c53: Nightly time budget reached; remaining values retained
+- new-product / candidate-dcbae425496f11812dff: Nightly time budget reached; remaining values retained
 - new-product / candidate-4878cc835e450e6e15c4: Source does not state the material pack weight; listing skipped
 - new-product / candidate-abb88f5fc4e9f1eb8094: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-cc3ca6b7c0ed9d79e95c: Nightly time budget reached; remaining values retained
 - new-product / candidate-e3887902ddc079053dad: Nightly time budget reached; remaining values retained
 - new-product / candidate-424091d36c7726b29c65: No verified product image URL
 - new-product / candidate-9b67a3fd22754c4495f8: Source does not state the material pack weight; listing skipped
-- new-product / candidate-3d43b696677f08907e0c: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-904e4fd8e6a6ab35766c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-9ccd5f79892bbf133faa: No verified product image URL
 - new-product / candidate-81709ddcaa352def44e2: Nightly time budget reached; remaining values retained
 - new-product / candidate-88b5e48fddea6a2b32a8: Accessories and spare parts are not printers or printing materials
@@ -4370,14 +4423,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-2afc6313a7044840f2ca: No verified product image URL
 - new-product / candidate-0a022d845784673faf7c: Nightly time budget reached; remaining values retained
 - new-product / candidate-d2609f543c666e57119b: Nightly time budget reached; remaining values retained
-- new-product / candidate-cb01d20aa5e12eff17b5: Nightly time budget reached; remaining values retained
+- new-product / candidate-8334770bbd286a48be17: Nightly time budget reached; remaining values retained
 - new-product / candidate-95f92af283a3943925e0: Source does not state the material pack weight; listing skipped
 - new-product / candidate-dc0305cc333dce8ebc0f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bd5329aa205a7dc9875c: Nightly time budget reached; remaining values retained
 - new-product / candidate-951f898a912f64c6baeb: Nightly time budget reached; remaining values retained
 - new-product / candidate-a4f4f3dc9d6bdb26f472: No verified product image URL
 - new-product / candidate-d5f791c056a7a03049a1: Source does not state the material pack weight; listing skipped
-- new-product / candidate-c7aa46e31ae26ea14118: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e85c29e002a299811653: No verified product image URL
 - new-product / candidate-c7e40e00f7fef8765e56: No verified product image URL
 - new-product / candidate-a38513b3c6313eab8a5d: Nightly time budget reached; remaining values retained
 - new-product / candidate-7db6f0ffdb417caf7591: Accessories and spare parts are not printers or printing materials
@@ -4386,13 +4439,13 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-81b468c793fc1b06083d: No verified product image URL
 - new-product / candidate-2c71d98db51ee59bc39a: Nightly time budget reached; remaining values retained
 - new-product / candidate-35cd3a1d6c92dea44d42: Nightly time budget reached; remaining values retained
-- new-product / candidate-a275d25c6711dab8240b: Nightly time budget reached; remaining values retained
+- new-product / candidate-078452123e49cd76e431: Nightly time budget reached; remaining values retained
 - new-product / candidate-e2504394ef9721b5f55e: Source does not state the material pack weight; listing skipped
 - new-product / candidate-51b27933da2049153abc: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7fe87725357a22b2ada2: Nightly time budget reached; remaining values retained
 - new-product / candidate-45504fbb292ee42f0a09: Nightly time budget reached; remaining values retained
 - new-product / candidate-b543cda9c4fe1513fc67: No verified product image URL
-- new-product / candidate-52fbf00fdb68f16cc882: Pack weight outside the supported range
+- new-product / candidate-dcb5907a097c639f8c90: Pack weight outside the supported range
 - new-product / candidate-b11b267dcb7484dbf43a: No verified product image URL
 - new-product / candidate-3f9fb06b43ef81d14b5a: Nightly time budget reached; remaining values retained
 - new-product / candidate-81d0de81f9b493c310a2: Accessories and spare parts are not printers or printing materials
@@ -4401,14 +4454,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-daa8752bc4795f3bc14b: No verified product image URL
 - new-product / candidate-a9b381cabe038e709b56: Nightly time budget reached; remaining values retained
 - new-product / candidate-5d186a478dddb53456ff: Nightly time budget reached; remaining values retained
-- new-product / candidate-8f2b85bcc0d67934a0ff: Nightly time budget reached; remaining values retained
+- new-product / candidate-df0d0e51b958c0bfe97b: Nightly time budget reached; remaining values retained
 - new-product / candidate-0f2b9a9533562214765d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-bd87af530f1f5f51e889: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e77c5eea463b15be4691: Nightly time budget reached; remaining values retained
 - new-product / candidate-e1a937ebf1814e06be9c: Nightly time budget reached; remaining values retained
 - new-product / candidate-3aa17a08e403f30f0e42: No verified product image URL
 - new-product / candidate-0333040b89a3686ed2e8: Source does not state the material pack weight; listing skipped
-- new-product / candidate-874077d8385b3f9fbeb8: No verified product image URL
+- new-product / candidate-07823d9f55d8a30d4855: No verified product image URL
 - new-product / candidate-9d435f361c6f0de820c8: No verified product image URL
 - new-product / candidate-9a3abf1ed90d4a79b33e: Nightly time budget reached; remaining values retained
 - new-product / candidate-d012b1f9d655cd8e34c3: Accessories and spare parts are not printers or printing materials
@@ -4417,14 +4470,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-e161e7437998ca8c5255: No verified product image URL
 - new-product / candidate-20bc87e871380b33bc4a: Nightly time budget reached; remaining values retained
 - new-product / candidate-9bda0f8dbb151527e868: Nightly time budget reached; remaining values retained
-- new-product / candidate-ec1ab51dbb35a10fbd4d: Nightly time budget reached; remaining values retained
+- new-product / candidate-a2d9f73d96a887a8f878: Nightly time budget reached; remaining values retained
 - new-product / candidate-033ba17a0018581b32b1: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b18ace904bcc8e2cfc47: Pack weight is ambiguous; listing skipped
 - new-product / candidate-9b95d3ec8ce37e98c936: Nightly time budget reached; remaining values retained
 - new-product / candidate-bd0dd649388a8e708989: Nightly time budget reached; remaining values retained
 - new-product / candidate-de4b281ef61b1efac204: Pack weight is ambiguous; listing skipped
 - new-product / candidate-90bec97cc59b8ebe4f74: Source does not state the material pack weight; listing skipped
-- new-product / candidate-87a98d5c4f46b85bd44e: No verified product image URL
+- new-product / candidate-c96aa8ca39a0ff995e31: No verified product image URL
 - new-product / candidate-d941ab314d281718e263: No verified product image URL
 - new-product / candidate-c7db91fecc741c30ae91: Nightly time budget reached; remaining values retained
 - new-product / candidate-9327bc5a5a2d1701ca8f: Accessories and spare parts are not printers or printing materials
@@ -4433,14 +4486,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-05559f286d3926ab500c: No verified product image URL
 - new-product / candidate-1ed06f8e8463d125882d: Nightly time budget reached; remaining values retained
 - new-product / candidate-aafc320f9f8f338687f7: Nightly time budget reached; remaining values retained
-- new-product / candidate-faa64bbd336fa8ee0075: Nightly time budget reached; remaining values retained
+- new-product / candidate-f2e42a95dd800fe221b6: Nightly time budget reached; remaining values retained
 - new-product / candidate-09013d9cd328b94fcd1d: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-15394f6200fc7d286749: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b8fa307af32efab5999f: Nightly time budget reached; remaining values retained
 - new-product / candidate-65e4c5760856b7da8280: Nightly time budget reached; remaining values retained
 - new-product / candidate-8b38ae933e1252060806: No verified product image URL
 - new-product / candidate-750ef36bc3b1dc80365d: Source does not state the material pack weight; listing skipped
-- new-product / candidate-8482830aa45b7db85485: No verified product image URL
+- new-product / candidate-a7f313cb947ed1418f69: No verified product image URL
 - new-product / candidate-819e340b085c3176db82: No verified product image URL
 - new-product / candidate-64463eb674588b7a052e: Nightly time budget reached; remaining values retained
 - new-product / candidate-d93979ce977c24761e41: Accessories and spare parts are not printers or printing materials
@@ -4448,14 +4501,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-ada87eda3278543e698e: No verified product image URL
 - new-product / candidate-25c4866b3cdac7544c9b: Nightly time budget reached; remaining values retained
 - new-product / candidate-a2f824ee6130df33a990: Nightly time budget reached; remaining values retained
-- new-product / candidate-5a7a609d723586d06e93: Nightly time budget reached; remaining values retained
+- new-product / candidate-fd0344c27a531bb29ffb: Nightly time budget reached; remaining values retained
 - new-product / candidate-1870d1e856ad274a2e72: Source does not state the material pack weight; listing skipped
 - new-product / candidate-813dfa262bbca094df53: Pack weight is ambiguous; listing skipped
 - new-product / candidate-4e537e7b385a186c2d47: Nightly time budget reached; remaining values retained
 - new-product / candidate-725b5a579199274e9e92: Nightly time budget reached; remaining values retained
 - new-product / candidate-bd177b830d57adafae76: No verified product image URL
 - new-product / candidate-9efac8b7d40acdef002d: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f26ef9fc9c48fbf93328: No verified product image URL
+- new-product / candidate-bb0eed017e0dea658012: No verified product image URL
 - new-product / candidate-258eea905bd59c4a3e61: No verified product image URL
 - new-product / candidate-f912209637b948108a1f: Nightly time budget reached; remaining values retained
 - new-product / candidate-6fdd114cc7bc304fd1a6: Accessories and spare parts are not printers or printing materials
@@ -4463,14 +4516,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-2cb84dde443111ce637e: No verified product image URL
 - new-product / candidate-a3f02426ef1961d08e3a: Nightly time budget reached; remaining values retained
 - new-product / candidate-94cbd377a3890a7213dd: Nightly time budget reached; remaining values retained
-- new-product / candidate-5519f08d6bc282973a8e: Nightly time budget reached; remaining values retained
+- new-product / candidate-5b4d220a9c645d1cccf1: Nightly time budget reached; remaining values retained
 - new-product / candidate-d7b9ee625f5eb20de570: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b4edf60055082839664d: Pack weight is ambiguous; listing skipped
 - new-product / candidate-1114b7ce2fb25afb8e0e: Nightly time budget reached; remaining values retained
 - new-product / candidate-234be995716d73924d91: Nightly time budget reached; remaining values retained
 - new-product / candidate-f7003de617f6fe15153e: No verified product image URL
 - new-product / candidate-5eea94348bc639751e0a: Source does not state the material pack weight; listing skipped
-- new-product / candidate-a7f313cb947ed1418f69: No verified product image URL
+- new-product / candidate-df13c6fa6473b4a566d2: No verified product image URL
 - new-product / candidate-9d31fe7206a06fad3ee1: Cannot confirm that the product is a material or printer
 - new-product / candidate-96246cab40d13107106b: Nightly time budget reached; remaining values retained
 - new-product / candidate-3f7cdd425668ccc07aa0: Exact variant no longer appears in the retailer catalogue
@@ -4478,14 +4531,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-0c035c6847d937e28954: No verified product image URL
 - new-product / candidate-273cebb30275df93d74d: Nightly time budget reached; remaining values retained
 - new-product / candidate-d0692f1e665ab9a37637: Nightly time budget reached; remaining values retained
-- new-product / candidate-30e562ec42a4f4d161fc: Nightly time budget reached; remaining values retained
+- new-product / candidate-367fc4c103fa22c9d479: Nightly time budget reached; remaining values retained
 - new-product / candidate-8bd628979d63ab4bcdfe: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-ba900546153d2ed37464: Pack weight is ambiguous; listing skipped
 - new-product / candidate-3c17f7fd10543185dc08: Nightly time budget reached; remaining values retained
 - new-product / candidate-6a6fa77fd4be78d17565: Nightly time budget reached; remaining values retained
 - new-product / candidate-16822d8563de06153302: No verified product image URL
 - new-product / candidate-d659681029c9444050e1: Source does not state the material pack weight; listing skipped
-- new-product / candidate-07823d9f55d8a30d4855: No verified product image URL
+- new-product / candidate-cc5dc61be5277f61d74c: No verified product image URL
 - new-product / candidate-eaca298e049fd967999c: Cannot confirm that the product is a material or printer
 - new-product / candidate-09262837ba0c3e4028c7: Nightly time budget reached; remaining values retained
 - new-product / candidate-756f5d9f2dae0fce677f: Accessories and spare parts are not printers or printing materials
@@ -4493,12 +4546,12 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-30126c2bf20589cf5d95: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-1a93adc4d90a9ed61131: Nightly time budget reached; remaining values retained
 - new-product / candidate-a1bdb3341aee223267a0: Nightly time budget reached; remaining values retained
-- new-product / candidate-0168b3c18737bb017f50: Nightly time budget reached; remaining values retained
+- new-product / candidate-fa149f2b0adff9fc1b55: Nightly time budget reached; remaining values retained
 - new-product / candidate-746bce8c93b96ec2f672: Pack weight is ambiguous; listing skipped
 - new-product / candidate-90f8cda33d9c0d8c0fc8: Nightly time budget reached; remaining values retained
 - new-product / candidate-e322fba2c3701d8c2e33: No verified product image URL
 - new-product / candidate-a83c075c11ae47fefa4d: Source does not state the material pack weight; listing skipped
-- new-product / candidate-6b33698bf139e8451843: No verified product image URL
+- new-product / candidate-180b2c5e3e0b17af0b2b: No verified product image URL
 - new-product / candidate-98138a0fe6340db9d7dd: Cannot confirm that the product is a material or printer
 - new-product / candidate-2c1218d77746a522e82d: Nightly time budget reached; remaining values retained
 - new-product / candidate-1df1c5ec970663346e7b: Accessories and spare parts are not printers or printing materials
@@ -4506,12 +4559,12 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-d10ba21c4e0dd3a42dfb: No verified product image URL
 - new-product / candidate-da9fe41d67e540d7fedc: Nightly time budget reached; remaining values retained
 - new-product / candidate-9758bde5c8a10dee6931: Nightly time budget reached; remaining values retained
-- new-product / candidate-a5ac7a49b0a9bc7d7379: Nightly time budget reached; remaining values retained
+- new-product / candidate-14b209f4ebd66097e9ee: Nightly time budget reached; remaining values retained
 - new-product / candidate-5dabe7f16b0aeca0af21: Source does not state the material pack weight; listing skipped
 - new-product / candidate-164aee7f4a3f69435198: Nightly time budget reached; remaining values retained
 - new-product / candidate-5e562ba73e9e568bb6bc: No verified product image URL
 - new-product / candidate-d62d91f76f85f414b534: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f6b67ce3ca748f907282: No verified product image URL
+- new-product / candidate-6b33698bf139e8451843: No verified product image URL
 - new-product / candidate-6ee867765e22a109d9de: Cannot confirm that the product is a material or printer
 - new-product / candidate-a5b7aaa45ee8883c1fa6: Nightly time budget reached; remaining values retained
 - new-product / candidate-ceddcd4ba4f8591f1bf8: Accessories and spare parts are not printers or printing materials
@@ -4519,12 +4572,12 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-5cc17b97e743a8fd8b4e: No verified product image URL
 - new-product / candidate-73c2e2198fed47c73a54: Nightly time budget reached; remaining values retained
 - new-product / candidate-d03d09c3684310ae8f24: Nightly time budget reached; remaining values retained
-- new-product / candidate-f29a45726bc92fb41a49: Nightly time budget reached; remaining values retained
+- new-product / candidate-b8dd4f4b7513a62e619c: Nightly time budget reached; remaining values retained
 - new-product / candidate-2582519367f803e8ea94: Source does not state the material pack weight; listing skipped
 - new-product / candidate-0ca5738b13ac10e126dd: Nightly time budget reached; remaining values retained
 - new-product / candidate-d9e1d0cc9f83dce71b20: No verified product image URL
 - new-product / candidate-6c4446cd516cb835b586: Source does not state the material pack weight; listing skipped
-- new-product / candidate-a315b3755130d94a7550: No verified product image URL
+- new-product / candidate-7337533419a2d060f3a9: No verified product image URL
 - new-product / candidate-b560720aebd4741f87a4: Cannot confirm that the product is a material or printer
 - new-product / candidate-137583788860fc1ac12c: Nightly time budget reached; remaining values retained
 - new-product / candidate-aaf1efbfc440d2aae7fe: Accessories and spare parts are not printers or printing materials
@@ -4532,7 +4585,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-fc05010aab8b48051a60: No verified product image URL
 - new-product / candidate-6315b90b350227c8a4b8: Nightly time budget reached; remaining values retained
 - new-product / candidate-2f2718941b08f14bafb9: Nightly time budget reached; remaining values retained
-- new-product / candidate-da34b6f5db32df08fdf6: Nightly time budget reached; remaining values retained
+- new-product / candidate-a069146d087003b357ea: Nightly time budget reached; remaining values retained
 - new-product / candidate-3cc56fa193a5f92291ad: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f93a93f4c5152bf775f7: Nightly time budget reached; remaining values retained
 - new-product / candidate-e9d0f73a72945c482faa: No verified product image URL
@@ -4545,7 +4598,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-441bef19368d4eaa3945: No verified product image URL
 - new-product / candidate-b6ee28dfd5c45bbb3529: Nightly time budget reached; remaining values retained
 - new-product / candidate-bc6a921afa8af6a38f17: Nightly time budget reached; remaining values retained
-- new-product / candidate-c4748819b2023d30bcd6: Nightly time budget reached; remaining values retained
+- new-product / candidate-7456db345b0bc2e7adae: Nightly time budget reached; remaining values retained
 - new-product / candidate-e55117457ca224ad0cd6: Pack weight is ambiguous; listing skipped
 - new-product / candidate-ff660a1488482c248633: Nightly time budget reached; remaining values retained
 - new-product / candidate-5b42d16f8f4171ecc690: No verified product image URL
@@ -4558,7 +4611,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-903b679418dd3042b115: No verified product image URL
 - new-product / candidate-458036134888499b9e79: Nightly time budget reached; remaining values retained
 - new-product / candidate-65ae18b5000187d458de: Nightly time budget reached; remaining values retained
-- new-product / candidate-8a7058a1c9731d1ba9db: Nightly time budget reached; remaining values retained
+- new-product / candidate-6e3852b81f42f98e1018: Nightly time budget reached; remaining values retained
 - new-product / candidate-436a9aa2256d5cc18ccf: Pack weight is ambiguous; listing skipped
 - new-product / candidate-7b25f7429b956ad15636: Nightly time budget reached; remaining values retained
 - new-product / candidate-dab16e86f64aeccbc2b5: No verified product image URL
@@ -4571,7 +4624,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-91f835b8b5348d7395bb: No verified product image URL
 - new-product / candidate-bb11e9cdc01fde1bd193: Nightly time budget reached; remaining values retained
 - new-product / candidate-3fd5e24f1715bb9c52b2: Nightly time budget reached; remaining values retained
-- new-product / candidate-5c5051b78392a1aab82f: Nightly time budget reached; remaining values retained
+- new-product / candidate-324e7981c5cb9efe6f5e: Nightly time budget reached; remaining values retained
 - new-product / candidate-4339ddc12734c72eacf0: Source does not state the material pack weight; listing skipped
 - new-product / candidate-9fe2d729c2bdc989bd8a: Nightly time budget reached; remaining values retained
 - new-product / candidate-f374120cedf4fedb723f: No verified product image URL
@@ -4584,7 +4637,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-10ac4d683e7719bd50a4: No verified product image URL
 - new-product / candidate-6b609c7c2718db2477ce: Nightly time budget reached; remaining values retained
 - new-product / candidate-a2935246b4865228ca1a: Nightly time budget reached; remaining values retained
-- new-product / candidate-52afaf8831cb27d3fa66: Nightly time budget reached; remaining values retained
+- new-product / candidate-5c080374408b646fab94: Nightly time budget reached; remaining values retained
 - new-product / candidate-5eb9780304b302bcd4d9: Source does not state the material pack weight; listing skipped
 - new-product / candidate-6bb35849ce22c64cde85: Nightly time budget reached; remaining values retained
 - new-product / candidate-c22170a6c9ce3ed94e43: No verified product image URL
@@ -4597,7 +4650,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-e57552ef2ff34e2ea24d: No verified product image URL
 - new-product / candidate-b3de3f1d4fd565526c8f: Nightly time budget reached; remaining values retained
 - new-product / candidate-cca93de1bf2f3da4228e: Nightly time budget reached; remaining values retained
-- new-product / candidate-2cdea4149146988dbe15: Nightly time budget reached; remaining values retained
+- new-product / candidate-ea971a9b76e85aa59106: Nightly time budget reached; remaining values retained
 - new-product / candidate-c483a428eed1863c0dd3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-8a85edad57fe4002d6df: Nightly time budget reached; remaining values retained
 - new-product / candidate-af18add54f628024e9a9: Exact variant no longer appears in the retailer catalogue
@@ -4610,7 +4663,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-1c68bf8f963dbe8a2611: No verified product image URL
 - new-product / candidate-3f4e33d744748a4ef445: Nightly time budget reached; remaining values retained
 - new-product / candidate-5bcd4ac840945b0c85e2: Nightly time budget reached; remaining values retained
-- new-product / candidate-70212945614840965ab1: Nightly time budget reached; remaining values retained
+- new-product / candidate-919ae1e19237a691838d: Nightly time budget reached; remaining values retained
 - new-product / candidate-ea5bb7fccc89d35f49a9: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b1b47eb93a0cb8ac601e: Nightly time budget reached; remaining values retained
 - new-product / candidate-c44e0a70e31d5133275f: No verified product image URL
@@ -4622,7 +4675,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-6771fd9416f034a59381: No verified product image URL
 - new-product / candidate-07a37a1a00c9293bab8b: Nightly time budget reached; remaining values retained
 - new-product / candidate-9aa5fa12061c1663a244: Nightly time budget reached; remaining values retained
-- new-product / candidate-bce3e1b78b17f3689d22: Nightly time budget reached; remaining values retained
+- new-product / candidate-631c0fd3a0dc1556774f: Nightly time budget reached; remaining values retained
 - new-product / candidate-33a7cd1d5aa5c3d6f4c4: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ae932a133bdf248b9954: Nightly time budget reached; remaining values retained
 - new-product / candidate-2f49bb72788145f83959: No verified product image URL
@@ -4635,10 +4688,10 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-962a98fba02bfb33f44b: No verified product image URL
 - new-product / candidate-88df8eeb3f328fda41e0: Nightly time budget reached; remaining values retained
 - new-product / candidate-b2507fcb38b158e9afe6: Nightly time budget reached; remaining values retained
-- new-product / candidate-7f968c14e81d37bea4d8: Nightly time budget reached; remaining values retained
+- new-product / candidate-836be39b4be896e08415: Nightly time budget reached; remaining values retained
 - new-product / candidate-abf86553f7cd3bef3112: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ad00c2fc017a8342ad56: Nightly time budget reached; remaining values retained
-- new-product / candidate-36febc20f289fe0845c8: Nightly time budget reached; remaining values retained
+- new-product / candidate-baa19f1afdf0295752dc: Nightly time budget reached; remaining values retained
 - new-product / candidate-5d2462704c56cc7ed965: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d573aecd44e61cc2c904: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-39d44324ac423af10468: Cannot confirm that the product is a material or printer
@@ -4648,10 +4701,10 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-14b83ee0f3c93557d8e9: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d65e6d73e1e34c45aaad: Nightly time budget reached; remaining values retained
 - new-product / candidate-0b69e35794d2a3421519: Nightly time budget reached; remaining values retained
-- new-product / candidate-efd0611ba4d52bfb65a2: Nightly time budget reached; remaining values retained
+- new-product / candidate-eea98f8cc018d683bc9a: Nightly time budget reached; remaining values retained
 - new-product / candidate-2301fb3e762bc599d3a7: Source does not state the material pack weight; listing skipped
 - new-product / candidate-7913be9603ae3822b3b4: Nightly time budget reached; remaining values retained
-- new-product / candidate-08e2a8913562f82a81d3: Nightly time budget reached; remaining values retained
+- new-product / candidate-df9b486445089a3665b5: Nightly time budget reached; remaining values retained
 - new-product / candidate-65b4db5e7e15e52f92d1: Source does not state the material pack weight; listing skipped
 - new-product / candidate-319476547da8c0d0ef4f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f84ac361de1a73ccf4be: Exact variant no longer appears in the retailer catalogue
@@ -4661,9 +4714,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-ce53b9f30d9a01dea2b3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-990d39bd4862018e61e3: Nightly time budget reached; remaining values retained
 - new-product / candidate-4a055b363e3e2c9babff: Nightly time budget reached; remaining values retained
-- new-product / candidate-48a07b0390e23dbbfd2a: Nightly time budget reached; remaining values retained
+- new-product / candidate-7a5af42ea054f9954274: Nightly time budget reached; remaining values retained
 - new-product / candidate-a57fb41375b1befaffe8: Nightly time budget reached; remaining values retained
-- new-product / candidate-02556755f1bcea4c88bb: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-359780ba59346d404940: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a733eec5fccc8dd32039: Source does not state the material pack weight; listing skipped
 - new-product / candidate-9d1452990603eb9a6221: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c1bde86a8ab12b064b43: Cannot confirm that the product is a material or printer
@@ -4673,9 +4726,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-eb99300a87ed5e284755: Source does not state the material pack weight; listing skipped
 - new-product / candidate-e1768b7d773b6f552881: Nightly time budget reached; remaining values retained
 - new-product / candidate-1dd845c4caa572604f93: Nightly time budget reached; remaining values retained
-- new-product / candidate-179cf96abad18f51d80a: Nightly time budget reached; remaining values retained
+- new-product / candidate-9866eb01cda018351aa4: Nightly time budget reached; remaining values retained
 - new-product / candidate-a3212209da92d9dbe768: Nightly time budget reached; remaining values retained
-- new-product / candidate-3449a1f63751b90b2b3a: Source does not state the material pack weight; listing skipped
+- new-product / candidate-ffa7e4a2c42f37030d9e: Source does not state the material pack weight; listing skipped
 - new-product / candidate-a0ec6a59835721d516a5: Source does not state the material pack weight; listing skipped
 - new-product / candidate-39b1819bf076a0452a10: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-1df8864c7679e603bb44: Cannot confirm that the product is a material or printer
@@ -4685,9 +4738,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-cb34af3f71e91b85c91a: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d6a507068e55e4bf140c: Nightly time budget reached; remaining values retained
 - new-product / candidate-99803b685466cb2844b3: Nightly time budget reached; remaining values retained
-- new-product / candidate-73c6ea934c36722e82e7: Nightly time budget reached; remaining values retained
+- new-product / candidate-fa4379d70b4891053315: Nightly time budget reached; remaining values retained
 - new-product / candidate-739e00d2dbd8d7890afa: Nightly time budget reached; remaining values retained
-- new-product / candidate-b4c9337cac06be500428: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-15236f53a693da024973: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-d62d91f76f85f414b534: Source does not state the material pack weight; listing skipped
 - new-product / candidate-cb1e5e1b463c9d85e3c5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-ae995c1124f163e21ebc: Cannot confirm that the product is a material or printer
@@ -4697,9 +4750,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-f84cb02c41ec69d00aa9: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b7bf7d1c77eb4fa6d7f5: Nightly time budget reached; remaining values retained
 - new-product / candidate-94ecd96573ab9027e3fb: Nightly time budget reached; remaining values retained
-- new-product / candidate-7fc919cbc9eecf6e1510: Nightly time budget reached; remaining values retained
+- new-product / candidate-2f9c845577ebc4d1b980: Nightly time budget reached; remaining values retained
 - new-product / candidate-84edd4e05ef1bc10565a: Nightly time budget reached; remaining values retained
-- new-product / candidate-fc0f220f75469acdbe21: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-07deda5d451d6349b6b3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-6c4446cd516cb835b586: Source does not state the material pack weight; listing skipped
 - new-product / candidate-6366c1ad3bec65ca9d33: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-647e5467e771969127b1: Cannot confirm that the product is a material or printer
@@ -4709,9 +4762,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-8e8a8b82f3014d2425c0: Source does not state the material pack weight; listing skipped
 - new-product / candidate-840ef9cd0ec50c69312a: Nightly time budget reached; remaining values retained
 - new-product / candidate-fd3de0857780b1c4ae09: Nightly time budget reached; remaining values retained
-- new-product / candidate-c0c6192e0f30b03f25de: Nightly time budget reached; remaining values retained
+- new-product / candidate-a529d936a4dcbac73b02: Nightly time budget reached; remaining values retained
 - new-product / candidate-21fd2ef28e75902d28ed: Nightly time budget reached; remaining values retained
-- new-product / candidate-36a7e12a8126a1ad58b5: Source does not state the material pack weight; listing skipped
+- new-product / candidate-bb8de21a19982705a3f2: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-686411c706e6460cd188: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a71a867b91b7fa8ed60c: Cannot confirm that the product is a material or printer
 - new-product / candidate-5dfc8aa03598dd8b09b4: Nightly time budget reached; remaining values retained
@@ -4720,9 +4773,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-0e1a32cb727558e50657: Source does not state the material pack weight; listing skipped
 - new-product / candidate-e1a6af88b7d55136c407: Nightly time budget reached; remaining values retained
 - new-product / candidate-4c171e6be8f017c98cda: Nightly time budget reached; remaining values retained
-- new-product / candidate-34e94512eb0775555cf4: Nightly time budget reached; remaining values retained
+- new-product / candidate-53739003ceaa1e75ff19: Nightly time budget reached; remaining values retained
 - new-product / candidate-e0da2d5f90c28882091a: Nightly time budget reached; remaining values retained
-- new-product / candidate-711595e94450f8c00d08: No verified product image URL
+- new-product / candidate-7279b8e848bb964c84ee: No verified product image URL
 - new-product / candidate-1f5475268cbc66122392: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-be98f196540dbad253a0: Cannot confirm that the product is a material or printer
 - new-product / candidate-ac81a9709385de26bb64: Nightly time budget reached; remaining values retained
@@ -4731,9 +4784,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-2531b262a46d5cddb53a: Source does not state the material pack weight; listing skipped
 - new-product / candidate-0b9bea1971c95c96d082: Nightly time budget reached; remaining values retained
 - new-product / candidate-878b23c53a3104deb095: Nightly time budget reached; remaining values retained
-- new-product / candidate-e5725cc399b2372593ce: Nightly time budget reached; remaining values retained
+- new-product / candidate-317f26784342a9a3acc7: Nightly time budget reached; remaining values retained
 - new-product / candidate-2402dabe3d76dbe00b49: Nightly time budget reached; remaining values retained
-- new-product / candidate-1e955ccf6baabd111047: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-a5f34a31f46b50bc38eb: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-fee9cdb947f094624108: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-d95f1aafd7daf44818cd: Cannot confirm that the product is a material or printer
 - new-product / candidate-d0d26372c4ae14ff202a: Nightly time budget reached; remaining values retained
@@ -4742,9 +4795,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-b655d4d13a9ebe86b6c3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-cfa05cbc5df5a3ac5ee4: Nightly time budget reached; remaining values retained
 - new-product / candidate-fd76c4082b7a9710260b: Nightly time budget reached; remaining values retained
-- new-product / candidate-52447f7bd2f69b449c72: Nightly time budget reached; remaining values retained
+- new-product / candidate-9d56981b497c4a2257f1: Nightly time budget reached; remaining values retained
 - new-product / candidate-a7be4477e86baffd7cef: Nightly time budget reached; remaining values retained
-- new-product / candidate-fd4911b312a77d9bb190: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-a37ed11c047cc0f834da: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-416962af11e05f8bebd0: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-bfa66ce5a947b879393e: Cannot confirm that the product is a material or printer
 - new-product / candidate-396a914b291fb74c42c6: Nightly time budget reached; remaining values retained
@@ -4753,9 +4806,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-e0cb0728bcf196881cd8: Source does not state the material pack weight; listing skipped
 - new-product / candidate-4b43a325d74110353321: Nightly time budget reached; remaining values retained
 - new-product / candidate-0a0d9a89f2e82e78d33b: Nightly time budget reached; remaining values retained
-- new-product / candidate-bf74e9cf46b01e28bd37: Nightly time budget reached; remaining values retained
+- new-product / candidate-396bf52aa048f1027410: Nightly time budget reached; remaining values retained
 - new-product / candidate-d182f933fcb0d0a66a0c: Nightly time budget reached; remaining values retained
-- new-product / candidate-418fb9a9cf6db0008bee: Source does not state the material pack weight; listing skipped
+- new-product / candidate-5bf6a6a391a78cf2f15d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-955cbe4f82b6709abcb6: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-8cfb6810a6ed2243427a: Cannot confirm that the product is a material or printer
 - new-product / candidate-252a0787c168d3be02fb: Nightly time budget reached; remaining values retained
@@ -4764,9 +4817,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-89d7b43d70300132e926: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b14f2d26668562e03ec3: Nightly time budget reached; remaining values retained
 - new-product / candidate-79b65259032d54dc8ca3: Nightly time budget reached; remaining values retained
-- new-product / candidate-4c00444ccad452edc163: Nightly time budget reached; remaining values retained
+- new-product / candidate-b8213b7c4e0c26332cdf: Nightly time budget reached; remaining values retained
 - new-product / candidate-46013cd1019a9a816087: Nightly time budget reached; remaining values retained
-- new-product / candidate-8512b041a2ecc6543e8d: Source does not state the material pack weight; listing skipped
+- new-product / candidate-1bc30a6e2f506c3bfe61: Source does not state the material pack weight; listing skipped
 - new-product / candidate-e6459cf41755eb76c644: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-53a67fd9a808aae8eb4e: Cannot confirm that the product is a material or printer
 - new-product / candidate-de9ea372a6bd38550ad1: Nightly time budget reached; remaining values retained
@@ -4775,9 +4828,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-e9ca94665d4d62f4d380: Source does not state the material pack weight; listing skipped
 - new-product / candidate-c4653396d301a3be279c: Nightly time budget reached; remaining values retained
 - new-product / candidate-8d8e9732c8febcee12ad: Nightly time budget reached; remaining values retained
-- new-product / candidate-bf0b1c699b98f32c1781: Nightly time budget reached; remaining values retained
+- new-product / candidate-962c3950723f8fd9f838: Nightly time budget reached; remaining values retained
 - new-product / candidate-32be3ab618b807d9ec6b: Nightly time budget reached; remaining values retained
-- new-product / candidate-6596f3720470f6765ab5: Source does not state the material pack weight; listing skipped
+- new-product / candidate-57015646a7bbb9e22fb7: Source does not state the material pack weight; listing skipped
 - new-product / candidate-94aa8b73ff4bc9fa5799: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-188eb4605cdd8e1c8cd2: Cannot confirm that the product is a material or printer
 - new-product / candidate-54048055d3bedd5a1fe6: Nightly time budget reached; remaining values retained
@@ -4786,9 +4839,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-65b053ed3229307636f8: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ffd96c3db79047fbf779: Nightly time budget reached; remaining values retained
 - new-product / candidate-80755e3343fff8f99ecd: Nightly time budget reached; remaining values retained
-- new-product / candidate-bdd02d14b7eaf1ead088: Nightly time budget reached; remaining values retained
+- new-product / candidate-893dea2312702c9edafe: Nightly time budget reached; remaining values retained
 - new-product / candidate-07ee66bc33d01cbdb5b5: Nightly time budget reached; remaining values retained
-- new-product / candidate-3d6c30fc7b7f916d7c13: Source does not state the material pack weight; listing skipped
+- new-product / candidate-d681ff09add87544e544: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-41c5aea0d2c52e839869: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7a1834e19add25aa5891: Cannot confirm that the product is a material or printer
 - new-product / candidate-9902baf82e0019dc6d67: Nightly time budget reached; remaining values retained
@@ -4797,7 +4850,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-d76065eb13a52baa2b29: Source does not state the material pack weight; listing skipped
 - new-product / candidate-04d11c482daafdd44c7e: Nightly time budget reached; remaining values retained
 - new-product / candidate-53fcd3f1fa1d97fa8c26: Nightly time budget reached; remaining values retained
-- new-product / candidate-f46e92ba3e7d55039dd9: Nightly time budget reached; remaining values retained
+- new-product / candidate-c8d577faab8234b4289d: Nightly time budget reached; remaining values retained
 - new-product / candidate-9bb2a792799339e75324: Nightly time budget reached; remaining values retained
 - new-product / candidate-2a5bc34208c781b625b1: Source does not state the material pack weight; listing skipped
 - new-product / candidate-2dda42a651129e1718e1: Exact variant no longer appears in the retailer catalogue
@@ -4808,7 +4861,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-0c3d1a0ec250a3165249: Source does not state the material pack weight; listing skipped
 - new-product / candidate-69af04803ee2df38072c: Nightly time budget reached; remaining values retained
 - new-product / candidate-985492b60dcdcb52b871: Nightly time budget reached; remaining values retained
-- new-product / candidate-e841f7b9f51475e47077: Nightly time budget reached; remaining values retained
+- new-product / candidate-4c0a50cb98dfa608a82f: Nightly time budget reached; remaining values retained
 - new-product / candidate-67238c0c76f47e624efd: Nightly time budget reached; remaining values retained
 - new-product / candidate-2c25ac61e215bedbb479: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d4ab6319bb249c820ee5: Exact variant no longer appears in the retailer catalogue
@@ -4819,7 +4872,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-3061c32491a83fe9951b: Source does not state the material pack weight; listing skipped
 - new-product / candidate-02eaea3c4ea84fbde144: Nightly time budget reached; remaining values retained
 - new-product / candidate-9b444085e026a3da4ada: Nightly time budget reached; remaining values retained
-- new-product / candidate-bfc75225e829d9866665: Nightly time budget reached; remaining values retained
+- new-product / candidate-e0114a49efbc3b65d7d7: Nightly time budget reached; remaining values retained
 - new-product / candidate-c9800c6e94897c3714e5: Nightly time budget reached; remaining values retained
 - new-product / candidate-bcc45c01a855619e62a5: Source does not state the material pack weight; listing skipped
 - new-product / candidate-c003b0067281866b9b2a: Exact variant no longer appears in the retailer catalogue
@@ -4830,7 +4883,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-bac14d787f31a5f6daf2: No verified product image URL
 - new-product / candidate-340d266053479b88be6f: Nightly time budget reached; remaining values retained
 - new-product / candidate-4fca466945d8b78bdff7: Nightly time budget reached; remaining values retained
-- new-product / candidate-4ae1d42009ef3e9f6036: Nightly time budget reached; remaining values retained
+- new-product / candidate-288f9ae55635abd043f0: Nightly time budget reached; remaining values retained
 - new-product / candidate-01344e6fd219e3a5202c: Nightly time budget reached; remaining values retained
 - new-product / candidate-a4bec37f2fa8de1c8a65: Source does not state the material pack weight; listing skipped
 - new-product / candidate-4e6199bd67eb0f8c5291: Exact variant no longer appears in the retailer catalogue
@@ -4841,7 +4894,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-1f5cdc9fcc66660cb6ac: Cannot confirm that the product is a material or printer
 - new-product / candidate-f979735d67064f419f19: Nightly time budget reached; remaining values retained
 - new-product / candidate-5ed11ab9e69b8391a9f2: Nightly time budget reached; remaining values retained
-- new-product / candidate-6def3569c6aa136af796: Nightly time budget reached; remaining values retained
+- new-product / candidate-4cfd80686d06184d3030: Nightly time budget reached; remaining values retained
 - new-product / candidate-ae1ad541ec71c1b3b202: Nightly time budget reached; remaining values retained
 - new-product / candidate-91780a0ccbfe6fa96947: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7775779ada4026695ca3: Exact variant no longer appears in the retailer catalogue
@@ -4852,7 +4905,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-17c085d78454a1a98d2d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-35a512e37f4fe57b0344: Nightly time budget reached; remaining values retained
 - new-product / candidate-a06980288c33c8b8fc6c: Nightly time budget reached; remaining values retained
-- new-product / candidate-cdc64a2765469fad7fc3: Nightly time budget reached; remaining values retained
+- new-product / candidate-f0019e845d698b72a0eb: Nightly time budget reached; remaining values retained
 - new-product / candidate-567b6b7f77ba73383692: Nightly time budget reached; remaining values retained
 - new-product / candidate-c3db83d2ac00e82ddeea: Source does not state the material pack weight; listing skipped
 - new-product / candidate-cf9f267f06e078a5383d: Exact variant no longer appears in the retailer catalogue
@@ -4863,7 +4916,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-6be83cdcaa56a0f3e147: Source does not state the material pack weight; listing skipped
 - new-product / candidate-c8b036463212974c05ca: Nightly time budget reached; remaining values retained
 - new-product / candidate-45f7e5d9edb419e4d70a: Nightly time budget reached; remaining values retained
-- new-product / candidate-4cf2dc6100e02a17256a: Nightly time budget reached; remaining values retained
+- new-product / candidate-f93f983d52e6ad61de71: Nightly time budget reached; remaining values retained
 - new-product / candidate-3ce02cba0e2f8c373c65: Nightly time budget reached; remaining values retained
 - new-product / candidate-5cca341eda1ee615977a: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-cb7d08a559b65de8bc8c: Exact variant no longer appears in the retailer catalogue
@@ -4874,7 +4927,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-c63cf4ad05dda0b69694: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-d080a6f010b1fd4dd207: Nightly time budget reached; remaining values retained
 - new-product / candidate-e2158be4290b439140de: Nightly time budget reached; remaining values retained
-- new-product / candidate-0849a272b4051710857d: Nightly time budget reached; remaining values retained
+- new-product / candidate-f42c619b85c95447ac33: Nightly time budget reached; remaining values retained
 - new-product / candidate-0cd9591216d4ea549559: Nightly time budget reached; remaining values retained
 - new-product / candidate-ce0fda9bc50fa317e342: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-b9cfa36bf055056981c9: Pack weight outside the supported range
@@ -4885,7 +4938,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-67378ba963b868af2324: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-0798fd9918a71efc3ea1: Nightly time budget reached; remaining values retained
 - new-product / candidate-d1e318ee0f10f1eb4059: Nightly time budget reached; remaining values retained
-- new-product / candidate-304118710b5808d53db8: Nightly time budget reached; remaining values retained
+- new-product / candidate-8b6930823c6c119ed82e: Nightly time budget reached; remaining values retained
 - new-product / candidate-f6b20ef0e411873553a1: Nightly time budget reached; remaining values retained
 - new-product / candidate-6a394e0b85b1aef8f60b: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-81fbde022dc9649b82ca: Pack weight outside the supported range
@@ -4896,7 +4949,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-c35fb5528312bd17e8ce: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-738baa6f8b32f700c57c: Nightly time budget reached; remaining values retained
 - new-product / candidate-3fb202f8a56e2aa226eb: Nightly time budget reached; remaining values retained
-- new-product / candidate-7f5298a2544c646c1df3: Nightly time budget reached; remaining values retained
+- new-product / candidate-9c0174c1dee567bd5bb0: Nightly time budget reached; remaining values retained
 - new-product / candidate-f99292211e936771bad1: Nightly time budget reached; remaining values retained
 - new-product / candidate-d4b73213219f2d8cc282: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-14c645bb9c7485aba8e9: Pack weight outside the supported range
@@ -4907,7 +4960,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-42a39e4a6ba22c5906c1: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-147d55d32c3328fb7b76: Nightly time budget reached; remaining values retained
 - new-product / candidate-76f9bced2b2b5e7c679e: Nightly time budget reached; remaining values retained
-- new-product / candidate-8051641264b9cb4f42f2: Nightly time budget reached; remaining values retained
+- new-product / candidate-024780b54a58db7ec4d6: Nightly time budget reached; remaining values retained
 - new-product / candidate-0fb9ec340e1a52b8f65d: Nightly time budget reached; remaining values retained
 - new-product / candidate-a1789ffcb53f2c52384f: No verified product image URL
 - new-product / candidate-4712ae0bd680047cf25d: Pack weight outside the supported range
@@ -4918,7 +4971,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-1e459534d5106da8d796: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-246da19df756708948d4: Nightly time budget reached; remaining values retained
 - new-product / candidate-56c68ff60bdb308abf03: Nightly time budget reached; remaining values retained
-- new-product / candidate-6972d913cd3b2829f465: Nightly time budget reached; remaining values retained
+- new-product / candidate-94f5dc48e477009f4a51: Nightly time budget reached; remaining values retained
 - new-product / candidate-b0fc3d73c88b04b390b1: Nightly time budget reached; remaining values retained
 - new-product / candidate-64379db6d7a4b002f87d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f59bd8118956cc83a9f2: Pack weight outside the supported range
@@ -4928,7 +4981,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-2243ffac94e959f00302: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-632e17eb5df20de5924e: Nightly time budget reached; remaining values retained
 - new-product / candidate-fc78ac00775b778cd11b: Nightly time budget reached; remaining values retained
-- new-product / candidate-b7e9bda61ca51206eacc: Nightly time budget reached; remaining values retained
+- new-product / candidate-9fb7b4e934c27fa5c4f8: Nightly time budget reached; remaining values retained
 - new-product / candidate-dc63550d353e282ba7e9: Nightly time budget reached; remaining values retained
 - new-product / candidate-378f4c930e9428e4925b: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b03f7841092f54e0b0a6: Exact variant no longer appears in the retailer catalogue
@@ -4939,7 +4992,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-ae41b808f43b4cff4be2: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e13a82ed4ea99dfa4ab2: Nightly time budget reached; remaining values retained
 - new-product / candidate-edf9d976af8d432caecf: Nightly time budget reached; remaining values retained
-- new-product / candidate-f48cb3aaaafaf9cfb115: Nightly time budget reached; remaining values retained
+- new-product / candidate-48f9c380afd779519f25: Nightly time budget reached; remaining values retained
 - new-product / candidate-044ab3eb6511eba80b0a: Nightly time budget reached; remaining values retained
 - new-product / candidate-9a8db1d70556a69c975d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f121cd421113b0b3c638: Exact variant no longer appears in the retailer catalogue
@@ -4950,7 +5003,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-21b57ed384337db05fd4: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-3d3039c89418a4335e29: Nightly time budget reached; remaining values retained
 - new-product / candidate-eec19f7bc812c78e4af5: Nightly time budget reached; remaining values retained
-- new-product / candidate-fec66ff719a183cfeb26: Nightly time budget reached; remaining values retained
+- new-product / candidate-4a77f2dec3aa365f69cd: Nightly time budget reached; remaining values retained
 - new-product / candidate-35d195d9e84013dc6643: Source does not state the material pack weight; listing skipped
 - new-product / candidate-33dff9e636e2c8a9ac73: Pack weight outside the supported range
 - new-product / candidate-545bc62594e1844762ea: Pack weight is ambiguous; listing skipped
@@ -4960,7 +5013,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-de59df37ddeb4caf80d0: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-10d14e2c48d4be2ddb65: Nightly time budget reached; remaining values retained
 - new-product / candidate-f4c77a86bd498287c7df: Nightly time budget reached; remaining values retained
-- new-product / candidate-f20668881e05e0837c10: Nightly time budget reached; remaining values retained
+- new-product / candidate-d493982ad1b6b5f8cf5a: Nightly time budget reached; remaining values retained
 - new-product / candidate-e7285980c6a70f8402ec: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-4f7f40e56e26f3d083f1: No verified product image URL
 - new-product / candidate-cad8f56f01c2b60db941: Pack weight is ambiguous; listing skipped
@@ -4970,7 +5023,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-e220f8543281ae866eb4: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-17c11549f55abfc459c2: Nightly time budget reached; remaining values retained
 - new-product / candidate-96826d6603e044c1b59d: Nightly time budget reached; remaining values retained
-- new-product / candidate-b9fa76de105f7d6aebc4: Nightly time budget reached; remaining values retained
+- new-product / candidate-d6e8648531c434f9bc82: Nightly time budget reached; remaining values retained
 - new-product / candidate-e8826ba22c7d34f3972e: Source does not state the material pack weight; listing skipped
 - new-product / candidate-7f935462c912140d0de8: No verified product image URL
 - new-product / candidate-825844afab0db6e0070a: Pack weight is ambiguous; listing skipped
@@ -4980,7 +5033,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-d8bc07d54877a0aa9125: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-58168e070c140293bfbd: Nightly time budget reached; remaining values retained
 - new-product / candidate-0b9bbf3d6e72f19d0be7: Nightly time budget reached; remaining values retained
-- new-product / candidate-0bcc9263aa00dee0db58: Nightly time budget reached; remaining values retained
+- new-product / candidate-b7a5b34bb4c0e5f38dab: Nightly time budget reached; remaining values retained
 - new-product / candidate-28b0a0bf08ded4c639d8: Source does not state the material pack weight; listing skipped
 - new-product / candidate-23b0afa9e22184b6757f: Pack weight outside the supported range
 - new-product / candidate-f1f50cb087ffeec9f8c2: Pack weight is ambiguous; listing skipped
@@ -4990,7 +5043,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-851a3aca264c32b39a56: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-dadcf47c581355f1c202: Nightly time budget reached; remaining values retained
 - new-product / candidate-35c9bb64a2cad4d0a0c9: Nightly time budget reached; remaining values retained
-- new-product / candidate-0aa92f391fc0f3837e6e: Nightly time budget reached; remaining values retained
+- new-product / candidate-9ad2346be1089ddf94a6: Nightly time budget reached; remaining values retained
 - new-product / candidate-b3ff91830113136e840f: Source does not state the material pack weight; listing skipped
 - new-product / candidate-4540afa0e8a9dafbc28f: Pack weight outside the supported range
 - new-product / candidate-72937768a06d597aecdc: Exact variant no longer appears in the retailer catalogue
@@ -5000,7 +5053,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-7896e8d359f04899ebde: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-952784ed56a24352b43c: Nightly time budget reached; remaining values retained
 - new-product / candidate-9dda09be42f8a6e2930d: Nightly time budget reached; remaining values retained
-- new-product / candidate-847092292aa933808cfb: Nightly time budget reached; remaining values retained
+- new-product / candidate-f6bf874d07b3bf5e1ba1: Nightly time budget reached; remaining values retained
 - new-product / candidate-34432ad47a3e291f8755: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f7b2ad98289720245d30: Pack weight outside the supported range
 - new-product / candidate-dd7c68f71f3d60fae960: Exact variant no longer appears in the retailer catalogue
@@ -5010,7 +5063,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-18dd661b244dece3b2d5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-9a82f32a4e523e5b0c6a: Nightly time budget reached; remaining values retained
 - new-product / candidate-df5dba9132db32d313ff: Nightly time budget reached; remaining values retained
-- new-product / candidate-ed8e325f486a40aaa2af: Nightly time budget reached; remaining values retained
+- new-product / candidate-a93fbbb7b781e47fd1cb: Nightly time budget reached; remaining values retained
 - new-product / candidate-9abb7290bcf7cb6f3e19: Source does not state the material pack weight; listing skipped
 - new-product / candidate-aff86bdae6756e6d5242: No verified product image URL
 - new-product / candidate-97ee59f05792f8bce3e8: Exact variant no longer appears in the retailer catalogue
@@ -5020,7 +5073,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-6bb9bde92e14d0387525: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c48eb3d01f61e31b1624: Nightly time budget reached; remaining values retained
 - new-product / candidate-0fc1ac44214f0f0e4375: Nightly time budget reached; remaining values retained
-- new-product / candidate-97b93cd63229d3c6f068: Nightly time budget reached; remaining values retained
+- new-product / candidate-58029c30be215819436a: Nightly time budget reached; remaining values retained
 - new-product / candidate-d5c55ef338ce312c7b51: Source does not state the material pack weight; listing skipped
 - new-product / candidate-0bf61aa007aad54f110a: Pack weight outside the supported range
 - new-product / candidate-9c4e6df3d7fab7b308b6: Cannot confirm that the product is a material or printer
@@ -5030,7 +5083,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-4ad1608884bf22aef31f: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ca7aeed7cfed9d90030e: Nightly time budget reached; remaining values retained
 - new-product / candidate-b5738353746e5302721a: Nightly time budget reached; remaining values retained
-- new-product / candidate-491604bc352fb024b19d: Nightly time budget reached; remaining values retained
+- new-product / candidate-0b004cbd3258c39b1499: Nightly time budget reached; remaining values retained
 - new-product / candidate-1157b61749dfcc4027de: Source does not state the material pack weight; listing skipped
 - new-product / candidate-7311634b6e7f8af0a26c: Pack weight outside the supported range
 - new-product / candidate-13bfe85249bda8d540d9: Cannot confirm that the product is a material or printer
@@ -5040,7 +5093,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-55487f320882f7f42ca5: Source does not state the material pack weight; listing skipped
 - new-product / candidate-bde775aae3311d869f9d: Nightly time budget reached; remaining values retained
 - new-product / candidate-85d0e645902e8cc7b77b: Nightly time budget reached; remaining values retained
-- new-product / candidate-20236c701883efda4fa1: Nightly time budget reached; remaining values retained
+- new-product / candidate-6980b569c03cc037b644: Nightly time budget reached; remaining values retained
 - new-product / candidate-e26a93fcdc68b409a7a0: Source does not state the material pack weight; listing skipped
 - new-product / candidate-3c99d6cb25a94013a960: Pack weight outside the supported range
 - new-product / candidate-d3fe00fe81f19ccb4db5: Cannot confirm that the product is a material or printer
@@ -5050,7 +5103,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-4ef446ec1689bb7632b7: Source does not state the material pack weight; listing skipped
 - new-product / candidate-780bd823649861c1cc94: Nightly time budget reached; remaining values retained
 - new-product / candidate-6b3ec3cb3364dc6b5009: Nightly time budget reached; remaining values retained
-- new-product / candidate-6d854db8b7e21d0ca47b: Nightly time budget reached; remaining values retained
+- new-product / candidate-e05c90135bf6243beac4: Nightly time budget reached; remaining values retained
 - new-product / candidate-7763a3e37277f80facb9: Source does not state the material pack weight; listing skipped
 - new-product / candidate-3d096b8b7cc8c77c7b96: Pack weight outside the supported range
 - new-product / candidate-a0fa1732e60c5dd326b5: Catalogue GBP price outside supported range
@@ -5060,7 +5113,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-bb31d42b4c61c8ac08c5: Source does not state the material pack weight; listing skipped
 - new-product / candidate-42af5b4f646cae1475e4: Nightly time budget reached; remaining values retained
 - new-product / candidate-fdc89fe383814f1ca781: Nightly time budget reached; remaining values retained
-- new-product / candidate-7156aea95a3a897ea086: Nightly time budget reached; remaining values retained
+- new-product / candidate-abbfe69f5299e4c1efe5: Nightly time budget reached; remaining values retained
 - new-product / candidate-bf6f450337e0cad253aa: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d710bf36056fba6a2007: Pack weight outside the supported range
 - new-product / candidate-e21a4f0260265d8d05e7: Catalogue GBP price outside supported range
@@ -5070,7 +5123,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-8324b97cf68a654022cd: Source does not state the material pack weight; listing skipped
 - new-product / candidate-6e9853502fefa6333720: Nightly time budget reached; remaining values retained
 - new-product / candidate-cc0b97017469303448d9: Nightly time budget reached; remaining values retained
-- new-product / candidate-d9d414ea3ebf295a725b: Nightly time budget reached; remaining values retained
+- new-product / candidate-3b5477525374a3c42b26: Nightly time budget reached; remaining values retained
 - new-product / candidate-7bff0b51844c06eda032: Source does not state the material pack weight; listing skipped
 - new-product / candidate-c1cdd38ad0a5ba9c9cec: Pack weight outside the supported range
 - new-product / candidate-1ef0f10d33c8b33f6aa7: Catalogue GBP price outside supported range
@@ -5080,7 +5133,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-10f074044965e3fef1a2: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b3408a8c40d362c18974: Nightly time budget reached; remaining values retained
 - new-product / candidate-49ef77243b95e7a89049: Nightly time budget reached; remaining values retained
-- new-product / candidate-d77d4c89a38d1d9bf819: Nightly time budget reached; remaining values retained
+- new-product / candidate-a13e51ad757b5577924c: Nightly time budget reached; remaining values retained
 - new-product / candidate-48f1220cafa88d2bdc97: Source does not state the material pack weight; listing skipped
 - new-product / candidate-1fd08a0c237ba07c9ff0: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-da52654526e61c558684: No verified product image URL
@@ -5090,7 +5143,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-268d8855ecf578435a87: Source does not state the material pack weight; listing skipped
 - new-product / candidate-4f1ea397363aeae53505: Nightly time budget reached; remaining values retained
 - new-product / candidate-0b73c86558c54ea36ffb: Nightly time budget reached; remaining values retained
-- new-product / candidate-ce48064a8479be945f80: Nightly time budget reached; remaining values retained
+- new-product / candidate-021adf44c69cd0f24137: Nightly time budget reached; remaining values retained
 - new-product / candidate-955c084116462d7d6a2e: Source does not state the material pack weight; listing skipped
 - new-product / candidate-16c82fdf795940196301: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7676becb79049bacae29: Source does not state the material pack weight; listing skipped
@@ -5100,7 +5153,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-e2933d853f04c3b066fc: Source does not state the material pack weight; listing skipped
 - new-product / candidate-7858d59926c5d7225273: Nightly time budget reached; remaining values retained
 - new-product / candidate-bbe6db5bc94ef47dc121: Nightly time budget reached; remaining values retained
-- new-product / candidate-4a632f81a5a31bbcc101: Nightly time budget reached; remaining values retained
+- new-product / candidate-0afe7e73afdc18ae9a9d: Nightly time budget reached; remaining values retained
 - new-product / candidate-4e84ff7599f20a3d86d2: Source does not state the material pack weight; listing skipped
 - new-product / candidate-3f4f59e4a45de8f309f8: No verified product image URL
 - new-product / candidate-3068a64e6d6cee05ef17: Catalogue GBP price outside supported range
@@ -5110,7 +5163,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-bb77d2dda2b24f42ffe6: Source does not state the material pack weight; listing skipped
 - new-product / candidate-9459c2183c7cd65443a0: Nightly time budget reached; remaining values retained
 - new-product / candidate-652557044712835e2fba: Nightly time budget reached; remaining values retained
-- new-product / candidate-5cbd7fb1f2cdd3b1dab9: Nightly time budget reached; remaining values retained
+- new-product / candidate-52b260170b5d66ee88b3: Nightly time budget reached; remaining values retained
 - new-product / candidate-beaedba84eff6ed8a1f0: Source does not state the material pack weight; listing skipped
 - new-product / candidate-541f7c0b1c48c927c753: Pack weight outside the supported range
 - new-product / candidate-22bf7c077b82eab2329d: Catalogue GBP price outside supported range
@@ -5120,18 +5173,18 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-0569f9575d006614a7fb: Source does not state the material pack weight; listing skipped
 - new-product / candidate-34d5c79cedab0ec4db3b: Nightly time budget reached; remaining values retained
 - new-product / candidate-0e234b875c62454548f7: Nightly time budget reached; remaining values retained
-- new-product / candidate-1515d5cc218b80a3369a: Nightly time budget reached; remaining values retained
+- new-product / candidate-39f4b1b2cbe88d0ec8aa: Nightly time budget reached; remaining values retained
 - new-product / candidate-c08d965579510cbcf0a7: Source does not state the material pack weight; listing skipped
-- new-product / candidate-06e6ef5eee300b868be8: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-f09ecea14803528210a3: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-84f3b5270612ed3ecb9e: Catalogue GBP price outside supported range
 - new-product / candidate-96595bec4ea895bb1a7b: Nightly time budget reached; remaining values retained
 - new-product / candidate-a161590cd013f8fafce3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-e9aea6e19f7c3e82845f: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b18b9f6fc78decc41c1b: Nightly time budget reached; remaining values retained
 - new-product / candidate-a3b08a1a513990b50fef: Nightly time budget reached; remaining values retained
-- new-product / candidate-72ca37be4f92d3b2e6fe: Nightly time budget reached; remaining values retained
+- new-product / candidate-908c1b988fbc9458f138: Nightly time budget reached; remaining values retained
 - new-product / candidate-526a15bc94f01cc9935b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f0d5d57b3f393aae52a0: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-78a6235760369b13d1b5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e4bb3c09ebbd1fd2534e: Catalogue GBP price outside supported range
 - new-product / candidate-6f366d04c1b036e09447: Nightly time budget reached; remaining values retained
 - new-product / candidate-cf5d87c78a03a9bc184c: Pack weight is ambiguous; listing skipped
@@ -5139,9 +5192,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-d1f6f0c2bdc11340c446: Source does not state the material pack weight; listing skipped
 - new-product / candidate-c259c292a49009f31b01: Nightly time budget reached; remaining values retained
 - new-product / candidate-e1b29e26696caffe9031: Nightly time budget reached; remaining values retained
-- new-product / candidate-1f18a2d6092e41739cc4: Nightly time budget reached; remaining values retained
+- new-product / candidate-5fa3b7ebe056bcb46a1c: Nightly time budget reached; remaining values retained
 - new-product / candidate-48187f92adecb66f1c93: No verified product image URL
-- new-product / candidate-0a344b29ba6e816cfa41: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-f51fe11f2937b59085ce: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c37aa39617358e581097: Catalogue GBP price outside supported range
 - new-product / candidate-d82d4d263b5d635b6f70: Nightly time budget reached; remaining values retained
 - new-product / candidate-ba6dc15e28ac2bad6398: Exact variant no longer appears in the retailer catalogue
@@ -5149,9 +5202,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-2aa14f1ecccfa811d6a3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-21cbd3b10056756f94aa: Nightly time budget reached; remaining values retained
 - new-product / candidate-6ddbaf672a5522edf430: Nightly time budget reached; remaining values retained
-- new-product / candidate-921ba92247118a948b55: Nightly time budget reached; remaining values retained
+- new-product / candidate-857ba69d4febd48a9946: Nightly time budget reached; remaining values retained
 - new-product / candidate-aa4cf618c4d1e5d2fa15: Source does not state the material pack weight; listing skipped
-- new-product / candidate-3e3b47485cb0074e20fd: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-05683096ec330f02b974: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e02b6ae5b407d1e2ddfd: Catalogue GBP price outside supported range
 - new-product / candidate-618c511944a36fa58555: Nightly time budget reached; remaining values retained
 - new-product / candidate-a7dea7be7a0fdd5b9566: Accessories and spare parts are not printers or printing materials
@@ -5159,9 +5212,9 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-f6a06bc4167a47297c9b: Source does not state the material pack weight; listing skipped
 - new-product / candidate-8ead40d047d0b97d171a: Nightly time budget reached; remaining values retained
 - new-product / candidate-05ebe93407b06ff30994: Nightly time budget reached; remaining values retained
-- new-product / candidate-f40acace80afcd622359: Nightly time budget reached; remaining values retained
+- new-product / candidate-0908a489e0dc38092edd: Nightly time budget reached; remaining values retained
 - new-product / candidate-e61982976ca9fbba650f: Source does not state the material pack weight; listing skipped
-- new-product / candidate-86e4aa4293f3c9a8460c: Source does not state the material pack weight; listing skipped
+- new-product / candidate-1ff48e5badfd8e44a92c: Source does not state the material pack weight; listing skipped
 - new-product / candidate-e9b35c82ef3913eba0dd: Catalogue GBP price outside supported range
 - new-product / candidate-f48664da967efb2e46e1: Nightly time budget reached; remaining values retained
 - new-product / candidate-ce96227ad4adbef8c3fa: Accessories and spare parts are not printers or printing materials
@@ -5169,7 +5222,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-7989d4a8caa21d76b439: Source does not state the material pack weight; listing skipped
 - new-product / candidate-e76079a4e9848b329dd2: Nightly time budget reached; remaining values retained
 - new-product / candidate-648805ade8ba1754a716: Nightly time budget reached; remaining values retained
-- new-product / candidate-c2cc7b9299d835ab0881: Nightly time budget reached; remaining values retained
+- new-product / candidate-c42adaa76d8a8fbe2e7c: Nightly time budget reached; remaining values retained
 - new-product / candidate-7896d66e955c3377b8fe: Source does not state the material pack weight; listing skipped
 - new-product / candidate-65eecba56dbff301e74b: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f1cadfbb4ca0dc665bbc: Source does not state the material pack weight; listing skipped
@@ -5179,7 +5232,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-e459423b2dff3d966aa2: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f2e075534dcc37855a6b: Nightly time budget reached; remaining values retained
 - new-product / candidate-6deca42ce2a90df8c29d: Nightly time budget reached; remaining values retained
-- new-product / candidate-6f25be223736687d5ac3: Nightly time budget reached; remaining values retained
+- new-product / candidate-4a034c9dc8e4cac41881: Nightly time budget reached; remaining values retained
 - new-product / candidate-83db4fc39ae5b42f872f: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ae305f611bfb29661165: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-ffa073f40b05533615ae: Source does not state the material pack weight; listing skipped
@@ -5188,7 +5241,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-b448c8ae01ba7c98ff39: Source does not state the material pack weight; listing skipped
 - new-product / candidate-cfd9d5500ee51cd35a2d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b1cca919ae37dc007f0b: Nightly time budget reached; remaining values retained
-- new-product / candidate-e7d66034e7559367c731: Nightly time budget reached; remaining values retained
+- new-product / candidate-1c1aa8e06e232add6398: Nightly time budget reached; remaining values retained
 - new-product / candidate-0ed86989cacadd44f711: Source does not state the material pack weight; listing skipped
 - new-product / candidate-9727d015d0e91ca676d9: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-24332587e60afb11c8bc: Source does not state the material pack weight; listing skipped
@@ -5197,7 +5250,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-aa6ab46ebd3b555f9293: Source does not state the material pack weight; listing skipped
 - new-product / candidate-7ef0afb904b16f2f54b3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-7f09211b5d77d39fd4ac: Nightly time budget reached; remaining values retained
-- new-product / candidate-6d2d90facf21f2620b1e: Nightly time budget reached; remaining values retained
+- new-product / candidate-07cd0d140ff25b9228d5: Nightly time budget reached; remaining values retained
 - new-product / candidate-5125e1d1d57ea2cfd758: Source does not state the material pack weight; listing skipped
 - new-product / candidate-4bf53bc75827a16e3c54: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f084d8b34541e30b9f06: Source does not state the material pack weight; listing skipped
@@ -5206,7 +5259,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-b36c62ee3450cf70d8a6: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d4ccbd6fdecd6eb6d39b: Source does not state the material pack weight; listing skipped
 - new-product / candidate-03e82112c50bb66ea201: Nightly time budget reached; remaining values retained
-- new-product / candidate-389650d7e427f12db234: Nightly time budget reached; remaining values retained
+- new-product / candidate-6edd6a6f28e706a511e1: Nightly time budget reached; remaining values retained
 - new-product / candidate-3fb74855279364067426: Source does not state the material pack weight; listing skipped
 - new-product / candidate-1a30e8ab5a98259eee23: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-866261d14b351fa050be: Cannot confirm that the product is a material or printer
@@ -5215,7 +5268,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-f9e3d163287d120a250f: Source does not state the material pack weight; listing skipped
 - new-product / candidate-feaad94339216facfc7e: Source does not state the material pack weight; listing skipped
 - new-product / candidate-78621a35468d4a243277: Nightly time budget reached; remaining values retained
-- new-product / candidate-aa624290683b3ff69897: Nightly time budget reached; remaining values retained
+- new-product / candidate-6f45f6d896d92a3f8c80: Nightly time budget reached; remaining values retained
 - new-product / candidate-ac61e19b19491513a6cd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-578e661b7d2ac7b6607e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-1fa70ad88f7245e3c74f: Source does not state the material pack weight; listing skipped
@@ -5224,7 +5277,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-132e8547fc5f73c6906d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-7b4bd82d3799ef386565: Source does not state the material pack weight; listing skipped
 - new-product / candidate-0ecf588b09d1ac34ffa0: Nightly time budget reached; remaining values retained
-- new-product / candidate-54000a550f3623b62410: Nightly time budget reached; remaining values retained
+- new-product / candidate-4d310e21005f1fad6730: Nightly time budget reached; remaining values retained
 - new-product / candidate-7e60972564e95a64c401: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-26e39b3a3ad198821f84: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a7f8b9014db7a73259ed: Catalogue GBP price outside supported range
@@ -5233,7 +5286,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-c052bbbba24e9ea8dbc3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-a526210c550cdcc3e525: Source does not state the material pack weight; listing skipped
 - new-product / candidate-41b77c52f39b9d6bdd2e: Nightly time budget reached; remaining values retained
-- new-product / candidate-02d0d56837724742c645: Nightly time budget reached; remaining values retained
+- new-product / candidate-6881459c6d2922f0c71d: Nightly time budget reached; remaining values retained
 - new-product / candidate-8dff8ac7218778be1852: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f301a995d74c088498ec: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7cf9d57a580294338f27: Catalogue GBP price outside supported range
@@ -5242,7 +5295,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-e36a699c3a3327c51c9a: Source does not state the material pack weight; listing skipped
 - new-product / candidate-18d1e5904c3ddb322329: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ff1f4cf3f60aa340192a: Nightly time budget reached; remaining values retained
-- new-product / candidate-3327b5615369f9e6987b: Nightly time budget reached; remaining values retained
+- new-product / candidate-59999a1c402120056a24: Nightly time budget reached; remaining values retained
 - new-product / candidate-eaf6c32ef5ad46ea130e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b9ac478058e6e5e4db73: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a28c1cfe50e4aa37b1a4: Catalogue GBP price outside supported range
@@ -5251,7 +5304,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-82caddda129b4339a191: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d53e99214dab14ec9b05: Source does not state the material pack weight; listing skipped
 - new-product / candidate-2df20358c7a8e7906df8: Nightly time budget reached; remaining values retained
-- new-product / candidate-746a8c4836234c8a3178: Nightly time budget reached; remaining values retained
+- new-product / candidate-51c74e24358e8b3e1d17: Nightly time budget reached; remaining values retained
 - new-product / candidate-5b5c444f191260423c15: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d37117cb21c2a732a57b: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-649e63e9829c6b47cf39: Catalogue GBP price outside supported range
@@ -5260,7 +5313,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-b55373fe8e819209d6b3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ecb6113c6ba4adbbbfd4: Source does not state the material pack weight; listing skipped
 - new-product / candidate-2014ed157433e6776476: Nightly time budget reached; remaining values retained
-- new-product / candidate-0a243655dbb426ed6967: Nightly time budget reached; remaining values retained
+- new-product / candidate-853b8b4d6abf677b5f27: Nightly time budget reached; remaining values retained
 - new-product / candidate-1539f816b6cf53d0c090: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-41d6623706045a9965c4: Source does not state the material pack weight; listing skipped
 - new-product / candidate-893cf38c48655139dcef: Catalogue GBP price outside supported range
@@ -5269,7 +5322,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-61f21a99509b9702ffde: Source does not state the material pack weight; listing skipped
 - new-product / candidate-fea14ddd37629c1be86c: Source does not state the material pack weight; listing skipped
 - new-product / candidate-6623ee45b4babd24757e: Nightly time budget reached; remaining values retained
-- new-product / candidate-e7b1c0eb8afe865de8f0: Nightly time budget reached; remaining values retained
+- new-product / candidate-db26168369421c535d84: Nightly time budget reached; remaining values retained
 - new-product / candidate-3a59178be3c266a32d98: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3024f36c0b0ff940b4bf: Source does not state the material pack weight; listing skipped
 - new-product / candidate-a044d1a5a0cf996e2506: Catalogue GBP price outside supported range
@@ -5278,409 +5331,409 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-b85107cac3f236c02733: Source does not state the material pack weight; listing skipped
 - new-product / candidate-caea8fe88a97c0e7098d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d6956570146c7f24411e: Nightly time budget reached; remaining values retained
-- new-product / candidate-e6cb8fb4ddd068465d79: Nightly time budget reached; remaining values retained
+- new-product / candidate-f32311eea2bb9fa5f758: Nightly time budget reached; remaining values retained
 - new-product / candidate-55956d556d5be8b340c6: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-1fed264b459da1e2b6ef: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-1f3265335beaa2b272f6: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-20bc5c94dc33b0b85791: Source does not state the material pack weight; listing skipped
 - new-product / candidate-29fd4ac47ca2ba476f7e: Nightly time budget reached; remaining values retained
 - new-product / candidate-9dd638a6f32253f472e1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e75ba2b6f4e4b373bb4f: Source does not state the material pack weight; listing skipped
 - new-product / candidate-1c38a599eeb09ba051bf: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d0c13d356ecea44a3327: Nightly time budget reached; remaining values retained
-- new-product / candidate-5f76de0ccd3b15e4b03e: Nightly time budget reached; remaining values retained
+- new-product / candidate-e5ecb7032f79ab023441: Nightly time budget reached; remaining values retained
 - new-product / candidate-a392f12654ccfe478d19: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-61ea7fda2fae2f7723ee: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-d2d21ad373ffcbed3c1d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8582be097e871d99582c: Source does not state the material pack weight; listing skipped
 - new-product / candidate-e7ab83cbc78fca22f6dd: Nightly time budget reached; remaining values retained
 - new-product / candidate-3715bb2c9805cfc8a142: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f4c6647598fa2eb49891: Source does not state the material pack weight; listing skipped
 - new-product / candidate-21353203f689861dde67: Source does not state the material pack weight; listing skipped
 - new-product / candidate-bfece126df5896a71836: Nightly time budget reached; remaining values retained
-- new-product / candidate-56881cfb902e582d837f: Nightly time budget reached; remaining values retained
+- new-product / candidate-c21aceb3a0212b023d04: Nightly time budget reached; remaining values retained
 - new-product / candidate-6fafdf5ed83c3d0de1d2: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-c25da38d8be27e36e92a: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-1eaf5e55cfd594901f7a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0cab138e391cc5d352de: Source does not state the material pack weight; listing skipped
 - new-product / candidate-44eacca675ca47c03434: Nightly time budget reached; remaining values retained
 - new-product / candidate-6e65713500fcf56a43c0: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-1ed9624ac0565cc295a2: Source does not state the material pack weight; listing skipped
 - new-product / candidate-04d47a898e8eb747bab9: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-1bd41817944733985c72: Nightly time budget reached; remaining values retained
-- new-product / candidate-e3296f516c272cea1dc8: Nightly time budget reached; remaining values retained
+- new-product / candidate-0fce5de3e6d1139a072d: Nightly time budget reached; remaining values retained
 - new-product / candidate-08c540ba8aaafd02faea: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-1603e77aa6a14cb2da14: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-5a41354688b31bb73273: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8683a4af9d63d8f0c91f: Source does not state the material pack weight; listing skipped
 - new-product / candidate-6277fae9f990d7bd8cb0: Nightly time budget reached; remaining values retained
 - new-product / candidate-ee5a938e0de95ced3640: Source does not state the material pack weight; listing skipped
 - new-product / candidate-9d571908ae2c85386cb1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3ed511c0c316ce8cdde9: Nightly time budget reached; remaining values retained
-- new-product / candidate-cefa9a6075de70587c0d: Nightly time budget reached; remaining values retained
+- new-product / candidate-53b02176f0596cfed320: Nightly time budget reached; remaining values retained
 - new-product / candidate-bb0806ded76198a00d22: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-2f7fc37d9f17a0aa5859: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-f4050499d0b0d315bd94: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-16daaacd9c2388fd1101: Source does not state the material pack weight; listing skipped
 - new-product / candidate-05656b87bde4c8c9696e: Nightly time budget reached; remaining values retained
 - new-product / candidate-65a8416f7b1283381777: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-283aa419122444500e45: Source does not state the material pack weight; listing skipped
 - new-product / candidate-88f1640eaa22fcb84760: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3d0defab449308f90d13: Nightly time budget reached; remaining values retained
-- new-product / candidate-fcddc7739ff4d56519f4: Nightly time budget reached; remaining values retained
+- new-product / candidate-378d5c021c29c9414ba4: Nightly time budget reached; remaining values retained
 - new-product / candidate-9d700f8791721e3f4caf: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-d9c860bc0760c66fc7a7: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-19cf0f99a20516299535: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b8fec6a19d9e0dfb0c59: Source does not state the material pack weight; listing skipped
 - new-product / candidate-1ff05526fd5404bdc49e: Approved URL is outside its recorded retailer
 - new-product / candidate-3afcbf79b45630e905d8: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-34560e45eda2bf0060f8: Source does not state the material pack weight; listing skipped
 - new-product / candidate-5fdce34bfb8c632833cb: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8cf5f3bff481f74837da: Nightly time budget reached; remaining values retained
-- new-product / candidate-652b6ccbfdb9066e309d: Nightly time budget reached; remaining values retained
+- new-product / candidate-ed485338fef84652dadc: Nightly time budget reached; remaining values retained
 - new-product / candidate-fbd2ed3aed8c72ef7bb7: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-417fbe478cb333b0984c: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-11bfaea6106924f0d59c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6ece0a768a869994b509: Source does not state the material pack weight; listing skipped
 - new-product / candidate-dcca848dde0651fe0677: Nightly time budget reached; remaining values retained
 - new-product / candidate-549ca665a56e8ba6e9ec: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a81a5432047cdfea662b: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d5b7a72756d56d56d81d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e1193a7030aa4a9a7847: Nightly time budget reached; remaining values retained
-- new-product / candidate-f5afec960e1c8768853f: Nightly time budget reached; remaining values retained
+- new-product / candidate-d8fdbe3fbe5511c727a3: Nightly time budget reached; remaining values retained
 - new-product / candidate-0d68175d8eebb3a612c6: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-bf517785d83829b8aae0: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-9a4a2bd5a4cee822aa13: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e730927b5ad8681a76d6: Source does not state the material pack weight; listing skipped
 - new-product / candidate-4693f85190c302510f23: Nightly time budget reached; remaining values retained
 - new-product / candidate-772d1d747e91c6e97373: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c2f75b7e0a6a4ed08b57: Source does not state the material pack weight; listing skipped
 - new-product / candidate-1e87a0bc32c3eda2ddf8: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c2fdc5791521b7fedc3d: Nightly time budget reached; remaining values retained
-- new-product / candidate-7407c91870e0d8933d0a: Nightly time budget reached; remaining values retained
+- new-product / candidate-0e12bcd1e8bb67a04062: Nightly time budget reached; remaining values retained
 - new-product / candidate-bed892868dcba1a7fb7c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-b3f5ba0470465b7f86e5: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-88e0e33780113509aa20: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-256676534225fa8c5b59: Catalogue GBP price outside supported range
 - new-product / candidate-4c8bb5fc6f2dbc1a4e6b: Nightly time budget reached; remaining values retained
 - new-product / candidate-aea09596368afeacf9c2: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-6589249695f4925420ec: Source does not state the material pack weight; listing skipped
 - new-product / candidate-17eaec80c3a9d45dc98c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-766db322a872ae09d30d: Nightly time budget reached; remaining values retained
-- new-product / candidate-8f3451c40e12c9b66cb5: Nightly time budget reached; remaining values retained
+- new-product / candidate-1ec2b1bc3f98b70f47e9: Nightly time budget reached; remaining values retained
 - new-product / candidate-dc0ec00e7c2c5f59ebef: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-235f983b8fd3d658aafc: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-9f0631f161a92e97af53: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0f07d113cd94e7750971: Catalogue GBP price outside supported range
 - new-product / candidate-5c80545437722ea97978: Nightly time budget reached; remaining values retained
 - new-product / candidate-06d7aef1546883c9d9ad: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-aa8a1435f8413bbb75d6: Source does not state the material pack weight; listing skipped
 - new-product / candidate-1eed4a4d33f9ab0ed115: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6b859a0bbd0b9d77e425: Nightly time budget reached; remaining values retained
-- new-product / candidate-5b281e9894133fe4a7e4: Nightly time budget reached; remaining values retained
+- new-product / candidate-0048fc746bfd7e543d99: Nightly time budget reached; remaining values retained
 - new-product / candidate-e4f4baf97a0007a97f9f: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-8e80f9fcda4adae52c33: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-ecacba1143d9a88dbd9f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b1e9fa8e37d4d46fe05e: Catalogue GBP price outside supported range
 - new-product / candidate-62adee1e043b3eb2eddc: Nightly time budget reached; remaining values retained
 - new-product / candidate-e654d1636b245058793e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b13626a8e0ce04c88fb0: Source does not state the material pack weight; listing skipped
 - new-product / candidate-4984931d73fc339d07d6: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bbfb237f43bb38e7459c: Nightly time budget reached; remaining values retained
-- new-product / candidate-8222ccd04ae6e1e35f5e: Nightly time budget reached; remaining values retained
+- new-product / candidate-f314bd7751420ac86c7b: Nightly time budget reached; remaining values retained
 - new-product / candidate-83ea24945b4f783da983: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-3c4e75358ee026195366: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-b17b92ac8e660fc9b28d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-ce10787011baa6e62062: Catalogue GBP price outside supported range
 - new-product / candidate-325667f8f9ddc8b60078: Nightly time budget reached; remaining values retained
 - new-product / candidate-947fd67f6563876ded70: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-236826e0327869b08fa1: Source does not state the material pack weight; listing skipped
 - new-product / candidate-131214c18b0b9ba5d4b9: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-66f2aa1895bfdbda6e9c: Nightly time budget reached; remaining values retained
-- new-product / candidate-544f8971620496935bcc: Nightly time budget reached; remaining values retained
+- new-product / candidate-83b4edff7e3c7c225b54: Nightly time budget reached; remaining values retained
 - new-product / candidate-da43fcf425b085dddd28: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-41f0677249f046946c26: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-bbe0638af5867569f454: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f9f269596e8dddbbb42d: Catalogue GBP price outside supported range
 - new-product / candidate-abde35f9dbb05cb76c9a: Nightly time budget reached; remaining values retained
 - new-product / candidate-b3c345cacce507449a85: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8ef71f952812e965d103: Source does not state the material pack weight; listing skipped
 - new-product / candidate-6c534afaa4fdff7867bb: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-da7b7ae4dc8228c36a69: Nightly time budget reached; remaining values retained
-- new-product / candidate-456efc9bd0cf24e417d0: Nightly time budget reached; remaining values retained
+- new-product / candidate-a4b6a58416fd4ee5434e: Nightly time budget reached; remaining values retained
 - new-product / candidate-6114ddaf8a4dd3df9569: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-485d128f33da98482522: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-3b6a6b3ca6545cd5392d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8a8322d7b3647478d912: Catalogue GBP price outside supported range
 - new-product / candidate-82a09b97e4d980bfac43: Nightly time budget reached; remaining values retained
 - new-product / candidate-e0b02b70854d0738a08b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6822ab142b5e4d533347: Source does not state the material pack weight; listing skipped
 - new-product / candidate-12279c3e114d1cf1a525: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-aa9124acbb989eb015fa: Nightly time budget reached; remaining values retained
-- new-product / candidate-c392a6255ce41b517a66: Nightly time budget reached; remaining values retained
+- new-product / candidate-953b181bdd4ce169cb5d: Nightly time budget reached; remaining values retained
 - new-product / candidate-9e2941f6fcd9d1b53c04: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-8263e9352680cf73472b: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-63b9f5e142ad3b91f092: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7665fe75d2632d94c42a: Catalogue GBP price outside supported range
 - new-product / candidate-a123a4b70ee2eae93cf5: Nightly time budget reached; remaining values retained
 - new-product / candidate-53c97ad4768a11c17d15: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-425c1bb6f76876f9abcb: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d8cdce4d6cd77cbedacd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8ef4789175df3ef4deb6: Nightly time budget reached; remaining values retained
-- new-product / candidate-375c226659dd9d5eca20: Nightly time budget reached; remaining values retained
+- new-product / candidate-7e0f1863c2d5d23ea782: Nightly time budget reached; remaining values retained
 - new-product / candidate-6512c6745b4606c44aa2: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-82446972dc45500e0954: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8965fa3fc4a8e4b0b8af: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-92e7a70b1ed480e86329: Catalogue GBP price outside supported range
 - new-product / candidate-bbc84edf1751dde3a275: Nightly time budget reached; remaining values retained
 - new-product / candidate-fde774eccdae7da0ec2b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7f13ac7bef9ded0f6343: Source does not state the material pack weight; listing skipped
 - new-product / candidate-297ee3bded66bc58a456: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8b0e47049d293af12f6e: Nightly time budget reached; remaining values retained
-- new-product / candidate-8f02cadf1f46d5d9ac50: Nightly time budget reached; remaining values retained
+- new-product / candidate-7d477b7d0b906f88ec21: Nightly time budget reached; remaining values retained
 - new-product / candidate-64a717dfb8609b21feb9: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-04d615b215910e514d5a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-57b51709361ab25f1f7e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-95bf83bdac959e6c67b3: Catalogue GBP price outside supported range
 - new-product / candidate-25b93054cf2b3f55b870: Nightly time budget reached; remaining values retained
 - new-product / candidate-6e7dfa77fc04c06b8190: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f3afa60054e53f468bb4: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d5d2fbbd230046e0da14: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4f0a90f89e67a8f22b52: Nightly time budget reached; remaining values retained
-- new-product / candidate-47ff6646d393ebf52f3f: Nightly time budget reached; remaining values retained
+- new-product / candidate-f76bfd4bcb29e3300db4: Nightly time budget reached; remaining values retained
 - new-product / candidate-1e7733f1fd633f9e0193: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-f7ce2563fb11d72839a5: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-5e5774255f47930811de: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-bc0e978a9cf62b49c3e3: Catalogue GBP price outside supported range
 - new-product / candidate-9218c5eac4af755234ec: Nightly time budget reached; remaining values retained
 - new-product / candidate-59ddeb49c45cea9b1708: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4773bea6b50fb1ea3e71: Source does not state the material pack weight; listing skipped
 - new-product / candidate-5cdb9b990d370fd8c1ae: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-fb269c25480c50429183: Nightly time budget reached; remaining values retained
-- new-product / candidate-7e00bb20e1fb82cc671d: Nightly time budget reached; remaining values retained
+- new-product / candidate-6d1aeaea818048b66e42: Nightly time budget reached; remaining values retained
 - new-product / candidate-ef47ea79107aef982457: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-87ba231e0f16665d4083: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-1370a3ae3e2af5891e6c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-6348166bb4c130850abc: No verified product image URL
 - new-product / candidate-779e056cd051adbd9ba1: Nightly time budget reached; remaining values retained
 - new-product / candidate-5f457e146377bbe673e4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6879865458fb86b4edd5: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f9d2d790c495f1eef8a9: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bed08a59d7f34c5e4c97: Nightly time budget reached; remaining values retained
-- new-product / candidate-40f2a8cb8378960826f5: Nightly time budget reached; remaining values retained
+- new-product / candidate-85de058bc2fd3ddb1111: Nightly time budget reached; remaining values retained
 - new-product / candidate-b7703027d71a2cbe592b: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-884129afbf58d1901a2a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-2a66cfb484773d559d13: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-b891cde4b3ce85c2be36: No verified product image URL
 - new-product / candidate-a869a11c7fbf4c870488: Nightly time budget reached; remaining values retained
 - new-product / candidate-26570e1ba51d4af388c0: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-51b18a97e9ac38c38c71: Source does not state the material pack weight; listing skipped
 - new-product / candidate-efeb9245f5137b643c20: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e627dc8fbdcc63fe18b2: Nightly time budget reached; remaining values retained
-- new-product / candidate-131008220bb684839d60: Nightly time budget reached; remaining values retained
+- new-product / candidate-76038eeabdf8de2121cc: Nightly time budget reached; remaining values retained
 - new-product / candidate-1c3580849945d9792b1c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-4c950c268480074b2f99: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-e34cfaa03383593d0fb5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-cf430ab29c4402e47d48: No verified product image URL
 - new-product / candidate-20f4b9b669e9227eba69: Nightly time budget reached; remaining values retained
 - new-product / candidate-2ae039d92de08587ed2d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-2aacb9fc644ebffb83dd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e47960587bdc4a128526: Nightly time budget reached; remaining values retained
-- new-product / candidate-74cd30a2695a022a4d13: Nightly time budget reached; remaining values retained
+- new-product / candidate-a32037b1b99f20211ba3: Nightly time budget reached; remaining values retained
 - new-product / candidate-d62ec52230116eb42f13: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-d2d1d6e6728f6f26bbc2: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-2d64408ff7578f3fa334: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-955e13bd5da6acb4c571: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c400bf0467d3e8ecb259: Nightly time budget reached; remaining values retained
 - new-product / candidate-ae9cef7ededb60bb7ad6: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-550d547cd9da64b58dfe: Source does not state the material pack weight; listing skipped
 - new-product / candidate-e0944a1196d97f7fcf2b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b536388535c36a8425c9: Nightly time budget reached; remaining values retained
-- new-product / candidate-17588ad0ab4133a281a9: Nightly time budget reached; remaining values retained
+- new-product / candidate-fe58a3d7ebbd6dfcfded: Nightly time budget reached; remaining values retained
 - new-product / candidate-abf6dc4d070a64b26fe0: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-007bff64f2313f82100a: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-ca9410b358869b1e3dda: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-13a760e9c3a7ca58cd83: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c7635438e5d5287e461a: Nightly time budget reached; remaining values retained
 - new-product / candidate-274c23fce132dde27d97: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c90988f372dbb565de16: Source does not state the material pack weight; listing skipped
 - new-product / candidate-7e61b7456e7a68554e1e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6ad76da50e68fe8029dc: Nightly time budget reached; remaining values retained
-- new-product / candidate-e1ba0d33f5fb459f918c: Nightly time budget reached; remaining values retained
+- new-product / candidate-74f3e1a78452f15640de: Nightly time budget reached; remaining values retained
 - new-product / candidate-f44698e6b53d8ce2f5ad: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-2e714c3e87668e4c83ea: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-0110191e39fbb3e2ba9f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-db43dfbc825e9279c21c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-262826907b6b620682d1: Nightly time budget reached; remaining values retained
 - new-product / candidate-7e0361554357f319b25a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-71b7e8ab3acf79967ac2: Source does not state the material pack weight; listing skipped
 - new-product / candidate-65b456dc62cb34d33d7e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7cbc72373eea6d6ebb79: Nightly time budget reached; remaining values retained
-- new-product / candidate-c7b0de5fb7261e1b6a45: Nightly time budget reached; remaining values retained
+- new-product / candidate-85efa26c52ec3b0933fa: Nightly time budget reached; remaining values retained
 - new-product / candidate-df57254c8c1c0cd154d8: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-fe67024681c9c16e548a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-fb9cb87edb6bb0c33271: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-14c00ff9088761901b87: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6a05b1f0bea461f18054: Nightly time budget reached; remaining values retained
 - new-product / candidate-073301e1309826641aec: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-903a7f2f5c7c485d19c1: Source does not state the material pack weight; listing skipped
 - new-product / candidate-8e1ae62dcab1dfb38474: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7be9eeda63979f3c5dd9: Nightly time budget reached; remaining values retained
-- new-product / candidate-5df4de585b656bfbc137: Nightly time budget reached; remaining values retained
+- new-product / candidate-7f21008fc33da750bcb0: Nightly time budget reached; remaining values retained
 - new-product / candidate-3a2784659e3658511722: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-7faa789b0ec654810dd0: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-7b4d13850ef799894aba: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-68ce2d504267670ae2fc: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8b3218a3ed00f615d7c7: Nightly time budget reached; remaining values retained
 - new-product / candidate-cc93cc924014340a4122: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-042cba03383d3b751a81: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ced71ecc4bcdfcb94fc3: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-1175727c9f1158a1306b: Nightly time budget reached; remaining values retained
-- new-product / candidate-12790c571f417a68bce3: Nightly time budget reached; remaining values retained
+- new-product / candidate-b8affb22eeabfc0a2ea7: Nightly time budget reached; remaining values retained
 - new-product / candidate-1732cf967dc7688e97a2: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-0989ccf28d70f3abd6c4: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-f41e0ad6c1fb4a8198bd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0d781a54dd46a038745a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6c40004ef9c678a8595a: Nightly time budget reached; remaining values retained
 - new-product / candidate-5d6221a27022dcff14e1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3d77ec1915f8f0bda6c5: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f3c6716b29caaeec3449: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0e3a45f51f197413bb0b: Nightly time budget reached; remaining values retained
-- new-product / candidate-eb9bcce853d981091b83: Nightly time budget reached; remaining values retained
+- new-product / candidate-8b870baf0161432fcebf: Nightly time budget reached; remaining values retained
 - new-product / candidate-a01bf82c023dc443bc69: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-0fdf840ed4a935c68780: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-50e44782ae4641241fe1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8e2e7f61cd3b8734e5dd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-70a0ec8b8380ad980b97: Nightly time budget reached; remaining values retained
 - new-product / candidate-9443940cb66db080892f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e09ff4aba764d08a0598: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b31debe4d60ec439a0d1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-eccf0ce0b910fa5d6beb: Nightly time budget reached; remaining values retained
-- new-product / candidate-82dbaf76aa18d727f9be: Nightly time budget reached; remaining values retained
+- new-product / candidate-c71da86e8f3ee760a714: Nightly time budget reached; remaining values retained
 - new-product / candidate-5277117c229a14d653f8: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-50134e727c8baa407fb9: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-05dec9ee9e7addab9d73: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-fef387b95855824c2e64: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a246afa27024aa2e30a2: Nightly time budget reached; remaining values retained
 - new-product / candidate-1a6cc19a680f3278370a: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a66a79f91345618e7633: Source does not state the material pack weight; listing skipped
 - new-product / candidate-5d801126d4f0044771d6: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f99fe9d183930a46e8a2: Nightly time budget reached; remaining values retained
-- new-product / candidate-b5aea1ff649d09e0a217: Nightly time budget reached; remaining values retained
+- new-product / candidate-d1e6b7896ee9c8d83add: Nightly time budget reached; remaining values retained
 - new-product / candidate-1edb54cb7196a0509ba9: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-da56298cb2bff0ed729c: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-2a506bf069c3f45696d1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8c29d0994fa40bbb417a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4096814af20dac146667: Nightly time budget reached; remaining values retained
 - new-product / candidate-38df61c83305d5c87394: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-425c1bb6f76876f9abcb: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b8e51166817a659047c5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-28daac5a033e11a61e8f: Nightly time budget reached; remaining values retained
-- new-product / candidate-99a0b39f0a2de2968e03: Nightly time budget reached; remaining values retained
+- new-product / candidate-adc53be157ba10c7e397: Nightly time budget reached; remaining values retained
 - new-product / candidate-cfb2a4b773a781a3fa81: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-caf92da3d4c594c5fb5c: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-d68dfb0920527febb84f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-80c3ae39a177f32bdea5: Cannot confirm that the product is a material or printer
 - new-product / candidate-20c11546c0782b4d4d88: Nightly time budget reached; remaining values retained
 - new-product / candidate-7a93ff641d042ba218f0: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0c03cc9ead400fd6f30b: Source does not state the material pack weight; listing skipped
 - new-product / candidate-725f402a799ac22071d1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-735d7183112b70d1e947: Nightly time budget reached; remaining values retained
-- new-product / candidate-cf8dfc6c58fd41cb33f3: Nightly time budget reached; remaining values retained
+- new-product / candidate-b819d1188bbd75478526: Nightly time budget reached; remaining values retained
 - new-product / candidate-a8fb43877f633b667cd3: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-1468879f9ea9d015ad3b: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-1b70cb65876929237af3: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-99b0c5f1ecec73261946: Cannot confirm that the product is a material or printer
 - new-product / candidate-a5302dfd53cb0ffe963a: Nightly time budget reached; remaining values retained
 - new-product / candidate-e3a895cb22ec98fbb274: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-cab70202a7d6a07d9bce: Source does not state the material pack weight; listing skipped
 - new-product / candidate-7d6a4259a9ae31d28c95: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-2d6a1450d1807e5a65dd: Nightly time budget reached; remaining values retained
-- new-product / candidate-623d1315a994d69ac1a6: Nightly time budget reached; remaining values retained
+- new-product / candidate-0b6626304a834619f80c: Nightly time budget reached; remaining values retained
 - new-product / candidate-44e3e12f7407d5f8434b: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-6ce363bb7d5845ce6286: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-9502c785d8b5b14b9545: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3a76687a7f4a51f002e6: Cannot confirm that the product is a material or printer
 - new-product / candidate-683c04399e05ea73921f: Nightly time budget reached; remaining values retained
 - new-product / candidate-e711aaa102409c80cab2: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4773bea6b50fb1ea3e71: Source does not state the material pack weight; listing skipped
 - new-product / candidate-6935c712763d10c6eb2b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c08ec737ca363e086f14: Nightly time budget reached; remaining values retained
-- new-product / candidate-27de45b67c26cc0be0a8: Nightly time budget reached; remaining values retained
+- new-product / candidate-4d6d793d8f5e9dfdea0c: Nightly time budget reached; remaining values retained
 - new-product / candidate-34083374d01567b34598: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-e835f8c1d21a1eec6361: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-5a0397992287b58db42d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-373eedf5d26909bd52ed: No verified product image URL
 - new-product / candidate-e5e29eb76feb68c30627: Nightly time budget reached; remaining values retained
 - new-product / candidate-fd4e3a27bb7ddf7a0f29: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e899370569ad6cfe100c: Source does not state the material pack weight; listing skipped
 - new-product / candidate-35adf4d0024d6f143306: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3cd68de01b83cb392d48: Nightly time budget reached; remaining values retained
-- new-product / candidate-c56febb224875e6c43b4: Nightly time budget reached; remaining values retained
+- new-product / candidate-e71d0c39f44fbf33e35b: Nightly time budget reached; remaining values retained
 - new-product / candidate-31d6bdea9234619778c0: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-375e3f74347e58a32e1a: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-8e991832e5afade9fa99: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-84a7298048a68d0cc466: No verified product image URL
 - new-product / candidate-16d2feb0b176177bdb68: Nightly time budget reached; remaining values retained
 - new-product / candidate-c83d9cb4cd9a24e80292: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-09c34fd0cde56ce09c43: Source does not state the material pack weight; listing skipped
 - new-product / candidate-bc8c63c5c7c22a1e6b76: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-91d6a720ed5b85017c4f: Nightly time budget reached; remaining values retained
-- new-product / candidate-30d978330f4a3c8d7c4f: Nightly time budget reached; remaining values retained
+- new-product / candidate-acdd87d2084dcdbd35e4: Nightly time budget reached; remaining values retained
 - new-product / candidate-3488a38608ca4796a3bc: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-1d7a2baca3cee42ca482: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-9a70df6ad489587e9c56: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-21ec1e1c7c29d27fa95e: No verified product image URL
 - new-product / candidate-db5d348e3b26ba1f0d99: Nightly time budget reached; remaining values retained
 - new-product / candidate-dd330fefa12b2872bd55: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-feb97f885265930006f8: Source does not state the material pack weight; listing skipped
 - new-product / candidate-89c909c5d54cc81d7eb4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-04880b5ed74b717d8d5e: Nightly time budget reached; remaining values retained
-- new-product / candidate-083a0ed69d4e7cc9ee89: Nightly time budget reached; remaining values retained
+- new-product / candidate-1de3b6bdde3b53acf18c: Nightly time budget reached; remaining values retained
 - new-product / candidate-aa3fdbefb71a03aaac7a: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-b0cfba3d4abe8a0e5e92: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-16c7cdaeb86a3cf52823: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-809f59f8cdcaacc7bcc5: No verified product image URL
 - new-product / candidate-43e40942578b83a2e538: Nightly time budget reached; remaining values retained
 - new-product / candidate-44dd93c81b99a8df7efe: Source does not state the material pack weight; listing skipped
 - new-product / candidate-87c23713a053fe2fa10b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bc063062871e32a1f051: Nightly time budget reached; remaining values retained
-- new-product / candidate-e36b51081983531e117b: Nightly time budget reached; remaining values retained
+- new-product / candidate-1efa43b2316f098dbcfe: Nightly time budget reached; remaining values retained
 - new-product / candidate-25b659e0753460ce45e8: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-4d234c13fc29b19c03f1: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-07fac990f08fd01f05f3: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b9598ee8fbb33a4cd786: No verified product image URL
 - new-product / candidate-163e6dba7eb967df7f92: Nightly time budget reached; remaining values retained
 - new-product / candidate-b9dfcddd9cac89856d2f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-65b5e7b825d1776cf30f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-1003f6f7bb57bc6ff385: Nightly time budget reached; remaining values retained
-- new-product / candidate-7fa69f57706d11443994: Nightly time budget reached; remaining values retained
+- new-product / candidate-dd4f84c5b9195401e38f: Nightly time budget reached; remaining values retained
 - new-product / candidate-1bdfd8144388f651bbc4: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-2e15d49336e2323f7442: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-3c496906b17f931cdf0f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-317d6c5a53ffb783e422: No verified product image URL
 - new-product / candidate-9655ac5f83f6a9bb24cc: Nightly time budget reached; remaining values retained
 - new-product / candidate-5236929d23f3cd9ffe1c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0d1900624f4fce6de014: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4ccb5f3c6bc2518b504a: Nightly time budget reached; remaining values retained
-- new-product / candidate-b5d13e7e43e005a384a2: Nightly time budget reached; remaining values retained
+- new-product / candidate-82989a7ecd5e1e6d5ef4: Nightly time budget reached; remaining values retained
 - new-product / candidate-d7cd902b21316e14479e: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-e310fd27bdfc6f7a67a1: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-be18b4b219957a37a381: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-48adfb7df13e39a08d0b: No verified product image URL
 - new-product / candidate-677b24683d8c087bf02b: Nightly time budget reached; remaining values retained
 - new-product / candidate-0c79a14760011095f2b4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-5b83685872313c0820ad: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6ef3c5d5e641f683b7bb: Nightly time budget reached; remaining values retained
-- new-product / candidate-8c21f5417453c2012deb: Nightly time budget reached; remaining values retained
+- new-product / candidate-fa5ba7a194389535a208: Nightly time budget reached; remaining values retained
 - new-product / candidate-a0c0401539b6c8508dd7: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-c7af276613a689d63b91: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e310fd27bdfc6f7a67a1: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-fd56b528165f23108826: No verified product image URL
 - new-product / candidate-8d39d4b1047f84d54df8: Nightly time budget reached; remaining values retained
 - new-product / candidate-4ddcf88fbbd162373d9b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3545e66745a1422287f8: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e538622aebd085ccd45f: Nightly time budget reached; remaining values retained
-- new-product / candidate-70119af1e4925715632e: Nightly time budget reached; remaining values retained
+- new-product / candidate-b985eaf0579ee775c8ed: Nightly time budget reached; remaining values retained
 - new-product / candidate-18f5c8bdc5897a19ed65: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-dc6cd3e823e645eb0263: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c7af276613a689d63b91: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-cf4ea5aee4a0af787835: No verified product image URL
 - new-product / candidate-f0553767aa4fd787fcec: Nightly time budget reached; remaining values retained
 - new-product / candidate-7a577f76451738ed6844: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-d48cb5839778ad9ff35a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3b29bd389147939851c6: Nightly time budget reached; remaining values retained
-- new-product / candidate-7b17b64e3ee289a5f965: Nightly time budget reached; remaining values retained
+- new-product / candidate-eca03f9862863d4fbd3b: Nightly time budget reached; remaining values retained
 - new-product / candidate-20581ffe276e86015805: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-f6cb860caa802dc37cba: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-dc6cd3e823e645eb0263: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-9af5524d00b512ab8991: No verified product image URL
 - new-product / candidate-2692474ac7c5fbae9ee8: Nightly time budget reached; remaining values retained
 - new-product / candidate-d9ef88756e926203f389: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bee46dcc8c75538d3cfa: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-26a8a07cc580339c06ad: Nightly time budget reached; remaining values retained
-- new-product / candidate-64259a13a43d2c166359: Nightly time budget reached; remaining values retained
+- new-product / candidate-599fb1a08622452f3da8: Nightly time budget reached; remaining values retained
 - new-product / candidate-c675ce579048ca01d99a: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-7d2e1e13881512d33e66: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-f6cb860caa802dc37cba: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-8f467d235b362ecc4b96: No verified product image URL
 - new-product / candidate-32a4b13f9287cd502d5c: Nightly time budget reached; remaining values retained
 - new-product / candidate-7d47228befcbf431b0c9: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c7577d136f447e12f542: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-04109828050e42f629fd: Nightly time budget reached; remaining values retained
-- new-product / candidate-65024e5e38afd10f4c8b: Nightly time budget reached; remaining values retained
+- new-product / candidate-09693440fd3e8083a8c2: Nightly time budget reached; remaining values retained
 - new-product / candidate-506a0b52736af9d7fccd: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-332939df093844442191: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-7d2e1e13881512d33e66: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-65d3b3b81776fcbc334b: No verified product image URL
 - new-product / candidate-e7068c867ab4c6bf3375: Nightly time budget reached; remaining values retained
 - new-product / candidate-863a3f59ca17b15430f6: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-bb304ead22744a4f9b40: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d8129461d694409e6cd3: Nightly time budget reached; remaining values retained
-- new-product / candidate-116509885d7fd4629bf3: Nightly time budget reached; remaining values retained
+- new-product / candidate-735a9f884f75ecf9dd55: Nightly time budget reached; remaining values retained
 - new-product / candidate-cf65af7c2bb7dc5a5e97: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-2c9ae34af933cd2afcf5: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-332939df093844442191: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c4fd0bb0b1489531612b: No verified product image URL
 - new-product / candidate-fe4ad2ec1767b4e4195e: Nightly time budget reached; remaining values retained
 - new-product / candidate-ce0c6f6ccc249f322134: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-86ea3eca394598a9d5b4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-962229670c98befcd777: Nightly time budget reached; remaining values retained
-- new-product / candidate-09f1c8bdf9624f412106: Nightly time budget reached; remaining values retained
+- new-product / candidate-d0a397160b2bf6d50d7d: Nightly time budget reached; remaining values retained
 - new-product / candidate-8816c9b69f60cb2771b5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b046dfe8fb5476328797: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a52d4c4b879bac5e78c8: No verified product image URL
@@ -5688,7 +5741,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-866853f8c60de6a5f29b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c73fb4862497e978e4cf: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-72326ef14958c7054a13: Nightly time budget reached; remaining values retained
-- new-product / candidate-9d2e03782152cd45bbcd: Nightly time budget reached; remaining values retained
+- new-product / candidate-615a4ced9f064ec0d1ca: Nightly time budget reached; remaining values retained
 - new-product / candidate-ebb2ca844b00a1b21501: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-93571d7740a670c83b67: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-fc9a2e48f4dc02a77faf: No verified product image URL
@@ -5696,7 +5749,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-d0cff17033486042e1ff: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0d17559d69374a0e0d68: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-81c16eaa001ea073cb3c: Nightly time budget reached; remaining values retained
-- new-product / candidate-60970b458637c5396152: Nightly time budget reached; remaining values retained
+- new-product / candidate-c4ef77da9817468f117e: Nightly time budget reached; remaining values retained
 - new-product / candidate-c89835a705d6a7d0f269: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bb97cab7bdba4ad77205: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-0017f83f407a5ad21f0b: No verified product image URL
@@ -5704,7 +5757,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-faf4da85eeaf97a7ac51: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-12431807a6d758118e35: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bfe8cecd283f3f6e91fb: Nightly time budget reached; remaining values retained
-- new-product / candidate-d326e6eda74850241893: Nightly time budget reached; remaining values retained
+- new-product / candidate-f8b480c392302ae7e2a9: Nightly time budget reached; remaining values retained
 - new-product / candidate-a872e5a34e38aac97ac7: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-68f030beea72f2a0586c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-d629a476338399b0eebc: No verified product image URL
@@ -5712,7 +5765,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-ba25d5f49f291865ae94: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d69d46d64b1ab2ef4c64: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-830fa4205828629e3b86: Nightly time budget reached; remaining values retained
-- new-product / candidate-4d5394f55f38f9d7a57c: Nightly time budget reached; remaining values retained
+- new-product / candidate-6ee1f19b76dc13746b80: Nightly time budget reached; remaining values retained
 - new-product / candidate-ad0fedebf860f3bff331: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c524ddec67d9b21650db: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f1f50cb087ffeec9f8c2: Pack weight is ambiguous; listing skipped
@@ -5720,14 +5773,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-67be2d87618689ee9115: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-5047f4f3485f8803502b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f6429d46d4b962467385: Nightly time budget reached; remaining values retained
-- new-product / candidate-3d27af30ea8e012ec5b1: Nightly time budget reached; remaining values retained
+- new-product / candidate-e144df4cf82c73a53ce5: Nightly time budget reached; remaining values retained
 - new-product / candidate-06abdf399f8589e0e9dd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-1ab7234329ddd83091cf: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-33ed1c5e3769e31cc24b: No verified product image URL
 - new-product / candidate-4f9010eea34c56d0a27d: Nightly time budget reached; remaining values retained
 - new-product / candidate-0bd1cd4f1f0cde9fb0f8: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4189259ecacd0db29a37: Nightly time budget reached; remaining values retained
-- new-product / candidate-e21d9bfc6ffe39d310f4: Nightly time budget reached; remaining values retained
+- new-product / candidate-22c3cecafb9cefc1a65f: Nightly time budget reached; remaining values retained
 - new-product / candidate-6bc2e7a39c6122665ef4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-dda1c9e219c8a2ab271c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-58faddeb1d3abfaebc79: No verified product image URL
@@ -5735,7 +5788,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-35d0223b23abddfd1622: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f1533dd155b87ccd6c1b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f80529ec58212d82343b: Nightly time budget reached; remaining values retained
-- new-product / candidate-c987a9f1e82809877f1c: Nightly time budget reached; remaining values retained
+- new-product / candidate-2747715829b4b28e058e: Nightly time budget reached; remaining values retained
 - new-product / candidate-e7d04d42cd7946b6154b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f28721132af0f4fa9adb: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c999335b3d631a743a74: No verified product image URL
@@ -5743,7 +5796,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-aaec959c7c6c8c61d938: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-33c55669800c27a14366: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-651d2f4970716ccedbdf: Nightly time budget reached; remaining values retained
-- new-product / candidate-e8dd70cb6832c4614b5f: Nightly time budget reached; remaining values retained
+- new-product / candidate-e8651b41f98a333a4afd: Nightly time budget reached; remaining values retained
 - new-product / candidate-bfff7496a62a2a338de0: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-9c484242f1057176db80: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-987b55b61f5b8e284a2a: No verified product image URL
@@ -5751,7 +5804,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-1d448c6757cbc530df7c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c47fccb1b2ce57eb1728: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-317dc533fa01770964f6: Nightly time budget reached; remaining values retained
-- new-product / candidate-34fcb47a90a6827b593e: Nightly time budget reached; remaining values retained
+- new-product / candidate-eed80590e1f9966eb40e: Nightly time budget reached; remaining values retained
 - new-product / candidate-2d9c70d59664ea3203a1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b55768d46a25a24d2a7c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-fe895ce810a554661322: No verified product image URL
@@ -5759,7 +5812,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-77fde952dbcc0933aa5e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b04146a14e2e1789acb3: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-5de5500c1331ff47a789: Nightly time budget reached; remaining values retained
-- new-product / candidate-b8c844258f186fb3e183: Nightly time budget reached; remaining values retained
+- new-product / candidate-f22ba930392802621f02: Nightly time budget reached; remaining values retained
 - new-product / candidate-7a7fe55797c99c981579: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d25fd14ccb70a8f8a89d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-ff9db50ba64f6b98e498: No verified product image URL
@@ -5767,7 +5820,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-cace126efb228bd979c8: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e808ed54e763b16a79ed: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-13ab6a0206c62a31e233: Nightly time budget reached; remaining values retained
-- new-product / candidate-c4f99b1a7128fb405bcb: Nightly time budget reached; remaining values retained
+- new-product / candidate-9a4d91cddf15ac9162a5: Nightly time budget reached; remaining values retained
 - new-product / candidate-110ad2f05ae425378118: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-ea57ad4ef04e36eded91: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-214d4ec2957152916d9f: No verified product image URL
@@ -5775,7 +5828,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-e25c489221f4a2c3083d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-feed1c1748ee02b23c52: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c66d74795e6cd9c63d4a: Nightly time budget reached; remaining values retained
-- new-product / candidate-90d09528a220af54e5a1: Nightly time budget reached; remaining values retained
+- new-product / candidate-d877fdcf4efc8bac0ef5: Nightly time budget reached; remaining values retained
 - new-product / candidate-22a97f427cf8c6d170c2: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c693d052c0aeb6ca463b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-47593d570fbfec6d0674: No verified product image URL
@@ -5783,7 +5836,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-9b62a2b48b7e87b3d173: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8a4ea4afa7a3c96e72d0: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f0c4f20619efdcca39e0: Nightly time budget reached; remaining values retained
-- new-product / candidate-764537a970c23992ab03: Nightly time budget reached; remaining values retained
+- new-product / candidate-9a3b025ddbd046600b54: Nightly time budget reached; remaining values retained
 - new-product / candidate-66e69f778fc2d4e0a08f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-58d68c918afae2635940: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d1b7307b4e88f6a07eba: No verified product image URL
@@ -5791,7 +5844,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-9ee1d76653aa215aa7d0: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7a36d0a6ecf9b1602bfe: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-2cf4652d81c6b07546fe: Nightly time budget reached; remaining values retained
-- new-product / candidate-8a0c5e3e260f387f6026: Nightly time budget reached; remaining values retained
+- new-product / candidate-d170dfae8ea0b37c4787: Nightly time budget reached; remaining values retained
 - new-product / candidate-1fe64e13d501520302e5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3e233d1a1c6295ff2e58: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-15016709f6a9893027dd: No verified product image URL
@@ -5799,7 +5852,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-56499c0ed78e202a8de4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6a7751657a37144f1307: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-53285b641dcddf16f42d: Nightly time budget reached; remaining values retained
-- new-product / candidate-110c5413faeb67d03d74: Nightly time budget reached; remaining values retained
+- new-product / candidate-72a001ecb509858d1846: Nightly time budget reached; remaining values retained
 - new-product / candidate-281a996be46018e2d135: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-cda082eb202185db9bc0: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-580c7dd1f31d8bfa6c03: No verified product image URL
@@ -5807,7 +5860,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-d0f106cd6e57abba4ab2: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-ef15bb015de982b28075: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-1cb740f484b1d43f5c7a: Nightly time budget reached; remaining values retained
-- new-product / candidate-3225feec0f036cc499e5: Nightly time budget reached; remaining values retained
+- new-product / candidate-c14f5fb5e78b0616a56a: Nightly time budget reached; remaining values retained
 - new-product / candidate-f5e59439c77a5c0e0e03: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-77bd52a60b3ec159b472: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8d3b71fdfa225502fba6: No verified product image URL
@@ -5815,7 +5868,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-4993e6418bb18e01bf13: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4372602e64deb6c1fc94: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-974b8b9a821d97974f17: Nightly time budget reached; remaining values retained
-- new-product / candidate-ca173abab0c47ff1a028: Nightly time budget reached; remaining values retained
+- new-product / candidate-6dcaff2983d8e34f3a1b: Nightly time budget reached; remaining values retained
 - new-product / candidate-22ad9a3b1416906ec222: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-2fc4808153b1061805de: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b55a31c4955ba9348b82: No verified product image URL
@@ -5823,7 +5876,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-18c8a1acd19eb0cf36ab: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-5c4ce40904a5e4f02719: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-881d741e61b09ad6918f: Nightly time budget reached; remaining values retained
-- new-product / candidate-f932155c4a0612a04145: Nightly time budget reached; remaining values retained
+- new-product / candidate-6545f71873e8a72cc70c: Nightly time budget reached; remaining values retained
 - new-product / candidate-c2f71e934fdd149f9d48: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-97924c96591680c43ffc: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-adaa6ca54844fbb30b3d: No verified product image URL
@@ -5831,14 +5884,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-09a2d2a3c795cd023e9b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4603e23c2dc154d5bc2e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-1e1773ef2eed1ea48cb4: Nightly time budget reached; remaining values retained
-- new-product / candidate-c68db1c230f4a3697c80: Nightly time budget reached; remaining values retained
+- new-product / candidate-5a27a032cda52126b6a7: Nightly time budget reached; remaining values retained
 - new-product / candidate-1c87c501e4d3570b75cd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-20e5c649062998a3c3fa: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-234ef6860c140118470b: No verified product image URL
 - new-product / candidate-91e59c5616fba3c457e5: Nightly time budget reached; remaining values retained
 - new-product / candidate-791be3c99b87fe668f0d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4c1eb24b13d4de968cbb: Nightly time budget reached; remaining values retained
-- new-product / candidate-709ce030713e4b227508: Nightly time budget reached; remaining values retained
+- new-product / candidate-e337a7c180ceb5fb9fd2: Nightly time budget reached; remaining values retained
 - new-product / candidate-f4b8f71d66e37272b7c4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c1278476c36c046887eb: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-791ae4cb3c0e4a1561b9: No verified product image URL
@@ -5846,22 +5899,22 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-e44728c1d0879728121c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-363a403895c30def96bb: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-dddcd5bd2636ed8e55c4: Nightly time budget reached; remaining values retained
-- new-product / candidate-2a5971040405077301a7: Nightly time budget reached; remaining values retained
+- new-product / candidate-1998f32a45bcd7ba7058: Nightly time budget reached; remaining values retained
 - new-product / candidate-ddb19b77b041d479e488: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-dbe431a8de87311bfde0: No verified product image URL
 - new-product / candidate-8f23641d310ff6e4bf1a: Nightly time budget reached; remaining values retained
 - new-product / candidate-17c739ae2b6029c95d94: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4197fd0a369cf13a2cdc: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-300bd374b3fa284c1c6c: Nightly time budget reached; remaining values retained
-- new-product / candidate-9263b2655207aafc0301: Nightly time budget reached; remaining values retained
-- new-product / candidate-c0a7ff1077356c8bb6a1: Nightly time budget reached; remaining values retained
+- new-product / candidate-c7834c34d5aa9de2ff86: Nightly time budget reached; remaining values retained
+- new-product / candidate-7f400dfd417343335ff7: Nightly time budget reached; remaining values retained
 - new-product / candidate-d89ce8e0762e22833a2c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-cd9cb69caa9ad6e25b44: No verified product image URL
 - new-product / candidate-67318b2ec697a9d45205: Nightly time budget reached; remaining values retained
 - new-product / candidate-6bdba548d4759412448a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d39e10b91a3435b678e8: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-174e0dd61c05f38c9f8e: Nightly time budget reached; remaining values retained
-- new-product / candidate-208d82195d3c8284fb9e: Nightly time budget reached; remaining values retained
+- new-product / candidate-1e0a9a514b8bf7cc7ced: Nightly time budget reached; remaining values retained
 - new-product / candidate-9ece5e5cd77c4c805323: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-8f2232b13c7dfd0783f7: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-fcf1fc521f2e725922af: No verified product image URL
@@ -5869,39 +5922,39 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-738d2e7f43906112b195: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-71639ad41fdae04690ca: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d0f956716145cfad60bf: Nightly time budget reached; remaining values retained
-- new-product / candidate-94246ee860c4628289ba: Nightly time budget reached; remaining values retained
-- new-product / candidate-ec7279d43fa67526f8a7: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e4d49f30ade41180c261: Nightly time budget reached; remaining values retained
+- new-product / candidate-5c281619e0b799b0297a: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-032985f3317d9d4c96e6: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-13598ab75c72f9cc8425: No verified product image URL
 - new-product / candidate-aad4385e3ba369b98d51: Nightly time budget reached; remaining values retained
 - new-product / candidate-3f40b902b2dc8b23b433: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-2b6293b8703e09b44582: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-36505c75a928e473ec7c: Nightly time budget reached; remaining values retained
-- new-product / candidate-30acec3c591ad8a5e1d2: Nightly time budget reached; remaining values retained
-- new-product / candidate-7d16677297e308f431e5: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-537566a8c01799d74eb2: Nightly time budget reached; remaining values retained
+- new-product / candidate-a2b05c64a07100f1dc64: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-d2a3a79e0c9c44ebacc9: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-804ff80fceadddddb437: No verified product image URL
 - new-product / candidate-5f87bf8e74f08cbf4125: Nightly time budget reached; remaining values retained
 - new-product / candidate-a9be6ca5937402c8df4e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f3d8a47f535740ae534d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-97ec895a937582cf8d5a: Nightly time budget reached; remaining values retained
-- new-product / candidate-214b0823fc6f1cb0c558: Nightly time budget reached; remaining values retained
-- new-product / candidate-926b5788011e5d21eff2: Pack weight is ambiguous; listing skipped
+- new-product / candidate-331162696a548aa1db65: Nightly time budget reached; remaining values retained
+- new-product / candidate-2009c3c5e0dd02b1f3e1: No verified product image URL
 - new-product / candidate-76f38227fa9512e8807d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-dc5957a5dfc2626106a8: No verified product image URL
 - new-product / candidate-ba6d6b7d6e46ae7b5c7e: Nightly time budget reached; remaining values retained
 - new-product / candidate-c0f46b499a91a2574da2: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b11d554ca4115841ff65: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3595dca6df48eb7ffce4: Nightly time budget reached; remaining values retained
-- new-product / candidate-3b037a1b6e7cd00e0311: Nightly time budget reached; remaining values retained
-- new-product / candidate-affef3204a0c8037df74: No verified product image URL
+- new-product / candidate-4231a0f69ccfbf53bdde: Nightly time budget reached; remaining values retained
+- new-product / candidate-926b5788011e5d21eff2: Pack weight is ambiguous; listing skipped
 - new-product / candidate-f6ce473875faf985f930: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4157eb0f9d1455ccc442: No verified product image URL
 - new-product / candidate-d97580f15f0e0f213587: Nightly time budget reached; remaining values retained
 - new-product / candidate-99bd9864f2d8da860be5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-812cb1b53f99ec9c3ac5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7a6d08d7f98ee645a13a: Nightly time budget reached; remaining values retained
-- new-product / candidate-1279804bb0a9d3227a24: Nightly time budget reached; remaining values retained
+- new-product / candidate-05577a0c697126a707da: Nightly time budget reached; remaining values retained
 - new-product / candidate-70cac257ed9e9faec920: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-ac6198184e56972b5812: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-cffce01996eacf8cd571: No verified product image URL
@@ -5909,38 +5962,38 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-13bdb55bbaa2096aebdb: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c8c97f1ca608381f3bce: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f304ddce8940b46ce724: Nightly time budget reached; remaining values retained
-- new-product / candidate-3d38063bdc84d60bc890: Nightly time budget reached; remaining values retained
-- new-product / candidate-6acbf30e1316fe2ca8b2: Cannot confirm that the product is a material or printer
+- new-product / candidate-43c44852a9926143561c: Nightly time budget reached; remaining values retained
+- new-product / candidate-6531d984c1463842fc88: Cannot confirm that the product is a material or printer
 - new-product / candidate-7056d558c7ab533a29f1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e799a27c08049e423668: No verified product image URL
 - new-product / candidate-5e6f5dc53ca11a6c89aa: Nightly time budget reached; remaining values retained
 - new-product / candidate-34e52cda09b9f90f30f5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-26dd6476fdc920eddae2: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-9c7b60c8a45a899f2cf6: Nightly time budget reached; remaining values retained
-- new-product / candidate-530ddc399299613fee68: Nightly time budget reached; remaining values retained
-- new-product / candidate-1afe683bc066aa617b7f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-bff9775f42e8e1833b59: Nightly time budget reached; remaining values retained
+- new-product / candidate-24da8ec3280db5877b85: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-50f553dae7a4d9e5670e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-03b34f54f4f09936cd67: No verified product image URL
 - new-product / candidate-a88ed9a3b3af8e51602a: Nightly time budget reached; remaining values retained
 - new-product / candidate-04eda8b9960ebc101b41: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bc61cedf25801d1c1a89: Nightly time budget reached; remaining values retained
-- new-product / candidate-cd5e5444d40566bcbf70: Nightly time budget reached; remaining values retained
-- new-product / candidate-e42889544ebe8b5ba9f1: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-72ea6b42bf38c47471a2: Nightly time budget reached; remaining values retained
+- new-product / candidate-3f2cc6bb1393a21eb216: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-545792d0fb0e485b729c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-be4b9f14b2075c233afd: No verified product image URL
 - new-product / candidate-e373499f15a7879d5c46: Nightly time budget reached; remaining values retained
 - new-product / candidate-7faec6d3d7fee6406bb6: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-81748626b80e31d8f0f4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c245e2a05eecf35eab33: Nightly time budget reached; remaining values retained
-- new-product / candidate-b309fafa014784a46c81: Nightly time budget reached; remaining values retained
-- new-product / candidate-9d47ac26350f0ce434d5: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-0ed69688b5e9ee15e104: Nightly time budget reached; remaining values retained
+- new-product / candidate-3c6f4caa401c3f691920: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-4ded3933c0e5f220ff77: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7140d31bd3e28f3399f2: No verified product image URL
 - new-product / candidate-c89cec79869695388e86: Nightly time budget reached; remaining values retained
 - new-product / candidate-a4e984b17fe6c5818ca6: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4229cba7be2bc7757f06: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-20515f60fd555e9657a4: Nightly time budget reached; remaining values retained
-- new-product / candidate-9676ebee3fb71bd8a3f7: Nightly time budget reached; remaining values retained
+- new-product / candidate-4980443d65f3dcbb6b9f: Nightly time budget reached; remaining values retained
 - new-product / candidate-dbc9fbb941b0bff12abb: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-9f067abb67b3e9726d91: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-84656d78fbe42bc383e0: No verified product image URL
@@ -5948,7 +6001,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-84e50ab57a8f2f7470e3: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-182e51b6dc9f0b5770c0: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-efc5bb90f54b7c6bd2c2: Nightly time budget reached; remaining values retained
-- new-product / candidate-a50630b91f012daba2df: Nightly time budget reached; remaining values retained
+- new-product / candidate-244d7445a0918d8a158e: Nightly time budget reached; remaining values retained
 - new-product / candidate-ffcdbce94f7ddf17f249: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-047273d0f8432f313ff0: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3feb1798cf88e6f8645f: No verified product image URL
@@ -5956,7 +6009,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-1fc6e4b511ecc56f5cf2: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-599afcdae73e88cea15a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3ada5aa854c61302f84e: Nightly time budget reached; remaining values retained
-- new-product / candidate-d6e08727e1d8dabba597: Nightly time budget reached; remaining values retained
+- new-product / candidate-0cb921d2a02dafcfcb70: Nightly time budget reached; remaining values retained
 - new-product / candidate-16b2fd6f5d2fc9226161: No verified product image URL
 - new-product / candidate-8fec6dd0334870a40000: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3abb781f30d8d606811f: No verified product image URL
@@ -5964,7 +6017,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-91d762fbfdfe99fff412: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-befce37ab6ae01a313f8: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-54a6cdcc2edc29b27ef0: Nightly time budget reached; remaining values retained
-- new-product / candidate-aeac2c2ba313169dd7b3: Nightly time budget reached; remaining values retained
+- new-product / candidate-2cbf0d21475ce739155a: Nightly time budget reached; remaining values retained
 - new-product / candidate-5730d5d4ece6f6d22194: No verified product image URL
 - new-product / candidate-5258b9567d68940c1de6: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0ba5c3b5d034da231db6: No verified product image URL
@@ -5972,7 +6025,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-937a590e05129e2f1f42: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4df85ef102c5acc5dfa5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-ef31139ee4044bf95d67: Nightly time budget reached; remaining values retained
-- new-product / candidate-c4fed0c60e5512e81cd4: Nightly time budget reached; remaining values retained
+- new-product / candidate-b59e9bc5cab7c0f35233: Nightly time budget reached; remaining values retained
 - new-product / candidate-49de0ad4b1b4b5e0a28c: No verified product image URL
 - new-product / candidate-2d51cae6556dd16074c4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-da99e16e60efc731da53: No verified product image URL
@@ -5980,7 +6033,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-d9f965efeded4fa54646: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b8412884af54aa6bc874: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-5c54d7f1932994a9b52e: Nightly time budget reached; remaining values retained
-- new-product / candidate-0598aaaa35f9221e05e4: Nightly time budget reached; remaining values retained
+- new-product / candidate-298dde25c82bfcf5fd61: Nightly time budget reached; remaining values retained
 - new-product / candidate-d9d0f4c361f89a0b9fce: Cannot confirm that the product is a material or printer
 - new-product / candidate-7f5e8cf5532b1d0e13c3: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f01023d9dc66dfc629d4: No verified product image URL
@@ -5988,7 +6041,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-eb27e5799b2600efdfb1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c69c34b278ef70fa5c90: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e4705c4e9c47922361c3: Nightly time budget reached; remaining values retained
-- new-product / candidate-2b50d8e47ef4a97d084b: Nightly time budget reached; remaining values retained
+- new-product / candidate-8953a42d42077236ae04: Nightly time budget reached; remaining values retained
 - new-product / candidate-60ccab9ee99a42e06bc5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-398b58e0eedba7a17d09: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8e31a7384b0a89008595: No verified product image URL
@@ -5996,7 +6049,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-377b1148fa207b083ba7: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0c203d02048d604cf1c3: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f1526713b25888c9a839: Nightly time budget reached; remaining values retained
-- new-product / candidate-f942b1314f7c80220937: Nightly time budget reached; remaining values retained
+- new-product / candidate-3c6b072d543b05dc285b: Nightly time budget reached; remaining values retained
 - new-product / candidate-4f0e07ed91f9aaffd47c: No verified product image URL
 - new-product / candidate-004c80c01969edf46759: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c8d80d61b82a3f634863: No verified product image URL
@@ -6004,14 +6057,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-8a4e20fa5d951f1c1359: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a1c9f8437fa5e46d79f5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e3da88082de26130a026: Nightly time budget reached; remaining values retained
-- new-product / candidate-7a731441bc1da2f7abae: Nightly time budget reached; remaining values retained
+- new-product / candidate-0891d9a5317db77cc181: Nightly time budget reached; remaining values retained
 - new-product / candidate-132d50415a51c00b9857: No verified product image URL
 - new-product / candidate-5dbfdb15dc163ed58651: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-ec498ca470b727e64e4a: No verified product image URL
 - new-product / candidate-774d75de4ed001226677: Nightly time budget reached; remaining values retained
 - new-product / candidate-80796f2b2b885062c03c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7be091aeabf52c3a0fbf: Nightly time budget reached; remaining values retained
-- new-product / candidate-d4e70e3046ea343e0edb: Nightly time budget reached; remaining values retained
+- new-product / candidate-6da776d0a7667ecfa0f6: Nightly time budget reached; remaining values retained
 - new-product / candidate-90bb41b0060fde65eebb: No verified product image URL
 - new-product / candidate-a34d11c7eb0888addfa8: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-03f86a55bb36dab03c34: No verified product image URL
@@ -6019,7 +6072,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-d708922ed9259445c88a: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c8aaeaaa6c2e3c03e4f6: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3ae6fead6355da59034c: Nightly time budget reached; remaining values retained
-- new-product / candidate-092cf3abd4e38ad941c3: Nightly time budget reached; remaining values retained
+- new-product / candidate-833131d205d708604cf4: Nightly time budget reached; remaining values retained
 - new-product / candidate-ff8dd0373858adf1d70a: No verified product image URL
 - new-product / candidate-b6ed4d37bfe0dda87e1b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-13f83022b19f2a7a18a7: No verified product image URL
@@ -6027,7 +6080,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-c1c182fb6d0370d8244d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-af0b361296e7cffcbdac: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-49bce451daddd63bd256: Nightly time budget reached; remaining values retained
-- new-product / candidate-15accafeb91cf56614bb: Nightly time budget reached; remaining values retained
+- new-product / candidate-e14b44db965b102ec6cb: Nightly time budget reached; remaining values retained
 - new-product / candidate-0a568e8d9a73be5916aa: No verified product image URL
 - new-product / candidate-18ad9f308c5e80e76f6e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3e962299821887083d15: No verified product image URL
@@ -6035,7 +6088,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-3c83c55b565d8607c3b5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0221466ff8410c637ffd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0c2dec7f6ed7acbb3c05: Nightly time budget reached; remaining values retained
-- new-product / candidate-9009e649f262d2dad2ba: Nightly time budget reached; remaining values retained
+- new-product / candidate-18e7b9baa6e49e770adf: Nightly time budget reached; remaining values retained
 - new-product / candidate-005e4075135be82542e2: No verified product image URL
 - new-product / candidate-e31971f239be4e9649ae: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-591b29be98c38bd6d258: No verified product image URL
@@ -6043,7 +6096,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-3e4fee6041a9c43a67df: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-caea6f0c92059f293eb3: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-1fbf0430739362c0365b: Nightly time budget reached; remaining values retained
-- new-product / candidate-3f75452a9494e34c615e: Nightly time budget reached; remaining values retained
+- new-product / candidate-8cf9a02c5947bf6844f5: Nightly time budget reached; remaining values retained
 - new-product / candidate-5394355f4fbe38397cb7: No verified product image URL
 - new-product / candidate-dc021b923561d8586293: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-13ba96e0c5957eb58e6c: No verified product image URL
@@ -6051,7 +6104,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-7c9755d10ef425f6017e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-226ed4ba07db3028da97: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d7d407d6025e9bcf760c: Nightly time budget reached; remaining values retained
-- new-product / candidate-186bbc6ed3554498ed96: Nightly time budget reached; remaining values retained
+- new-product / candidate-b60f6d6c4c7dd84bc4ed: Nightly time budget reached; remaining values retained
 - new-product / candidate-c0c178e339f1108411c9: Pack weight is ambiguous; listing skipped
 - new-product / candidate-a1155784b3ad311e1cc4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6fb4e5dfebbb4a21bb37: No verified product image URL
@@ -6059,7 +6112,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-7132556d9be11a562287: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6a6d79f4dee1b4763883: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e754f6c3135c15992f48: Nightly time budget reached; remaining values retained
-- new-product / candidate-cc845c3543e9de328843: Nightly time budget reached; remaining values retained
+- new-product / candidate-8a4bca6a1eb9f581b82b: Nightly time budget reached; remaining values retained
 - new-product / candidate-f32c1331f5ae7738ff06: No verified product image URL
 - new-product / candidate-5ad71ab73c1d946aca4a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6d6b82c19d795aa7ed84: No verified product image URL
@@ -6067,7 +6120,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-b3f329c36da4b4fd3daa: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6061fabe546cbca399f6: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6a2bbc223cf5f61381bd: Nightly time budget reached; remaining values retained
-- new-product / candidate-79ca843117679ed34bae: Nightly time budget reached; remaining values retained
+- new-product / candidate-7febfe8c8a211d1a837e: Nightly time budget reached; remaining values retained
 - new-product / candidate-730cc60d115be07d7848: No verified product image URL
 - new-product / candidate-9c2f126f8adf651e7e4b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d1cd842488dffaaa0358: No verified product image URL
@@ -6075,7 +6128,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-5f9c69f1c2e6c625e99b: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-34e26e560559ea1fc647: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-612e8ad1b220a2e008ce: Nightly time budget reached; remaining values retained
-- new-product / candidate-0a420f82b428647f6531: Nightly time budget reached; remaining values retained
+- new-product / candidate-42d1a726f20f384311d7: Nightly time budget reached; remaining values retained
 - new-product / candidate-1b8bcf237a433becf78d: No verified product image URL
 - new-product / candidate-c8753a3076baf7d438ee: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-97dd2e44f7fc2009846a: No verified product image URL
@@ -6083,7 +6136,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-23c23d5aa950cf5effe5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-04f80d77890680d6ede8: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-095108129d9a70eec0e5: Nightly time budget reached; remaining values retained
-- new-product / candidate-4e4850b0a78fb88a1916: Nightly time budget reached; remaining values retained
+- new-product / candidate-ed40da72de2832dc9e52: Nightly time budget reached; remaining values retained
 - new-product / candidate-8ecba29b5c2b70919f00: No verified product image URL
 - new-product / candidate-a61111843620f821888e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-68b6649390a135b5c932: No verified product image URL
@@ -6091,14 +6144,14 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-8cc281b3c76e55edc65d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d9070b71635b53238f9c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a55a68c6d929dcb59205: Nightly time budget reached; remaining values retained
-- new-product / candidate-c340b01164d308876944: Nightly time budget reached; remaining values retained
+- new-product / candidate-6e933a73f71ecfef9a47: Nightly time budget reached; remaining values retained
 - new-product / candidate-1330633863e1a21bbf47: No verified product image URL
 - new-product / candidate-83a15269ea5f9a05a039: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f636821522c67fb9b86e: No verified product image URL
 - new-product / candidate-dd5470e54c9c00b43aca: Nightly time budget reached; remaining values retained
 - new-product / candidate-859e619bbe9c2d1bb576: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b5e75ca50e1085657249: Nightly time budget reached; remaining values retained
-- new-product / candidate-ac9344fe6fe4ce0e44f8: Nightly time budget reached; remaining values retained
+- new-product / candidate-2960808e36966bc65d9f: Nightly time budget reached; remaining values retained
 - new-product / candidate-9a1d07903faf0ba7486c: No verified product image URL
 - new-product / candidate-d28c822feba1fa6e9bc8: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-2e45cfb3b6afe25b9055: No verified product image URL
@@ -6106,7 +6159,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-b2cc66c85c6a11d831c6: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-df744b6a9b1f41ebc606: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-39b315ffe0311d1e3da2: Nightly time budget reached; remaining values retained
-- new-product / candidate-7d69e2e9796ee7c70bcf: Nightly time budget reached; remaining values retained
+- new-product / candidate-a5f2e9d1eafdee24063a: Nightly time budget reached; remaining values retained
 - new-product / candidate-fee7c5f54bdd8fa05ce7: No verified product image URL
 - new-product / candidate-3c8f3924f2dc9b1b09b2: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-80e519d36e2161d77e8a: No verified product image URL
@@ -6114,7 +6167,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-1c074f499cab7053bac1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c395fde4a85b0aeaae49: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-9bed3baff85863f5b999: Nightly time budget reached; remaining values retained
-- new-product / candidate-5f4e3c3788784f04744e: Nightly time budget reached; remaining values retained
+- new-product / candidate-386632176ad9b02026d7: Nightly time budget reached; remaining values retained
 - new-product / candidate-d47ab03e965e2ef369cf: No verified product image URL
 - new-product / candidate-4860a481c16f9bb4d548: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-9b25072e8eb71a073c12: No verified product image URL
@@ -6122,7 +6175,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-832d2b7c360b5a332250: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6840d88556b945b43a11: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f12a64f3bace8b0e7d6c: Nightly time budget reached; remaining values retained
-- new-product / candidate-8fe1d694d96d31c43993: Nightly time budget reached; remaining values retained
+- new-product / candidate-7c6c1e33aa25070bd5af: Nightly time budget reached; remaining values retained
 - new-product / candidate-d6c5eb379124e795bfcf: No verified product image URL
 - new-product / candidate-4f75c3b24b5fdd343d31: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c1fa26efce67e4dd4325: No verified product image URL
@@ -6130,7 +6183,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-2c4850e9680bd8251e6c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d246c0f654fe0f4b9e87: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-69d6a3ea9544d54f43a4: Nightly time budget reached; remaining values retained
-- new-product / candidate-653241de97f308bb3901: Nightly time budget reached; remaining values retained
+- new-product / candidate-ebb3130caa991998bcae: Nightly time budget reached; remaining values retained
 - new-product / candidate-020368a535bf9a84127a: No verified product image URL
 - new-product / candidate-4f437eac876fe56ef963: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-916e6598eabe6c4bc8e6: No verified product image URL
@@ -6138,7 +6191,7 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-d0b9365ee31dd0a39346: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b318f9954cfa809b266f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4f266e935f56e30fdf67: Nightly time budget reached; remaining values retained
-- new-product / candidate-2cfd0213755d6502b98e: Nightly time budget reached; remaining values retained
+- new-product / candidate-67529e2322c3719fa87c: Nightly time budget reached; remaining values retained
 - new-product / candidate-60936bff2e57cd8dfb58: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a5aea53bd4e011209b2d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d1c186cab1a5cda12296: No verified product image URL
@@ -6146,1815 +6199,1815 @@ Checked: 2026-12-03T23:18:04+00:00
 - new-product / candidate-67c28affb88232dbb894: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-1f14de0df47f06472337: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-cb70f45816e88bdd352c: Nightly time budget reached; remaining values retained
-- new-product / candidate-2a5ec6e6e88a800ccf5a: Nightly time budget reached; remaining values retained
-- new-product / candidate-432964d2d0166c41600a: Nightly time budget reached; remaining values retained
+- new-product / candidate-cc14be1f36394bb42667: Nightly time budget reached; remaining values retained
+- new-product / candidate-6d73fcbaa1342aa385c3: Nightly time budget reached; remaining values retained
 - new-product / candidate-91e1827395e2d3cf72d4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a10c2e32e11f3cf803e1: No verified product image URL
 - new-product / candidate-6b167ee7e0f19e83f658: Nightly time budget reached; remaining values retained
 - new-product / candidate-10ddc7a0bd2cb8bdd3b5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-613e4933b8f673442579: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d216052fdfc90a88632a: Nightly time budget reached; remaining values retained
-- new-product / candidate-e91b52e136f44e9c1d56: Nightly time budget reached; remaining values retained
-- new-product / candidate-b137ed8e344fa82c8241: Nightly time budget reached; remaining values retained
+- new-product / candidate-02809afe7a9e3d894fc5: Nightly time budget reached; remaining values retained
+- new-product / candidate-938da14a1b4427457602: Nightly time budget reached; remaining values retained
 - new-product / candidate-a92eebb6e6f83a32cc9c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-20c992d9adcdf142b734: No verified product image URL
 - new-product / candidate-eaa351480cf030e0a810: Nightly time budget reached; remaining values retained
 - new-product / candidate-f13a9d257f844905a75f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-fedc5bc3b6fd5296c2d0: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0ca87a8c8547db5193c5: Nightly time budget reached; remaining values retained
-- new-product / candidate-ac67f3bc2eaee5092f7b: Nightly time budget reached; remaining values retained
-- new-product / candidate-9962bfa5137566d58753: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-ef2840667ad96c9f7284: Nightly time budget reached; remaining values retained
+- new-product / candidate-9758ee061f2d76e19a09: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-1723727d1996971ba115: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-dcacf92832ca0bae31db: No verified product image URL
 - new-product / candidate-77e8352f56fa74870093: Nightly time budget reached; remaining values retained
 - new-product / candidate-549e6a0431cd32e4b729: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7b82a40626f38e363e57: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-777c9ab098c507b3e18f: Nightly time budget reached; remaining values retained
-- new-product / candidate-f2ec4aee34c869a501c3: Nightly time budget reached; remaining values retained
-- new-product / candidate-902ce122102e7af6011d: Source does not state the material pack weight; listing skipped
+- new-product / candidate-84a9735125cb4ab20eb9: Nightly time budget reached; remaining values retained
+- new-product / candidate-2b521b9fbd12bf850bf1: Source does not state the material pack weight; listing skipped
 - new-product / candidate-fd53beb29f63e4c2c145: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8a188de530e84d2fa347: No verified product image URL
 - new-product / candidate-05e9f7cae833716567d8: Nightly time budget reached; remaining values retained
 - new-product / candidate-2b6b06fdd59e3eda6c60: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-cf89ad0741e7d9196ad4: Nightly time budget reached; remaining values retained
-- new-product / candidate-44b1eff58140dd76cf75: Nightly time budget reached; remaining values retained
-- new-product / candidate-fc0b379a26737ba6e7d1: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-39eff383445b26cabbc6: Nightly time budget reached; remaining values retained
+- new-product / candidate-e1bb100f22290c1fb957: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-bef27b60dd7ee9670fc0: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-34161e132f40ec9f1cad: No verified product image URL
 - new-product / candidate-411b24ab54d2318e9f60: Nightly time budget reached; remaining values retained
 - new-product / candidate-c24e2dbc14fc7089780d: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-d69811a3098d41783289: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8b4e79a33821657e6470: Nightly time budget reached; remaining values retained
-- new-product / candidate-59cd62ca996288ed08bb: Nightly time budget reached; remaining values retained
-- new-product / candidate-ce0c1af6746bd9a02a9b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c434c083a20c45900d73: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c4de232504890a206ff2: Nightly time budget reached; remaining values retained
+- new-product / candidate-76a75cda2169eda00188: Source does not state the material pack weight; listing skipped
+- new-product / candidate-75c88980b134f1373888: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-6d719d11f5a8ea002927: No verified product image URL
 - new-product / candidate-cb2fa022b9551413b477: Nightly time budget reached; remaining values retained
 - new-product / candidate-978054ac5ee5031820a2: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-096539fb91e0517dcc85: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-41fd62b6b46fa4fe9c56: Nightly time budget reached; remaining values retained
-- new-product / candidate-5e051c486b20181f147d: Nightly time budget reached; remaining values retained
-- new-product / candidate-95bb45c2beaabcd3dd50: Source does not state the material pack weight; listing skipped
-- new-product / candidate-c1b9da871e5f953d97bd: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-787d8bf236b61c7cabcc: Nightly time budget reached; remaining values retained
+- new-product / candidate-596995e107d9c516cb19: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e1d4a12f5f433c52c7f6: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-b7d955591dd1a49bfcd0: No verified product image URL
 - new-product / candidate-a663f77521330556ac52: Nightly time budget reached; remaining values retained
 - new-product / candidate-8115d591c1a6dbd48e71: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-466c52a6f8b721f9d674: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-22f4fb18eebf0e57359f: Nightly time budget reached; remaining values retained
-- new-product / candidate-c192d6f9d0b8828c0670: Nightly time budget reached; remaining values retained
-- new-product / candidate-284f4f7fb242a5b445a7: No verified product image URL
-- new-product / candidate-fe09ff9a131767223b34: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-049821de5c6f4752584f: Nightly time budget reached; remaining values retained
+- new-product / candidate-27f5ca4e7df2aa27bb47: No verified product image URL
+- new-product / candidate-a639d073d05d4b0b6f51: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-3133c36e3e527a204419: No verified product image URL
 - new-product / candidate-62efcc460b98d13007f1: Nightly time budget reached; remaining values retained
 - new-product / candidate-9751ea973075a0228688: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7f52aee5e833aa721cd6: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f4b472907a3e4947ea57: Nightly time budget reached; remaining values retained
-- new-product / candidate-78d2edbda7017715cd58: Nightly time budget reached; remaining values retained
-- new-product / candidate-bea7da5363290b40fc8c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-44f259330be1273e1f8e: Nightly time budget reached; remaining values retained
+- new-product / candidate-e86b0a0ed0f5865dc638: Nightly time budget reached; remaining values retained
+- new-product / candidate-7a9200b1f10e0ce06e09: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-89697e715c254e616c1b: Pack weight outside the supported range
 - new-product / candidate-655e8b446762a4798714: No verified product image URL
 - new-product / candidate-929c2e44c03619eb3263: Nightly time budget reached; remaining values retained
 - new-product / candidate-03fcb258831f4c7fea4d: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-84e73bf4231d5db14ec0: No verified product image URL
 - new-product / candidate-b29d73690d616a383d6d: Nightly time budget reached; remaining values retained
-- new-product / candidate-08622eb9ccd68f60c62b: Nightly time budget reached; remaining values retained
-- new-product / candidate-4ed383a22287ebfe05ce: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-3aa2c9d5a751cf476a06: No verified product image URL
+- new-product / candidate-08dbae13cd01674cb4ae: Nightly time budget reached; remaining values retained
+- new-product / candidate-3d3968e4a57e1cbadb29: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-1d751a959df6ba9e9a8c: No verified product image URL
 - new-product / candidate-1a9e69546d1c68d320a9: No verified product image URL
 - new-product / candidate-968101ab868b1a458c81: Nightly time budget reached; remaining values retained
 - new-product / candidate-0274b62a44e635685e88: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c0cf16647e5c7eb70070: No verified product image URL
 - new-product / candidate-5d71d2c08d03af45e296: Nightly time budget reached; remaining values retained
-- new-product / candidate-bc25255794ecd82609d9: Nightly time budget reached; remaining values retained
-- new-product / candidate-c70644f9a54cf8060353: Source does not state the material pack weight; listing skipped
-- new-product / candidate-52bfd57a0f44c51cd082: No verified product image URL
+- new-product / candidate-abcca954337cf6da433c: Nightly time budget reached; remaining values retained
+- new-product / candidate-d4893214bc6f5ae070a0: Source does not state the material pack weight; listing skipped
+- new-product / candidate-36d910fac35497cb2a49: No verified product image URL
 - new-product / candidate-103c6012c574e3257cff: No verified product image URL
 - new-product / candidate-cf886d93a5ba1933790d: Nightly time budget reached; remaining values retained
 - new-product / candidate-7d18599a93ffd7f88f0b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f5d920490fce94c6470d: No verified product image URL
-- new-product / candidate-6bc381504ecb65eaf15e: Nightly time budget reached; remaining values retained
-- new-product / candidate-0a097e7a2219147416a6: Source does not state the material pack weight; listing skipped
-- new-product / candidate-9a8ca8c20aeba0cf0fea: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-37f289ac24bf2d5bb9eb: Nightly time budget reached; remaining values retained
+- new-product / candidate-4d8f5eb18b2e6f061700: Source does not state the material pack weight; listing skipped
+- new-product / candidate-ec2fbe67697979a74da5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c7f474501c93e6bc2322: No verified product image URL
 - new-product / candidate-787703ef55122a632030: Nightly time budget reached; remaining values retained
 - new-product / candidate-43c581adaaa648ecbec7: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f878d90a928f0c2c552e: No verified product image URL
-- new-product / candidate-3c1ab150b553bb28490b: Nightly time budget reached; remaining values retained
-- new-product / candidate-9a9a1bfa7e7a3aa69289: Source does not state the material pack weight; listing skipped
-- new-product / candidate-799909076ab5631f8b30: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-617d54162379b91260d4: Nightly time budget reached; remaining values retained
+- new-product / candidate-28eef01b021eaf0908bf: Source does not state the material pack weight; listing skipped
+- new-product / candidate-710d98f469b7b4c44085: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-69112727eb23cb18fd31: No verified product image URL
 - new-product / candidate-a2d198fdb17acf231ab3: Nightly time budget reached; remaining values retained
 - new-product / candidate-4a6eb628edcae9244223: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-fa087b5eff260c7ed8bd: No verified product image URL
-- new-product / candidate-8ba364935938cac0fca6: Nightly time budget reached; remaining values retained
-- new-product / candidate-258f46ed6ed39345cf79: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-3f561008f6db39a5d748: Nightly time budget reached; remaining values retained
+- new-product / candidate-be62f0f5010c5cbc2139: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-29d74fbbf0864ea4c82e: No verified product image URL
 - new-product / candidate-904bf8c0e3b160f7b305: No verified product image URL
 - new-product / candidate-0a4c63cce667c2fcec35: Nightly time budget reached; remaining values retained
 - new-product / candidate-1d6c9d5457673ee8d700: No verified product image URL
-- new-product / candidate-315844ed4dc188d0ddf2: Nightly time budget reached; remaining values retained
+- new-product / candidate-6dd676cf1ebb146f15f8: Nightly time budget reached; remaining values retained
 - new-product / candidate-2a5bc34208c781b625b1: Source does not state the material pack weight; listing skipped
-- new-product / candidate-0b5b625e1b211b7b7d7c: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-861b77fd981ee3bf13df: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-95a2d6df54444ee54ea6: No verified product image URL
 - new-product / candidate-68b41fbb54001b9934ca: Nightly time budget reached; remaining values retained
 - new-product / candidate-8e526b7b0489370e33a0: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-9787a2f138fc7627ebb8: No verified product image URL
-- new-product / candidate-fbd560c03107f0d8d868: Nightly time budget reached; remaining values retained
+- new-product / candidate-c512e5107a066c1b7100: Nightly time budget reached; remaining values retained
 - new-product / candidate-99a1fe406e98faa6bb25: Source does not state the material pack weight; listing skipped
-- new-product / candidate-e80a4bc98f22cd813cb8: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-b93c5d6c4c9c4c04e960: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-dd466fc8e8ad02da5401: No verified product image URL
 - new-product / candidate-61b78171263bada7bf01: Nightly time budget reached; remaining values retained
 - new-product / candidate-4d71d8ce5e7056c88c01: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b35b8d9b49ee99a4054c: No verified product image URL
-- new-product / candidate-e32a77d29e0861e7553c: Nightly time budget reached; remaining values retained
+- new-product / candidate-f99879a7eacde0244423: Nightly time budget reached; remaining values retained
 - new-product / candidate-22abe44587f438ac79f2: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d036c3b7b7f34b712ee5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-000a74467fb21eea39de: No verified product image URL
 - new-product / candidate-d9e139afadf6ac696e1f: Nightly time budget reached; remaining values retained
 - new-product / candidate-0de5b8e387a1871c3d30: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-dc26479b64609e951e25: Cannot confirm that the product is a material or printer
-- new-product / candidate-3411f4a8011f2bac7018: Nightly time budget reached; remaining values retained
+- new-product / candidate-cb5da710312f177f1be1: Nightly time budget reached; remaining values retained
 - new-product / candidate-039738623a740de788d3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-592341d52e8aae13a4e1: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-6a525ff33b978af56dcd: No verified product image URL
 - new-product / candidate-52d78e51b4f98925ca31: Nightly time budget reached; remaining values retained
 - new-product / candidate-87d7f73e509f6f86a87a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a04f84f41b0ca735cd11: No verified product image URL
-- new-product / candidate-aabb0b624f6445011695: Nightly time budget reached; remaining values retained
+- new-product / candidate-3a63d6c637e240a727c5: Nightly time budget reached; remaining values retained
 - new-product / candidate-0729c0832cb4532aa9f1: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-be247ee3bf0ea7d87719: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-3817e7c486c0c8ce3f50: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-356ef2f264c3afc061e7: No verified product image URL
 - new-product / candidate-9a8583979c2abfad3cec: Nightly time budget reached; remaining values retained
 - new-product / candidate-1c00bb0b7d1f35e4cbbf: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4e1a45f742c0451281a0: No verified product image URL
-- new-product / candidate-5bca4b0c93b450f32786: Nightly time budget reached; remaining values retained
+- new-product / candidate-203579273f98e7d2253f: Nightly time budget reached; remaining values retained
 - new-product / candidate-afb212a1f423b5b09efe: Source does not state the material pack weight; listing skipped
 - new-product / candidate-6a0393f41cd8c8e41040: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-d19fe43f42e069e5aef3: No verified product image URL
 - new-product / candidate-4c5c851b44d08bb45aa3: Nightly time budget reached; remaining values retained
 - new-product / candidate-ac2792fe910a93fdaf56: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-1141cf67f4b2c98e90e6: No verified product image URL
-- new-product / candidate-0ec6036520955e4df657: Nightly time budget reached; remaining values retained
+- new-product / candidate-14f9f7453d04b0e4bcc8: Nightly time budget reached; remaining values retained
 - new-product / candidate-03b3ea75109523fcd073: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-9f19854fd769ba4696bd: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-590de692ef5c569ce167: No verified product image URL
 - new-product / candidate-91f579999c8e92e4ad78: Approved URL is outside its recorded retailer
 - new-product / candidate-d072d815cb4752b7d23c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-cdd05cea962d5ff65196: No verified product image URL
-- new-product / candidate-a3db6f153eaf4939d8d8: Nightly time budget reached; remaining values retained
+- new-product / candidate-128646d5b7b531b6b147: Nightly time budget reached; remaining values retained
 - new-product / candidate-f251681775a26893549e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f6e9b28d5eb418dbb4f9: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-84e60fcd70a8f2c03598: No verified product image URL
 - new-product / candidate-103fb274255f286ae1d3: Nightly time budget reached; remaining values retained
 - new-product / candidate-f890da2eea1edee809fb: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-334390e4a7d17279becb: No verified product image URL
-- new-product / candidate-03fd8bab4dd43942fa0a: Nightly time budget reached; remaining values retained
+- new-product / candidate-4ef29d351bd20afebcc3: Nightly time budget reached; remaining values retained
 - new-product / candidate-0bb392b13e1e2d7768a2: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-cfe11be06521ccb2abf3: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-6c0153b93dd31370961a: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-1a66b8a1f1b1fb7e0556: No verified product image URL
 - new-product / candidate-7fca3c17be29703fccb1: Nightly time budget reached; remaining values retained
 - new-product / candidate-9ff5e5e54d8028c56b8d: No verified product image URL
-- new-product / candidate-2adb8af8c5a19aa2f076: Nightly time budget reached; remaining values retained
+- new-product / candidate-687f97186262e77d4521: Nightly time budget reached; remaining values retained
 - new-product / candidate-683091ec8441ccf9e0be: No verified product image URL
-- new-product / candidate-64a352756f7c9edc525a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-1173ddafec345d3af7d4: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-45e1288d6a7863a6c26f: No verified product image URL
 - new-product / candidate-1e09980934f83ca058c4: Approved URL is outside its recorded retailer
 - new-product / candidate-eb793a976cd9538b296f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a882fb1263f46f1e5c24: No verified product image URL
-- new-product / candidate-c09577b648562e816820: Nightly time budget reached; remaining values retained
+- new-product / candidate-280085ce8bffd374bb20: Nightly time budget reached; remaining values retained
 - new-product / candidate-342668b51d5f52a949cd: Source does not state the material pack weight; listing skipped
-- new-product / candidate-8a2d43dc4086f86841bf: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-019493ddfe723eb03083: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-88dd720baafdd634515d: No verified product image URL
 - new-product / candidate-e33212c35d37153ecd80: Nightly time budget reached; remaining values retained
 - new-product / candidate-9eb70002acebf7112098: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f0c4086038d681afa229: No verified product image URL
-- new-product / candidate-28a67ec1ed3ae8f6a551: Nightly time budget reached; remaining values retained
+- new-product / candidate-148005c888afed4b5eb4: Nightly time budget reached; remaining values retained
 - new-product / candidate-f8fe78ae4f7820bd26a4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-9f899fea9ae195b38ced: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-f60bea7548fc11656519: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-927658b5f057fa8a341e: No verified product image URL
 - new-product / candidate-97c1246dcad0dd050314: Approved URL is outside its recorded retailer
 - new-product / candidate-99d8b59084f772f90d63: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-59381d176bfc81b08092: Source does not state the material pack weight; listing skipped
-- new-product / candidate-6d76dfa7f286518ebe57: Nightly time budget reached; remaining values retained
+- new-product / candidate-5cc62856946319073753: Nightly time budget reached; remaining values retained
 - new-product / candidate-78f1d32a1abe5785a543: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d26cbc8b9b349baafa8c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-65fc84c56cd151bb1166: No verified product image URL
 - new-product / candidate-6fd2a0be280598657192: Nightly time budget reached; remaining values retained
 - new-product / candidate-1af056c09ef5ae31d148: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d82e35565229328f5ff5: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f7ccd7a1ae08736f1245: Nightly time budget reached; remaining values retained
+- new-product / candidate-a6c721590b3f5dd03fc7: Nightly time budget reached; remaining values retained
 - new-product / candidate-ecd758d7f6f0b2480ec4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f7ffee6e62ecaef674ee: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-360ddb6770a57453861d: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-ace8a94b7f4211d5f230: No verified product image URL
 - new-product / candidate-3c030e4a392fed2cfccc: Approved URL is outside its recorded retailer
 - new-product / candidate-92ff7b385724debbe44f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-75cdab8322f97eaedf0b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-0ecd09cb159588c73ac4: Nightly time budget reached; remaining values retained
+- new-product / candidate-f3ce42143ef262e446d1: Nightly time budget reached; remaining values retained
 - new-product / candidate-3f98785145ed4e7c0b98: Source does not state the material pack weight; listing skipped
 - new-product / candidate-0183b09cc1771cd2b55c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-cc3c7eaf6001d41779af: No verified product image URL
 - new-product / candidate-3a0d717ec197f48a2c44: Nightly time budget reached; remaining values retained
 - new-product / candidate-5778c376f903d1159530: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-fb5c40ec1a4e1077c7cb: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f9fcc7a35c6097e6a10a: Nightly time budget reached; remaining values retained
+- new-product / candidate-6bda6dee5f8da19fd336: Nightly time budget reached; remaining values retained
 - new-product / candidate-a72770fb3e2ea47e40d8: Source does not state the material pack weight; listing skipped
-- new-product / candidate-ee3ddf63ef4b15d3848f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-29946943d6bfc823d2b8: No verified product image URL
 - new-product / candidate-f390b14a37be9faeec3c: No verified product image URL
 - new-product / candidate-5b47f1616bdb4cb13908: Approved URL is outside its recorded retailer
 - new-product / candidate-589573428461a546ae7f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a32ca92493671cf89317: Source does not state the material pack weight; listing skipped
-- new-product / candidate-8e49d81314c95fe571fd: Nightly time budget reached; remaining values retained
+- new-product / candidate-df45f90d3703e5c2d96b: Nightly time budget reached; remaining values retained
 - new-product / candidate-c9567da6da608db7cbfe: Source does not state the material pack weight; listing skipped
 - new-product / candidate-5950a706ab28ea74ed18: Pack weight outside the supported range
 - new-product / candidate-0d40e52650b5bf195e9d: No verified product image URL
 - new-product / candidate-7b14b33ae1d3c83a69ee: Nightly time budget reached; remaining values retained
 - new-product / candidate-795deb09de41c52e9157: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-cfa8fbb1563eda68369d: Source does not state the material pack weight; listing skipped
-- new-product / candidate-08eaecb5a750866e205a: Nightly time budget reached; remaining values retained
+- new-product / candidate-292f7d760010b037adab: Nightly time budget reached; remaining values retained
 - new-product / candidate-40c31bfe5b31aabaf15a: Source does not state the material pack weight; listing skipped
-- new-product / candidate-590b38771d1226e55ccf: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-0adb0dbee1c1019fe2cf: No verified product image URL
 - new-product / candidate-af06aeee8cccd9c1a9ed: No verified product image URL
 - new-product / candidate-07ff212ee54855c1d32f: Nightly time budget reached; remaining values retained
 - new-product / candidate-4404ffa74b6d72f2d045: Source does not state the material pack weight; listing skipped
-- new-product / candidate-cc6eb951e2aa494123c2: Nightly time budget reached; remaining values retained
+- new-product / candidate-244a129a8c9458d11850: Nightly time budget reached; remaining values retained
 - new-product / candidate-86b120a600cf22ca5770: Source does not state the material pack weight; listing skipped
 - new-product / candidate-26281e65c0220fe865e5: No verified product image URL
 - new-product / candidate-d7d4d0e76e66907e6358: No verified product image URL
 - new-product / candidate-83ddb0b4c6d69245f00a: Approved URL is outside its recorded retailer
 - new-product / candidate-55fb4b62c3e7a09df1a8: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-4e4674857556bcf74883: Source does not state the material pack weight; listing skipped
-- new-product / candidate-cef5f90d80b1b19ad79f: Nightly time budget reached; remaining values retained
+- new-product / candidate-bf73c3efb17131856d88: Nightly time budget reached; remaining values retained
 - new-product / candidate-43e258f3cceb2d1a411e: Source does not state the material pack weight; listing skipped
-- new-product / candidate-df13c6fa6473b4a566d2: No verified product image URL
+- new-product / candidate-fe6fa158bb9b0dffec20: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-ae73a9d1a7710a7cdd63: No verified product image URL
 - new-product / candidate-0bd2c0433ea748c4d25b: Approved URL is outside its recorded retailer
 - new-product / candidate-70ed8d7d3b0b9df0323c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bcac890cbc8cfc2e37ee: Source does not state the material pack weight; listing skipped
-- new-product / candidate-7883c70a72747a09ee28: Nightly time budget reached; remaining values retained
+- new-product / candidate-ef2d3e77c245b9b107c7: Nightly time budget reached; remaining values retained
 - new-product / candidate-12a03513e880b0507e77: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f26ef9fc9c48fbf93328: No verified product image URL
+- new-product / candidate-590b38771d1226e55ccf: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-9d8fc5415d54a88868ea: No verified product image URL
 - new-product / candidate-f6f418d21e9e66887345: Nightly time budget reached; remaining values retained
 - new-product / candidate-2daed4e367941f12f95e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-947b8bea46eb7ec0406c: Source does not state the material pack weight; listing skipped
-- new-product / candidate-c06c90dcc47d811f03d2: Nightly time budget reached; remaining values retained
+- new-product / candidate-45b033a6039d676b5562: Nightly time budget reached; remaining values retained
 - new-product / candidate-ac53294a972a6f2fec39: Source does not state the material pack weight; listing skipped
-- new-product / candidate-fe6fa158bb9b0dffec20: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-df13c6fa6473b4a566d2: No verified product image URL
 - new-product / candidate-78c49c12fc47b4e4b145: No verified product image URL
 - new-product / candidate-b7805bd72cc63c456d06: Nightly time budget reached; remaining values retained
 - new-product / candidate-58f07379bd87eb7f2265: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-9a62fe895dfcb10ae158: Source does not state the material pack weight; listing skipped
-- new-product / candidate-2d7e9bea7442432fcf45: Nightly time budget reached; remaining values retained
+- new-product / candidate-d652f054b03e9025f385: Nightly time budget reached; remaining values retained
 - new-product / candidate-325e934abca8d4999d76: Source does not state the material pack weight; listing skipped
-- new-product / candidate-6cd81d8480fa7de771e7: No verified product image URL
+- new-product / candidate-f26ef9fc9c48fbf93328: No verified product image URL
 - new-product / candidate-39a0579d237ac0ed6d13: No verified product image URL
 - new-product / candidate-f79bd18fd59d086e6732: Nightly time budget reached; remaining values retained
 - new-product / candidate-d984fa6dd11b5982609b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-dc214e956c5a301f0eb9: Source does not state the material pack weight; listing skipped
-- new-product / candidate-27daa13a93918ded2681: Nightly time budget reached; remaining values retained
+- new-product / candidate-d8c3c0ea52087ba182ce: Nightly time budget reached; remaining values retained
 - new-product / candidate-3d86852c3f938faccd91: Source does not state the material pack weight; listing skipped
-- new-product / candidate-63bc853075ae1c7d65f4: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-f6b67ce3ca748f907282: No verified product image URL
 - new-product / candidate-d8f80f1374aa6457f592: No verified product image URL
 - new-product / candidate-f25fe893f5112a67f221: Nightly time budget reached; remaining values retained
 - new-product / candidate-9814f9d1d9e0daae37aa: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-efcf7922f1ac9034f349: Source does not state the material pack weight; listing skipped
-- new-product / candidate-edbefb151056cc09458c: Nightly time budget reached; remaining values retained
+- new-product / candidate-d0a1ce5314cd36d036a6: Nightly time budget reached; remaining values retained
 - new-product / candidate-8204e77f2638c0c27927: No verified product image URL
-- new-product / candidate-f6b67ce3ca748f907282: No verified product image URL
+- new-product / candidate-63bc853075ae1c7d65f4: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f19827c834780b528468: No verified product image URL
 - new-product / candidate-62012260c7194f8cca38: Nightly time budget reached; remaining values retained
 - new-product / candidate-aeea8d2f0434b6d3d268: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f7baa2c112f02c5412cd: Source does not state the material pack weight; listing skipped
-- new-product / candidate-0af09c96c1334ee8e8eb: Nightly time budget reached; remaining values retained
+- new-product / candidate-672e75254afadb2d7287: Nightly time budget reached; remaining values retained
 - new-product / candidate-d0f05cbf66f04568b3c9: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a315b3755130d94a7550: No verified product image URL
 - new-product / candidate-a2b3f6799104aae267c8: No verified product image URL
 - new-product / candidate-21ffbddbbf84f7cce07a: Nightly time budget reached; remaining values retained
 - new-product / candidate-ed5ac68ba92470676577: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e59e3614103ad3b7203d: Source does not state the material pack weight; listing skipped
-- new-product / candidate-c79253e6c326de3a84aa: Nightly time budget reached; remaining values retained
+- new-product / candidate-345aeb98bebbd220b73e: Nightly time budget reached; remaining values retained
 - new-product / candidate-dc06fa1e1c4953f57418: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e51d4c379d621e278907: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c674944f7ce683c5287f: No verified product image URL
 - new-product / candidate-b9bef9d2bd2769cc5912: Nightly time budget reached; remaining values retained
 - new-product / candidate-243e88a7f1a4a8bc4d85: Source does not state the material pack weight; listing skipped
-- new-product / candidate-4f19f7e017928f91c099: Nightly time budget reached; remaining values retained
+- new-product / candidate-a70422f9480cf72848a9: Nightly time budget reached; remaining values retained
 - new-product / candidate-fb9d29176d1e95d8f8e9: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7f07c0bf472c90bfaeec: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-3c0be50798e171353c7f: No verified product image URL
 - new-product / candidate-ef3449480f486b040a2a: Nightly time budget reached; remaining values retained
 - new-product / candidate-5b85b65509017d9a1bcf: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-df2d1d4785065f82f482: Source does not state the material pack weight; listing skipped
-- new-product / candidate-88487e70702fb2d61697: Nightly time budget reached; remaining values retained
+- new-product / candidate-e204b41864fb3fdbbe32: Nightly time budget reached; remaining values retained
 - new-product / candidate-8f6f309391516e868e70: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-200ba8a4f290c987b14c: No verified product image URL
 - new-product / candidate-057ac1489b03f450fcc5: Nightly time budget reached; remaining values retained
 - new-product / candidate-8a6358f51090c8775425: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-821412cfbd49284ef63c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-cabfbcb0254d9e4fad53: Nightly time budget reached; remaining values retained
-- new-product / candidate-841694053019b6884eaa: Nightly time budget reached; remaining values retained
+- new-product / candidate-821c96f18acc53756d2d: Nightly time budget reached; remaining values retained
+- new-product / candidate-a24c8bcbc76006655dfc: Nightly time budget reached; remaining values retained
 - new-product / candidate-ef66acaf33617d8e08a6: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-8bd42abcbe33b2395f63: No verified product image URL
 - new-product / candidate-e96d2b2454e8416c6181: Nightly time budget reached; remaining values retained
 - new-product / candidate-4c33e6fd557b7c5829c1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-86fd18717ec7cf25147f: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-17526e94955eae9af73b: Nightly time budget reached; remaining values retained
+- new-product / candidate-5880b0e904a88fad9f7e: Nightly time budget reached; remaining values retained
 - new-product / candidate-8a4e8af738d0d555a9fe: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-33e85f19df8250f9004f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c261253cb8a093112d6d: No verified product image URL
 - new-product / candidate-441729a81ead47e45ea6: Nightly time budget reached; remaining values retained
 - new-product / candidate-4dc1bf2ea2f50aba6248: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e65c70877730cc089c2b: No verified product image URL
-- new-product / candidate-cc48e0503521d8cfabf8: Nightly time budget reached; remaining values retained
-- new-product / candidate-4a0e1dd2f646a8ea94e8: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-eb09d022524989fa23ef: Nightly time budget reached; remaining values retained
+- new-product / candidate-30eccbbac3029b5d47d4: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a54ef3eb51d7c5f0c0bb: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-82b59ee1fd70dc6c8b65: No verified product image URL
 - new-product / candidate-1b90b6f074448aa370fe: Nightly time budget reached; remaining values retained
 - new-product / candidate-dc060d0f5872f997e5ed: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-9b1f8aa72e9495e5f279: No verified product image URL
-- new-product / candidate-e09349d92a7c8048b1ab: Nightly time budget reached; remaining values retained
-- new-product / candidate-bbae4482ea8839af27a9: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-2a0f6ca96c599999b231: Nightly time budget reached; remaining values retained
+- new-product / candidate-88dd7c124254eb1e419e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-809159c15b2d5f3a743e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-24a408f9259bb3e2fd79: No verified product image URL
 - new-product / candidate-7d4ef4be4f8863d65efe: Nightly time budget reached; remaining values retained
 - new-product / candidate-8f9fc269acf8810b26cd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-9a262dbc77c2e2d189ba: No verified product image URL
-- new-product / candidate-4b891d2dafaaf9915420: Nightly time budget reached; remaining values retained
-- new-product / candidate-c7c37e567127625545b7: Pack weight is ambiguous; listing skipped
+- new-product / candidate-0e6203a165b298ab1a10: Nightly time budget reached; remaining values retained
+- new-product / candidate-448c7f2f227940cc3a89: No verified product image URL
 - new-product / candidate-14ea0889198d38d5bd3e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-70efa157254481712777: No verified product image URL
 - new-product / candidate-c7f2cf24971d0f37aed4: Nightly time budget reached; remaining values retained
 - new-product / candidate-b34da1134d25327fd8c4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-92e523e4290c7506f3c6: No verified product image URL
-- new-product / candidate-6e914a922c0f6eb49212: Nightly time budget reached; remaining values retained
-- new-product / candidate-8df3003f8e493ad5c49b: No verified product image URL
+- new-product / candidate-ea78c3fdc3efafe52c43: Nightly time budget reached; remaining values retained
+- new-product / candidate-c7c37e567127625545b7: Pack weight is ambiguous; listing skipped
 - new-product / candidate-8c82f1852c41a09cd43d: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-24c84643b24607e9fbb8: No verified product image URL
 - new-product / candidate-10f2af23d3e072ca1870: Nightly time budget reached; remaining values retained
 - new-product / candidate-ec6be2f69b1139c8dc98: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-48b4791f5c089cd3ccc3: Cannot confirm that the product is a material or printer
-- new-product / candidate-8f9ee32b99a65cb387fc: Nightly time budget reached; remaining values retained
+- new-product / candidate-6c5f42ac13f397bc08d7: Nightly time budget reached; remaining values retained
 - new-product / candidate-7c792f3e999c7f23cd9d: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-9af75bc8fd1519197427: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-83012da9b3f958c64a68: No verified product image URL
 - new-product / candidate-ad928b963f9d04df1d32: Nightly time budget reached; remaining values retained
 - new-product / candidate-d50d67fbd020f62e0ab2: No verified product image URL
-- new-product / candidate-ccab3d1eb131f7696af5: Nightly time budget reached; remaining values retained
-- new-product / candidate-594007578fbb5a68fa2a: Cannot confirm that the product is a material or printer
+- new-product / candidate-a71b26483c8746258cbd: Nightly time budget reached; remaining values retained
+- new-product / candidate-2e052c7f03d6f82bdbde: Cannot confirm that the product is a material or printer
 - new-product / candidate-c4d76c91690479ed7624: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-ecfcb89019de050923b9: No verified product image URL
 - new-product / candidate-dc25a85ce0826564b8b0: Nightly time budget reached; remaining values retained
 - new-product / candidate-31a8d516970a7712fc32: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-daa8752bc4795f3bc14b: No verified product image URL
-- new-product / candidate-20509f907c5519bc4394: Nightly time budget reached; remaining values retained
-- new-product / candidate-35a39e1fb3a8a1f5ab38: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-d89453197183c096b49f: Nightly time budget reached; remaining values retained
+- new-product / candidate-88d0270d85237cfe3c8e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-4d5ae4086401745fe83b: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-8a76138d3f4c2444bb73: No verified product image URL
 - new-product / candidate-5098a0faf008a773c404: Approved URL is outside its recorded retailer
 - new-product / candidate-a9167743b42cd292d4bd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e23c43f6d040c12c1c2f: Source does not state the material pack weight; listing skipped
-- new-product / candidate-8d3b31b14adc3b82ba90: Nightly time budget reached; remaining values retained
-- new-product / candidate-babd0eeec877e7eaaf11: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-b3d9117c7fa36520aee1: Nightly time budget reached; remaining values retained
+- new-product / candidate-b11ea37de1d7543c51c5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-cc3a100df0c5797a12d3: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-0315857f9cabffac9357: No verified product image URL
 - new-product / candidate-b1356d65ecb2429ba3a0: Approved URL is outside its recorded retailer
 - new-product / candidate-e5b5ec04e489292f3f6a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-cc04fe92a863155dd99c: Source does not state the material pack weight; listing skipped
-- new-product / candidate-8e474d2f08c6d6c3c242: Nightly time budget reached; remaining values retained
-- new-product / candidate-a93f7648505ef85eac11: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e6156166314306864625: Nightly time budget reached; remaining values retained
+- new-product / candidate-c3f6d825ff6d3544bbc4: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-776068545ae934d76961: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f40cc007a491285d0a54: No verified product image URL
 - new-product / candidate-5c6bac182b81f6f21f5c: Nightly time budget reached; remaining values retained
 - new-product / candidate-593230ba19be477d147d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a7e0c83c229f83ece71e: Source does not state the material pack weight; listing skipped
-- new-product / candidate-8d4fd5fe7ad32459c085: Nightly time budget reached; remaining values retained
+- new-product / candidate-47e9a2dbb90759899d85: Nightly time budget reached; remaining values retained
 - new-product / candidate-6fadb43d6ca89857706e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-00b2f425a72a76396a29: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a69797916fdd5154d965: No verified product image URL
 - new-product / candidate-6a1bc6dd1a150040cb2c: Nightly time budget reached; remaining values retained
 - new-product / candidate-ddec7c53ca8419cc5615: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7f89ef9848008eea0377: Source does not state the material pack weight; listing skipped
-- new-product / candidate-353de29b8cd6590ae7dd: Nightly time budget reached; remaining values retained
+- new-product / candidate-f6e52eba89bd316bf0f4: Nightly time budget reached; remaining values retained
 - new-product / candidate-6bb8c8d821e10facaa66: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-3872da13a8dafa98c77e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-bc2766198c19e0efa4f0: No verified product image URL
 - new-product / candidate-adcbc8f5e4aa03feecf2: Nightly time budget reached; remaining values retained
 - new-product / candidate-58804dd47840fa69052b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-745b71a17fdb94d8d0b4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-e429607575e042ce139b: Nightly time budget reached; remaining values retained
+- new-product / candidate-236c5c63a891b09e680d: Nightly time budget reached; remaining values retained
 - new-product / candidate-e48e5aefa88d404ec897: No verified product image URL
 - new-product / candidate-eb537783c2604fe54625: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-21c3f4d88938a905007f: Nightly time budget reached; remaining values retained
 - new-product / candidate-c72bd9b1dbf81f373a0b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-9c6518dcb8f774c9822b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-e193ec1f0a86e389bb24: Nightly time budget reached; remaining values retained
+- new-product / candidate-53a0b0006fb4492091b2: Nightly time budget reached; remaining values retained
 - new-product / candidate-d0f12bf3339b17e6bcf8: No verified product image URL
 - new-product / candidate-356f948f5fa5eadf12ba: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-3704a6d9d72fa7b8b4a0: Nightly time budget reached; remaining values retained
 - new-product / candidate-bb1911d918836bef9be7: Source does not state the material pack weight; listing skipped
-- new-product / candidate-bbc113676a0836c33b50: Nightly time budget reached; remaining values retained
+- new-product / candidate-123534f52c339eefcf10: Nightly time budget reached; remaining values retained
 - new-product / candidate-f8b52928ed626b3eec04: Cannot confirm that the product is a material or printer
 - new-product / candidate-31e21cf5a43dcd2c42ad: Pack weight outside the supported range
 - new-product / candidate-7b3731d2c0e8a00e0e08: Nightly time budget reached; remaining values retained
 - new-product / candidate-f4ea88278c3b6e03ec6a: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e7e04c11fb600c6a26cb: Source does not state the material pack weight; listing skipped
-- new-product / candidate-7f1055ded705dfc727ef: Nightly time budget reached; remaining values retained
+- new-product / candidate-00c2a3b33e550602ad2e: Nightly time budget reached; remaining values retained
 - new-product / candidate-397f3622667850737811: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-abc71a9063b38fea28d4: Pack weight outside the supported range
 - new-product / candidate-7d8939cd929b885c5bb6: Nightly time budget reached; remaining values retained
 - new-product / candidate-40cd4f3dc85af597088e: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d10e1861533de0779ed7: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f91a1e9d334bca75fe91: Nightly time budget reached; remaining values retained
+- new-product / candidate-ffbc62b407bdb87ddf4c: Nightly time budget reached; remaining values retained
 - new-product / candidate-291d5a8f92422711a6ec: No verified product image URL
 - new-product / candidate-4a7f5ba18e0064cf8d42: Pack weight outside the supported range
 - new-product / candidate-073a6047fc9df156d216: Nightly time budget reached; remaining values retained
 - new-product / candidate-2a557f456ab4eed3d493: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3b938f178b30755abbab: Source does not state the material pack weight; listing skipped
-- new-product / candidate-cde016025bee69d24f5a: Nightly time budget reached; remaining values retained
+- new-product / candidate-a773dc6ea6a841280b50: Nightly time budget reached; remaining values retained
 - new-product / candidate-1bde3ac2509f33038c08: No verified product image URL
 - new-product / candidate-74fe631e433221246e04: Pack weight outside the supported range
 - new-product / candidate-15415b92734d4ee8c2ac: Nightly time budget reached; remaining values retained
 - new-product / candidate-099c9025c93530502cd9: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-396f6157daaeb3c5b8d6: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f236ab6a8b262ba80806: Nightly time budget reached; remaining values retained
+- new-product / candidate-d8d4385a935e52580d86: Nightly time budget reached; remaining values retained
 - new-product / candidate-ebafb332e81e4d6a5707: No verified product image URL
 - new-product / candidate-065eb5a2265d67f1b9f4: Pack weight outside the supported range
 - new-product / candidate-bb5ea712215ce946b6f3: Nightly time budget reached; remaining values retained
 - new-product / candidate-03e8e0cbec149184b600: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b2d7df41cdaf71425d94: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-42c05ee070cd30c54716: Nightly time budget reached; remaining values retained
+- new-product / candidate-df619dc3ea38c38aacf6: Nightly time budget reached; remaining values retained
 - new-product / candidate-4da39cc9d94c906b2cb5: No verified product image URL
 - new-product / candidate-a69debb0647c702d8721: No verified product image URL
 - new-product / candidate-7c3912057e8e18d1f86d: Nightly time budget reached; remaining values retained
 - new-product / candidate-6ac42cbe4cf2881c0573: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-897290b68b6c7ed894e1: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-169a01c76e2c9287c87a: Nightly time budget reached; remaining values retained
+- new-product / candidate-b3b249103e7bb3538dde: Nightly time budget reached; remaining values retained
 - new-product / candidate-4a5fa4ce54e54ec66bdc: Pack weight is ambiguous; listing skipped
 - new-product / candidate-7e188d72855ceef6ac6c: No verified product image URL
 - new-product / candidate-2177f4aabd757213666e: Nightly time budget reached; remaining values retained
 - new-product / candidate-4acd0b11dee19ae0c671: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-84e73bf4231d5db14ec0: No verified product image URL
-- new-product / candidate-d70511bed78440d959aa: Nightly time budget reached; remaining values retained
+- new-product / candidate-06b23200c5feaa9608af: Nightly time budget reached; remaining values retained
 - new-product / candidate-12013c7d944f1567c4b5: No verified product image URL
 - new-product / candidate-d409ba791510007421ca: Pack weight outside the supported range
 - new-product / candidate-8aa5e79df4244574ef9c: Nightly time budget reached; remaining values retained
 - new-product / candidate-5cbdb52281b4cf26590b: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-040fbae274a46d716a20: No verified product image URL
-- new-product / candidate-49b0b6a755ecda57556e: Nightly time budget reached; remaining values retained
+- new-product / candidate-93fd750f87235fbc9f0e: Nightly time budget reached; remaining values retained
 - new-product / candidate-51b3a58880a42aa2be12: No verified product image URL
 - new-product / candidate-620e3d78d034ae3226b2: No verified product image URL
 - new-product / candidate-a9f30c980d2a913601f2: Nightly time budget reached; remaining values retained
 - new-product / candidate-66bb8f5150abef8740e3: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8490359567e80aae61f6: No verified product image URL
-- new-product / candidate-49cb4ca57927ac3c8e53: Nightly time budget reached; remaining values retained
+- new-product / candidate-896a43c6303ca0cc524a: Nightly time budget reached; remaining values retained
 - new-product / candidate-99699604b44a1bd53062: No verified product image URL
 - new-product / candidate-871e328ca17eb238ed70: Pack weight outside the supported range
 - new-product / candidate-aeab6f0ffec0bcadc1be: Nightly time budget reached; remaining values retained
 - new-product / candidate-574dd5c964ca44662745: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-5cf18f2612e2b3151fee: Cannot confirm that the product is a material or printer
-- new-product / candidate-3fe30b7fa31dd10283ae: Nightly time budget reached; remaining values retained
+- new-product / candidate-f063014dd5c0632409d7: Nightly time budget reached; remaining values retained
 - new-product / candidate-0908099e489576ef6b9e: No verified product image URL
 - new-product / candidate-6102ad1a874597d96f05: Pack weight outside the supported range
 - new-product / candidate-b146080ee197e23b2ae7: Nightly time budget reached; remaining values retained
 - new-product / candidate-30799b4253006e10df70: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-5e2c4ab5203867101c95: No verified product image URL
-- new-product / candidate-6cfcc19814b3c31507d5: Nightly time budget reached; remaining values retained
+- new-product / candidate-8affc0bdb5f3a091c358: Nightly time budget reached; remaining values retained
 - new-product / candidate-a3f2892c8b04172cf21c: No verified product image URL
 - new-product / candidate-6a22f7e3ef3ec4cc9304: No verified product image URL
 - new-product / candidate-988de57f480d280f7e18: Nightly time budget reached; remaining values retained
 - new-product / candidate-0ba61256e3e7533914e4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-28dccdb0dff381b670c0: Source does not state the material pack weight; listing skipped
-- new-product / candidate-486a7e2e6dc411f2d9a4: Nightly time budget reached; remaining values retained
+- new-product / candidate-b9a6909d2748aacfb533: Nightly time budget reached; remaining values retained
 - new-product / candidate-84165d372f82585c5e31: No verified product image URL
 - new-product / candidate-96feca143abec9a69fe6: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-b3ca862ea855d13ea59f: Nightly time budget reached; remaining values retained
 - new-product / candidate-716b5698e5eb11144a15: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0d157aad4ae8f62229be: Source does not state the material pack weight; listing skipped
-- new-product / candidate-34ad3c650a8b8e98e7aa: Nightly time budget reached; remaining values retained
+- new-product / candidate-9088f17f35399a87a9e1: Nightly time budget reached; remaining values retained
 - new-product / candidate-71d7f843d65f17961f35: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-f13af1f3e9de488fd0a5: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-17a9d5911f457a8d2122: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-ff3104527c622b63a320: Nightly time budget reached; remaining values retained
 - new-product / candidate-49568bc3ffce4106eb4f: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-dab9111025d6b42858f1: Source does not state the material pack weight; listing skipped
-- new-product / candidate-75c274802cdb8b86b280: Nightly time budget reached; remaining values retained
-- new-product / candidate-feacddab6119281a2a89: Nightly time budget reached; remaining values retained
-- new-product / candidate-728761a59c2a93d4de4b: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-6bdcbcc2f793de8a20e5: Nightly time budget reached; remaining values retained
+- new-product / candidate-4c5dbc99788a4afda2e0: Nightly time budget reached; remaining values retained
+- new-product / candidate-24b8e3c8a6f610a76a08: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7a9b2e90e610a4e8a96a: Nightly time budget reached; remaining values retained
 - new-product / candidate-404f72a0f4d7099f41e6: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-89d57b8522bc5bf89fba: Source does not state the material pack weight; listing skipped
-- new-product / candidate-fdeefe06d7201143a475: Nightly time budget reached; remaining values retained
-- new-product / candidate-39224bf55b353bf99c99: Nightly time budget reached; remaining values retained
+- new-product / candidate-4b207ddc7f42540c941d: Nightly time budget reached; remaining values retained
+- new-product / candidate-c04ed93a13f6b59c88ff: Nightly time budget reached; remaining values retained
 - new-product / candidate-0fec11d1d04a822d857c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a54d5eeeb4b6fa0a0b2f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-20d6b552abc71618c70e: Source does not state the material pack weight; listing skipped
-- new-product / candidate-2c01dbeab81c18d32dc7: Nightly time budget reached; remaining values retained
-- new-product / candidate-7ff9bd9ceb6d6f7c9ac7: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-b5784ab169e5a102c3c0: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-47a997a2e9cb99ddcb30: Nightly time budget reached; remaining values retained
+- new-product / candidate-1dfb96a248b5db33fe0b: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-34f19a2f520c35f22476: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-0589712ebf0f7a3776d4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8b4be3e7450840bef838: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f23dc012bf344ddee154: Nightly time budget reached; remaining values retained
-- new-product / candidate-82168e1644b114b50894: Source does not state the material pack weight; listing skipped
-- new-product / candidate-489eccaa4bc33a18ff56: Source does not state the material pack weight; listing skipped
+- new-product / candidate-1212be291d24af1b64ed: Nightly time budget reached; remaining values retained
+- new-product / candidate-b7b82957d9e7356d5876: Source does not state the material pack weight; listing skipped
+- new-product / candidate-972cba4fa698a5128af9: Source does not state the material pack weight; listing skipped
 - new-product / candidate-685ce6906121f449f5ed: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-677532f3ef735bdd05d5: Source does not state the material pack weight; listing skipped
-- new-product / candidate-031b54d41082a977d503: Nightly time budget reached; remaining values retained
-- new-product / candidate-a15702565d0583420e5e: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-7555828e9dba63e0d7c7: Nightly time budget reached; remaining values retained
+- new-product / candidate-8dc7f8420da0c1a2b707: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-165657b3a050c746e97b: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-d9d1e599d6eb1c40a2e4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-3dc09920e79d23ff0a0b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-9af231ab2a46ee1e4be8: Nightly time budget reached; remaining values retained
-- new-product / candidate-53afafba08e1af8827ad: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-4fe6e9c78f57aafd4e4f: Nightly time budget reached; remaining values retained
+- new-product / candidate-fe47ed697c1831977d18: Source does not state the material pack weight; listing skipped
 - new-product / candidate-08cd8e0d89d1ce0c80d8: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-9cc44b0fce00da06036d: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7018f92882db8555049b: No verified product image URL
-- new-product / candidate-f49df8852874c142fd46: Nightly time budget reached; remaining values retained
-- new-product / candidate-d9e1587259a092803bbb: Source does not state the material pack weight; listing skipped
+- new-product / candidate-07c7ee52429ec37ec590: Nightly time budget reached; remaining values retained
+- new-product / candidate-762f2a43f2b832920454: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-44f385a42af295a76730: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-04bfadb256c4801bd8ba: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-40389e056cb5d200fa60: No verified product image URL
-- new-product / candidate-4358e78249cc893554ff: Nightly time budget reached; remaining values retained
-- new-product / candidate-31c77bf42788714e530c: No verified product image URL
+- new-product / candidate-0b5e0ff5cf50289ebd91: Nightly time budget reached; remaining values retained
+- new-product / candidate-38cfe4dd791d2aa74a63: No verified product image URL
 - new-product / candidate-a14a2d450d2503bc37cd: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e66c4822f5fb03078209: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c3a4275960fc62d1cb7c: Cannot confirm that the product is a material or printer
-- new-product / candidate-28dca206f68d7b30c4f6: Nightly time budget reached; remaining values retained
-- new-product / candidate-75a2426554394fb4599c: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-db63dd7a4192acd7bc8f: Nightly time budget reached; remaining values retained
+- new-product / candidate-fb8086d4e4dd08cc4297: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-65d61d668f4f9cefaa9e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-774cd9fda4e61f8a0512: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-51c30e4cf42442c37030: No verified product image URL
-- new-product / candidate-8478f8f3e14b0079f2d7: Nightly time budget reached; remaining values retained
-- new-product / candidate-b11c3d3ef2146e0271a6: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-96f3049c81de462779a2: Nightly time budget reached; remaining values retained
+- new-product / candidate-9b2f8fd9c3347acf35e0: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-876e2db13a6ce54359c7: Source does not state the material pack weight; listing skipped
 - new-product / candidate-693d6efd9fccd8947b20: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6946bb8d44a0826124ed: Source does not state the material pack weight; listing skipped
-- new-product / candidate-2aa11ed988d228ab71f6: Nightly time budget reached; remaining values retained
-- new-product / candidate-aa8b6f33ff9f1b53d556: Source does not state the material pack weight; listing skipped
-- new-product / candidate-7df4a817ba49a9848f00: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-029593eb647cc8c96709: Nightly time budget reached; remaining values retained
+- new-product / candidate-06ae694c593710cc2089: Source does not state the material pack weight; listing skipped
+- new-product / candidate-47f9747d8445f92071ad: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-589e6870d3cbb2a05851: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-fa57f8625c8df5a36373: Source does not state the material pack weight; listing skipped
-- new-product / candidate-94c6d86a693b3aafbf27: Nightly time budget reached; remaining values retained
-- new-product / candidate-8e747389b807c3f805dd: Source does not state the material pack weight; listing skipped
-- new-product / candidate-6b86e5c60a28424e0e3b: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-39788008c8bb6d850630: Nightly time budget reached; remaining values retained
+- new-product / candidate-aae102a1deac47864e6b: Source does not state the material pack weight; listing skipped
+- new-product / candidate-06f78cd7baec8689a4e9: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b8b4e689689ffc45abd1: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e088199f3cc5c7b97edd: Source does not state the material pack weight; listing skipped
-- new-product / candidate-219f8fc3170d49b405be: Nightly time budget reached; remaining values retained
-- new-product / candidate-d69c30a385db5b4c624c: Source does not state the material pack weight; listing skipped
-- new-product / candidate-9cedb60bea4c5a3c45be: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-2f9cf1cb6821622dc135: Nightly time budget reached; remaining values retained
+- new-product / candidate-e26c76728d47bcb29680: Source does not state the material pack weight; listing skipped
+- new-product / candidate-c3396d50a70f6e5ccc86: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-dcb33189eabac6bd10cb: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b7b6f1e9fb1aec99ca8a: Source does not state the material pack weight; listing skipped
-- new-product / candidate-04f9ce856672ce3e6402: Nightly time budget reached; remaining values retained
+- new-product / candidate-6d622b72b77d67d98112: Nightly time budget reached; remaining values retained
 - new-product / candidate-5d419515000c6fd7d8a1: Source does not state the material pack weight; listing skipped
-- new-product / candidate-676a480352590e864f53: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-6d481b9ca8cbea54c11e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-797fc29a150cd244b5e7: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c0c8776d44dfd7a402c0: Source does not state the material pack weight; listing skipped
-- new-product / candidate-4865e2054df19bd911e8: Nightly time budget reached; remaining values retained
+- new-product / candidate-6fb5f05885fd47991aec: Nightly time budget reached; remaining values retained
 - new-product / candidate-5502c39c3852ce338033: Source does not state the material pack weight; listing skipped
-- new-product / candidate-b5e685ab8c3867109dcc: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-416268e835f4fb078b27: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-5c984f0cd3fdc0cb7f31: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0bf55065a2517ec452b1: Source does not state the material pack weight; listing skipped
-- new-product / candidate-a7a177d5061618a6f35d: Nightly time budget reached; remaining values retained
+- new-product / candidate-40ec9c93d8e346db1481: Nightly time budget reached; remaining values retained
 - new-product / candidate-ff6539216748bccfda06: Source does not state the material pack weight; listing skipped
-- new-product / candidate-8743a41eae23b00023b7: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-940286a0803f1f612c8a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b0e55ca1988be03753cc: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bb1911d918836bef9be7: Source does not state the material pack weight; listing skipped
-- new-product / candidate-b8e5780508d659007132: Nightly time budget reached; remaining values retained
+- new-product / candidate-07344f880b4eb18318e4: Nightly time budget reached; remaining values retained
 - new-product / candidate-69e1bb131d902f291b08: Source does not state the material pack weight; listing skipped
-- new-product / candidate-5bddd41eae5fdcf7598e: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-809279eacdaac88669fc: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-aa73c4b828dadf358158: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a5bc33d5d82501f717a1: No verified product image URL
-- new-product / candidate-caf003366e40b89dee1f: Nightly time budget reached; remaining values retained
+- new-product / candidate-a2c48c8abbb856d31e5b: Nightly time budget reached; remaining values retained
 - new-product / candidate-206d3be2667044213544: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-7a007a1cf470a311fc61: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-cc6fde485da17154eccc: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bfe467beb2e325c3dea8: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-2e05cd6040ce09589af7: No verified product image URL
-- new-product / candidate-995b2cf7c0d0647ddf62: Nightly time budget reached; remaining values retained
+- new-product / candidate-3637f5893709271346cd: Nightly time budget reached; remaining values retained
 - new-product / candidate-eff4206a4d0453dbf506: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f633aed88faa6aa03e38: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-707c8e78f2ce4f105412: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-758b81986c3a5a2e66fd: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-c36cfe410fdb7d65765f: Cannot confirm that the product is a material or printer
-- new-product / candidate-8c8ff6af479d434c51da: Nightly time budget reached; remaining values retained
+- new-product / candidate-a275f34e234e3dc1163d: Nightly time budget reached; remaining values retained
 - new-product / candidate-dc870c028fcb8dc5a5df: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-cddd51a1367f11cd4402: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-0591c21ab45278252a10: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-bac5769ef22924cce639: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-b16cab0fa3f85c5919b9: No verified product image URL
-- new-product / candidate-3414625235b2da918852: Nightly time budget reached; remaining values retained
+- new-product / candidate-a8dd56fb2df5a0186db4: Nightly time budget reached; remaining values retained
 - new-product / candidate-5f02637780a36a2d1899: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-4a3517498225ff75afad: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-0f1dec51325c85a3e4ad: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-188650da393284f1ed73: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-27fc967c2c0a58920c37: Source does not state the material pack weight; listing skipped
-- new-product / candidate-467872a01dee16e7c37f: Nightly time budget reached; remaining values retained
+- new-product / candidate-0304e7478b2803537612: Nightly time budget reached; remaining values retained
 - new-product / candidate-711a27cb0e2958b0b644: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-28bd66b426ab04b9c2f8: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-f60b3d66903bd6aae373: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-0c5a6d0c24daee89bf97: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-7e7e523a9196a0526ae3: Source does not state the material pack weight; listing skipped
-- new-product / candidate-4901ecad286ae7c05ebf: Nightly time budget reached; remaining values retained
+- new-product / candidate-3d60a8ab357e64a6428a: Nightly time budget reached; remaining values retained
 - new-product / candidate-2d52ddec45ea55d1d80b: No verified product image URL
-- new-product / candidate-c26870f56874ac2f6889: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-1beafc80d6b1d3d15e6a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-d645f1cd020fb1bab1c5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-516974d8c9c741fe26de: Source does not state the material pack weight; listing skipped
-- new-product / candidate-d152d75d0b95bfbad458: Nightly time budget reached; remaining values retained
+- new-product / candidate-473e3e4ec1fc0113871e: Nightly time budget reached; remaining values retained
 - new-product / candidate-ae8c4e066fd878dc4563: Source does not state the material pack weight; listing skipped
-- new-product / candidate-7f1ef34e7373e31048dd: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-d00dd5e9e4dd8b659147: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e1321de48293f1908ef5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-5da6ec5f2d2373d7b9bf: Source does not state the material pack weight; listing skipped
-- new-product / candidate-8cb23ded547e1252d5a4: Nightly time budget reached; remaining values retained
+- new-product / candidate-ceefb41c4ff14a81e10c: Nightly time budget reached; remaining values retained
 - new-product / candidate-60528a99dad457792948: Source does not state the material pack weight; listing skipped
-- new-product / candidate-865f96b5e585a998f1bb: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-31928cd70632f8de114a: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-42ec851ee9fdce4479ba: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-422d5fe4fc43f0e55186: Source does not state the material pack weight; listing skipped
-- new-product / candidate-0af437140aea8b5d92ce: Nightly time budget reached; remaining values retained
+- new-product / candidate-adaa92533c2ff1024198: Nightly time budget reached; remaining values retained
 - new-product / candidate-a6a1eb6c445ef429dd2b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-5f3bf390c8a3f2d23f06: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-2c9ae34af933cd2afcf5: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f1399cd96ae3da8c1eab: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8b4be3e7450840bef838: Source does not state the material pack weight; listing skipped
-- new-product / candidate-1f23253da9a9d367b5f1: Nightly time budget reached; remaining values retained
+- new-product / candidate-9c0ff22d455e5fe914c9: Nightly time budget reached; remaining values retained
 - new-product / candidate-191f94ea2533b2ece370: Source does not state the material pack weight; listing skipped
-- new-product / candidate-74896be4adff8180d99a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-2c140576c4c9693ff27a: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e42c6eadc005d9cfa6e8: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-db7543b5945362643cda: No verified product image URL
-- new-product / candidate-0e5980365070dd2d9495: Nightly time budget reached; remaining values retained
+- new-product / candidate-b0cbaf361e958a68f918: Nightly time budget reached; remaining values retained
 - new-product / candidate-bbd095223fefe0742ee5: Source does not state the material pack weight; listing skipped
-- new-product / candidate-65e6f19a083b31441ac3: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-cb48a3c1ba1c141f6915: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f205b27d1aaebd06c027: No verified product image URL
-- new-product / candidate-8891c8ac99c1c2b706d4: Nightly time budget reached; remaining values retained
+- new-product / candidate-7d0610814d29771d374f: Nightly time budget reached; remaining values retained
 - new-product / candidate-0dc89928ff8a7b0533e4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-3b8f8848978c958f9962: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-65e6f19a083b31441ac3: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e42ca32d270c3e0e5901: Cannot confirm that the product is a material or printer
-- new-product / candidate-422e6e6c066c21dc1e8c: Nightly time budget reached; remaining values retained
+- new-product / candidate-9b83afce18bc5c081efd: Nightly time budget reached; remaining values retained
 - new-product / candidate-8a482b7450ce1025b6e2: Source does not state the material pack weight; listing skipped
-- new-product / candidate-b9ae04d1467f170a7da7: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-960e927e8f91b64e6e7e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-51c30e4cf42442c37030: No verified product image URL
-- new-product / candidate-d3137eabe163051f5aad: Nightly time budget reached; remaining values retained
+- new-product / candidate-057945d7208374013d33: Nightly time budget reached; remaining values retained
 - new-product / candidate-d3d7c590b6f3153989ef: Source does not state the material pack weight; listing skipped
-- new-product / candidate-d040db12d6e922d926b1: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-856714b8cefb1dddcfdb: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-150cbc0f86310251af99: Source does not state the material pack weight; listing skipped
-- new-product / candidate-943267cb8fa9749e963a: Nightly time budget reached; remaining values retained
+- new-product / candidate-be7b31dee6a898033b44: Nightly time budget reached; remaining values retained
 - new-product / candidate-83361280b7fc5255a6d3: Source does not state the material pack weight; listing skipped
-- new-product / candidate-b5ff7e21c4adb312af02: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-a5aa2cb92cd80f803a4a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-74f7f9bd6191e2c8d797: Source does not state the material pack weight; listing skipped
-- new-product / candidate-509d53cd4c6c9a37f4cd: Nightly time budget reached; remaining values retained
+- new-product / candidate-e29bb5dd115ce7ee39b6: Nightly time budget reached; remaining values retained
 - new-product / candidate-2cf4fb24cfed5fbf889b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-3c509e2e4b3960e7180a: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-fdd64775217c670fe619: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f3fa123099cf135ae147: Source does not state the material pack weight; listing skipped
-- new-product / candidate-4bde5bd2bb12526aa503: Nightly time budget reached; remaining values retained
+- new-product / candidate-e3c8be54499c5ee1d460: Nightly time budget reached; remaining values retained
 - new-product / candidate-b3d7b405c3f4af05347a: Source does not state the material pack weight; listing skipped
-- new-product / candidate-31fd9b395897cdbbaf80: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-4ec29cad1745fb3176e7: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-a9eb85694339000d306f: Source does not state the material pack weight; listing skipped
-- new-product / candidate-653bcd14ef9015a76fc4: Nightly time budget reached; remaining values retained
+- new-product / candidate-c29888182122a6d10d86: Nightly time budget reached; remaining values retained
 - new-product / candidate-d71c9092d4303b3ec498: Source does not state the material pack weight; listing skipped
-- new-product / candidate-60fbb3e70efbaadf65f3: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-f2f0c352b04e92958ed4: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-117ef85b19e561b8198b: No verified product image URL
-- new-product / candidate-91aa3fa3813340690c2a: Nightly time budget reached; remaining values retained
+- new-product / candidate-c2d39aa2d3dab920c400: Nightly time budget reached; remaining values retained
 - new-product / candidate-ddca876013bebc2eb018: Source does not state the material pack weight; listing skipped
-- new-product / candidate-71f34e185eccbc6d6593: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-54b24049f564579c248a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-84434963cb9903b537c4: No verified product image URL
-- new-product / candidate-9e891ad42a2260b73970: Nightly time budget reached; remaining values retained
+- new-product / candidate-ce84c7da82444cd7375f: Nightly time budget reached; remaining values retained
 - new-product / candidate-af2bfb18a9ce67e535d4: No verified product image URL
-- new-product / candidate-57a9a72c5bd9f1021b3f: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-28be037bbb21086c8d4c: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-afe136c84e0ef50cc338: Cannot confirm that the product is a material or printer
-- new-product / candidate-0a79a946115c408ee9ac: Nightly time budget reached; remaining values retained
+- new-product / candidate-0b9f1481c69afeb2b233: Nightly time budget reached; remaining values retained
 - new-product / candidate-ad714d865f6ace820b1f: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-f18eb964a10b5b2feb0b: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-d18711ca1254592a74a7: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-18ccb23b7471af5734a4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-7b5bf094b0acd1ee581e: Nightly time budget reached; remaining values retained
-- new-product / candidate-02e2e9d4f2295e17a96d: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-22f1598d89ce2137191c: Nightly time budget reached; remaining values retained
+- new-product / candidate-824da648687635c49e09: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-320bf3eb1697f843e18b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-6284532cad20370f4070: Nightly time budget reached; remaining values retained
-- new-product / candidate-d00e4f51e2222bf51f15: Nightly time budget reached; remaining values retained
-- new-product / candidate-10fc6cadb34b177d616f: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-43d6a2f3ac1ce9cf1723: Nightly time budget reached; remaining values retained
+- new-product / candidate-6dc6e9ac8926c98ef018: Nightly time budget reached; remaining values retained
+- new-product / candidate-e2f9489d93b745f83e12: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-8522cd5647ff677f8651: Source does not state the material pack weight; listing skipped
-- new-product / candidate-0049883f6ca97cc05339: Nightly time budget reached; remaining values retained
+- new-product / candidate-714061cc7608553c0adb: Nightly time budget reached; remaining values retained
 - new-product / candidate-41173ede1f8375dad94c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-5cf5e0effb5953ede865: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-392058d18379d314b779: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-94afede683a826e088a4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-c8ab05304b47d872bee4: Nightly time budget reached; remaining values retained
-- new-product / candidate-b33f83ab1c0b8adc2e2e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-13debcb5e3e6325247d6: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-2c42c91c6171c8b860a9: Nightly time budget reached; remaining values retained
+- new-product / candidate-624c4081e00a7110f149: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-53990cfb72cab53042c5: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-afcd98f9bf3847678fe2: No verified product image URL
-- new-product / candidate-0dfbda2f23bcc4ff50e7: Nightly time budget reached; remaining values retained
-- new-product / candidate-bc87857e971c1fd46363: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0676dcccdb8dd078fff8: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-41ff73b5f74dc6a92681: Nightly time budget reached; remaining values retained
+- new-product / candidate-6e353a4e8ca8ef016ea6: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-1b659ef3eb2d92af3669: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-263edf7db2730c9e30bb: Cannot confirm that the product is a material or printer
-- new-product / candidate-2ef422fc5a42cb8e96c3: Nightly time budget reached; remaining values retained
-- new-product / candidate-fa96312432ce4db7b4a1: Pack weight is ambiguous; listing skipped
-- new-product / candidate-9748d96f1c4c7d28c054: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-89a760e7e2c416418b84: Nightly time budget reached; remaining values retained
+- new-product / candidate-9677bf52abd6af390ed4: No verified product image URL
+- new-product / candidate-d7f2a311a672f93d03ef: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-cbcdb800c4e7bc56f6b9: Source does not state the material pack weight; listing skipped
-- new-product / candidate-afa03ce2a4813917523b: Nightly time budget reached; remaining values retained
-- new-product / candidate-3c2de2e3056a7aea4744: No verified product image URL
-- new-product / candidate-e6a46026d93a4879f574: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-8e65f8b7bc0f27a2f72e: Nightly time budget reached; remaining values retained
+- new-product / candidate-fa96312432ce4db7b4a1: Pack weight is ambiguous; listing skipped
+- new-product / candidate-f7249a7acb731a559919: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-70f7a2ba756a94301190: Source does not state the material pack weight; listing skipped
-- new-product / candidate-0b6800a2b8d300503779: Nightly time budget reached; remaining values retained
+- new-product / candidate-1af15a8c9698f1e26d56: Nightly time budget reached; remaining values retained
 - new-product / candidate-a18b9ec716e3ef1e32b3: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-45df341afe3758a5c5e9: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-48a6194b85f9fca2f154: Source does not state the material pack weight; listing skipped
-- new-product / candidate-6de2ae043c42181bdd35: Nightly time budget reached; remaining values retained
-- new-product / candidate-4142c361e09c9fcca462: Cannot confirm that the product is a material or printer
 - new-product / candidate-d00ae2a76fb4f35186b0: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-84434963cb9903b537c4: No verified product image URL
-- new-product / candidate-0579ead8905a5cdad703: Nightly time budget reached; remaining values retained
-- new-product / candidate-1ab23978328a1575c4da: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-48a6194b85f9fca2f154: Source does not state the material pack weight; listing skipped
+- new-product / candidate-3215168b70fefd7ace84: Nightly time budget reached; remaining values retained
+- new-product / candidate-23b0dcd87d99cc2eb269: Cannot confirm that the product is a material or printer
 - new-product / candidate-857b3877986310b426a0: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-84434963cb9903b537c4: No verified product image URL
+- new-product / candidate-1f0474afcd5220f5363b: Nightly time budget reached; remaining values retained
+- new-product / candidate-fa307ccc97ce65f8ec16: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-a345473f7a1760177441: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4854ed193af67cd99495: Source does not state the material pack weight; listing skipped
-- new-product / candidate-56136db7f7c55f68fe25: Nightly time budget reached; remaining values retained
-- new-product / candidate-ccf2a6522e670e3a35f7: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-7850725dd3f00f80e7ef: Nightly time budget reached; remaining values retained
+- new-product / candidate-32f447d9c953157fd8e7: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c283486bf4ee82f766ed: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-e8300985d01646302a3b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-feef7b55a01befa66b82: Nightly time budget reached; remaining values retained
-- new-product / candidate-1b959d57896a98002105: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c7ecb0d05c98dca8b17f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-66f852f23752ed67b6fb: Nightly time budget reached; remaining values retained
+- new-product / candidate-046158fb1854f6b6f6f6: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e6a46026d93a4879f574: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-4a4d12d2e55ca021d2ed: Source does not state the material pack weight; listing skipped
-- new-product / candidate-83ca1e22a37148fb8656: Nightly time budget reached; remaining values retained
+- new-product / candidate-36036483e2f1489bbc36: Nightly time budget reached; remaining values retained
 - new-product / candidate-2cb5d2a86b4e692ca05c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ee83335c1e54b23dd57a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c7ecb0d05c98dca8b17f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-0e7c57b6dc8db6568642: Source does not state the material pack weight; listing skipped
-- new-product / candidate-8bde32d2d8eccadf00d0: Nightly time budget reached; remaining values retained
+- new-product / candidate-65be23411baf2a34108e: Nightly time budget reached; remaining values retained
 - new-product / candidate-7574a0dad2265a52711c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c3ca0e496dce7c168819: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-ee83335c1e54b23dd57a: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-00a875fc6088a32710e1: Source does not state the material pack weight; listing skipped
-- new-product / candidate-229cf8d89480c09bad7e: Nightly time budget reached; remaining values retained
+- new-product / candidate-fea830abb11149daae57: Nightly time budget reached; remaining values retained
 - new-product / candidate-0f6a0cbc8dcb23f2ba2e: Cannot confirm that the product is a material or printer
-- new-product / candidate-e11f5e6441f84ac5e02f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c3ca0e496dce7c168819: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-441fb48bb80567cfa6db: Source does not state the material pack weight; listing skipped
-- new-product / candidate-de8b70b466d4c1e9e7cb: Nightly time budget reached; remaining values retained
+- new-product / candidate-948462cc5373f2728dbd: Nightly time budget reached; remaining values retained
 - new-product / candidate-b4a20a0d12b6942f1358: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-72c004a9f3d051d8bb7b: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e11f5e6441f84ac5e02f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-850f09239873396923c6: Source does not state the material pack weight; listing skipped
-- new-product / candidate-0beb7ba8c03c2f0365cd: Nightly time budget reached; remaining values retained
+- new-product / candidate-8ffa1e32da4ac6d2fc2e: Nightly time budget reached; remaining values retained
 - new-product / candidate-e0fa1d31f71d69c9129f: No verified product image URL
 - new-product / candidate-f0a4ca196d834b0cd613: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-ee712d20e65cd0479d16: Source does not state the material pack weight; listing skipped
-- new-product / candidate-2193fc246c00248131ea: Nightly time budget reached; remaining values retained
+- new-product / candidate-b7466104d30bc6973712: Nightly time budget reached; remaining values retained
 - new-product / candidate-063dbcdc9e291aae2dd7: No verified product image URL
 - new-product / candidate-c36453033169fdadad45: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-2cd8d60828277a820018: Source does not state the material pack weight; listing skipped
-- new-product / candidate-70e2fdebcbf237e64233: Nightly time budget reached; remaining values retained
+- new-product / candidate-583cd65f2ae777e17278: Nightly time budget reached; remaining values retained
 - new-product / candidate-9e004f1c313d19769036: No verified product image URL
 - new-product / candidate-045035e7e3b33fd42ef3: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-6b42bed2124b6c5d8761: Source does not state the material pack weight; listing skipped
-- new-product / candidate-d3202e045ba1fa650b97: Nightly time budget reached; remaining values retained
+- new-product / candidate-e3e835898e04134535d8: Nightly time budget reached; remaining values retained
 - new-product / candidate-c3816a7b733db3388ebc: No verified product image URL
 - new-product / candidate-6220f2cb7a8fd1f59f63: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-79add83e77513618c085: Source does not state the material pack weight; listing skipped
-- new-product / candidate-0d506df4fc3c05ef770d: Nightly time budget reached; remaining values retained
+- new-product / candidate-60db9da5d8cb7ca3b1ea: Nightly time budget reached; remaining values retained
 - new-product / candidate-44291b5c33b7afb19589: Pack weight is ambiguous; listing skipped
 - new-product / candidate-6ae6884364216fb7b6f4: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-2e4985e14d1ecabe9a36: Source does not state the material pack weight; listing skipped
-- new-product / candidate-37dafe21c10aff5ae845: Nightly time budget reached; remaining values retained
+- new-product / candidate-2c8bdfe353933a43ca99: Nightly time budget reached; remaining values retained
 - new-product / candidate-7731a9043ff7f8990fb3: No verified product image URL
 - new-product / candidate-b4c929f64316efd0738a: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-14c85bef7f3b5d497f9f: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f4bd292e2529a9c46ff3: Nightly time budget reached; remaining values retained
+- new-product / candidate-150857d1a70f75eb0a60: Nightly time budget reached; remaining values retained
 - new-product / candidate-ef8a58728033d5ebadf6: No verified product image URL
 - new-product / candidate-e3fb406b13d187c2f4fa: Accessories and spare parts are not printers or printing materials
 - new-product / candidate-f94885149856eaacc0eb: Source does not state the material pack weight; listing skipped
-- new-product / candidate-3048b9f2758153066ec2: Nightly time budget reached; remaining values retained
+- new-product / candidate-af2d558e69812906e99a: Nightly time budget reached; remaining values retained
 - new-product / candidate-9699e6ae48fcc2ca3e44: No verified product image URL
 - new-product / candidate-eab1b13172f0ae5eccd7: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-83f4e326358170f00a41: Nightly time budget reached; remaining values retained
+- new-product / candidate-b72dfb6b7b89655f78f9: Nightly time budget reached; remaining values retained
 - new-product / candidate-3c6950bdd47c886e0794: No verified product image URL
 - new-product / candidate-69757a5315e186a6599d: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-a0e399eaa35a0f143e5d: Nightly time budget reached; remaining values retained
+- new-product / candidate-c1ee23865c71f4136817: Nightly time budget reached; remaining values retained
 - new-product / candidate-bc258083ed95b2d9605e: No verified product image URL
 - new-product / candidate-29a5fb0318a5cd2f9509: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-91b8683209f970fcb13c: Nightly time budget reached; remaining values retained
+- new-product / candidate-b8dc74a146ce14af60c4: Nightly time budget reached; remaining values retained
 - new-product / candidate-aabeecad26fad2d81bcf: No verified product image URL
 - new-product / candidate-6f5c5a95e992223e0a2b: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-8d535f0291586a3e5c6b: Nightly time budget reached; remaining values retained
+- new-product / candidate-99b7547ceca69b547dff: Nightly time budget reached; remaining values retained
 - new-product / candidate-af926614f28c02c30d0e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-602958f07a3ecaf46d84: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-e401dd2b894c94fea332: Nightly time budget reached; remaining values retained
-- new-product / candidate-7013b168cff55024045f: Nightly time budget reached; remaining values retained
+- new-product / candidate-27f8dc2f3d134f45e674: Nightly time budget reached; remaining values retained
+- new-product / candidate-be1b73a76a8d68156883: Nightly time budget reached; remaining values retained
 - new-product / candidate-92a4586f94c3a43fb004: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-246a11aa1d53331d3492: Nightly time budget reached; remaining values retained
-- new-product / candidate-d81f5761b66c6d2f1f36: Nightly time budget reached; remaining values retained
+- new-product / candidate-d0ab25cb1dcc5c66c7a6: Nightly time budget reached; remaining values retained
+- new-product / candidate-1c1f626b52399c5d6d07: Nightly time budget reached; remaining values retained
 - new-product / candidate-2789d5e968b93199adf5: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-6cfee9f664df9be41ac1: Nightly time budget reached; remaining values retained
-- new-product / candidate-b8ef25adda0c49b70713: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-a411bb7f328340f07024: Nightly time budget reached; remaining values retained
+- new-product / candidate-dae793899d60ad3a9be8: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-ae3c2e7b7e80bcb5e1e3: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-d7345b6396f25df0b78f: Nightly time budget reached; remaining values retained
-- new-product / candidate-28ea63d34663f7b0c11b: Source does not state the material pack weight; listing skipped
+- new-product / candidate-f267dc72063496ef05f8: Nightly time budget reached; remaining values retained
+- new-product / candidate-97270fe702a0570f2170: Source does not state the material pack weight; listing skipped
 - new-product / candidate-d33b001aca52b9ca5cc8: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-107da0f9232925c5b253: Nightly time budget reached; remaining values retained
-- new-product / candidate-953e5181b6426dfd5065: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e724d50b3ac504481613: Nightly time budget reached; remaining values retained
+- new-product / candidate-3818454c9152b46d8ca9: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7ea6cbeff5eba7e57c13: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-f6dada6ea57b0caf4c7f: Nightly time budget reached; remaining values retained
-- new-product / candidate-ee7962ccab363f7b8ed2: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-897ff3d55f1ee886c470: Nightly time budget reached; remaining values retained
+- new-product / candidate-eefe9e642346c3b6116b: Source does not state the material pack weight; listing skipped
 - new-product / candidate-048b2e312e47ea3ccd03: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-a2e1cbac3d557fb33eea: Nightly time budget reached; remaining values retained
-- new-product / candidate-b1e37676dcc4e41b6dc2: Source does not state the material pack weight; listing skipped
+- new-product / candidate-a7650d2365c065f5d1d8: Nightly time budget reached; remaining values retained
+- new-product / candidate-b81caa5efdb417ffb7bf: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-407dbf7477b3769647e4: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-9c93a843572e60d3ec65: Nightly time budget reached; remaining values retained
-- new-product / candidate-32345bfd2e75627672a5: No verified product image URL
+- new-product / candidate-1b4a896a8685f012f951: Nightly time budget reached; remaining values retained
+- new-product / candidate-38d37a8e52bbc00016d1: No verified product image URL
 - new-product / candidate-589d0452fb29a61499be: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-5416ac65168b7bdff1d8: Nightly time budget reached; remaining values retained
-- new-product / candidate-c4e5d2a28b7fd05beb94: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-7fafbb4264f094db13de: Nightly time budget reached; remaining values retained
+- new-product / candidate-873cd3c3d723f2e905a1: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-12ada28306aac061a645: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-45aaac5ae699bb5b5eed: Nightly time budget reached; remaining values retained
-- new-product / candidate-2df43d0a597833139927: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-606489d214a768b19169: Nightly time budget reached; remaining values retained
+- new-product / candidate-c3a30bf561031d5b5ad6: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-de4699669cc52dd184d7: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-aea3d1170b42bb06889e: Nightly time budget reached; remaining values retained
-- new-product / candidate-09c1126dcd0ab4097bc3: Source does not state the material pack weight; listing skipped
+- new-product / candidate-4c7d1cf8eb01520c8dc9: Nightly time budget reached; remaining values retained
+- new-product / candidate-6e0e1ed8c7adc8e84538: Source does not state the material pack weight; listing skipped
 - new-product / candidate-39c2d2de3a263e4b2bd3: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-6035f0ca90efea784018: Nightly time budget reached; remaining values retained
+- new-product / candidate-c1014059f94e270d0396: Nightly time budget reached; remaining values retained
 - new-product / candidate-98211a321d7076507513: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ab66179eaa5673ca737a: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-7bd3b3eb95069d190a36: Nightly time budget reached; remaining values retained
-- new-product / candidate-ed8855f07abf6d0934a6: Source does not state the material pack weight; listing skipped
+- new-product / candidate-e4df853c6ca05445a22f: Nightly time budget reached; remaining values retained
+- new-product / candidate-4c5a958cd1ea5a42d782: Source does not state the material pack weight; listing skipped
 - new-product / candidate-0f9985ceba0f6ae24d23: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-75ac9449a990f75be80d: Nightly time budget reached; remaining values retained
+- new-product / candidate-4f06ce9a6ecbccc60207: Nightly time budget reached; remaining values retained
 - new-product / candidate-ea28b38952e35873d8da: Source does not state the material pack weight; listing skipped
 - new-product / candidate-5f95f0a26033d00ca95e: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-05a9972a57eaf333e0f0: Nightly time budget reached; remaining values retained
+- new-product / candidate-87030a9ad84b2eb7fe7f: Nightly time budget reached; remaining values retained
 - new-product / candidate-e202d6520a6577211cd8: Source does not state the material pack weight; listing skipped
 - new-product / candidate-12bb361dc516d3b1e938: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-c03f09ef20c8642fd509: Nightly time budget reached; remaining values retained
+- new-product / candidate-ed17431532cc1ae2a015: Nightly time budget reached; remaining values retained
 - new-product / candidate-e1304460f444a6cb82e9: Source does not state the material pack weight; listing skipped
 - new-product / candidate-43de9c1eb490b86f710c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-965f10f5a756b136d5b4: Nightly time budget reached; remaining values retained
+- new-product / candidate-110aef23e1dd5b5fd44e: Nightly time budget reached; remaining values retained
 - new-product / candidate-38e92cb1d264102063fa: Source does not state the material pack weight; listing skipped
 - new-product / candidate-c713acf427d4a560ed38: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-d122f044dfa8c4450aea: Nightly time budget reached; remaining values retained
+- new-product / candidate-ba9ebae6404ef45fb4b4: Nightly time budget reached; remaining values retained
 - new-product / candidate-84c1c90423fc2ae4b6b0: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b344b97f6b4f67f06797: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-31b040da223a24f4f62b: Nightly time budget reached; remaining values retained
+- new-product / candidate-8a6db99a7427244fc751: Nightly time budget reached; remaining values retained
 - new-product / candidate-597a6bd41f309dd8c904: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c675400a963eb010117d: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-59b30b4dee90d1c5af74: Nightly time budget reached; remaining values retained
+- new-product / candidate-43cd19e525a96c06d0eb: Nightly time budget reached; remaining values retained
 - new-product / candidate-041cd129eb9ec964f32c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-51543a0b27a43759f55a: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-6228d470c4deda500c00: Nightly time budget reached; remaining values retained
+- new-product / candidate-d95f001b27ea014b0353: Nightly time budget reached; remaining values retained
 - new-product / candidate-4b24dbde8147c1eb7acc: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f764ed0f0634ac84ab4d: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-a00eb358599dc6e66620: Nightly time budget reached; remaining values retained
+- new-product / candidate-5cf730fa6f3a47cedaed: Nightly time budget reached; remaining values retained
 - new-product / candidate-108ea4df2dc5ef33add2: No verified product image URL
 - new-product / candidate-3519f0b7f0ac38ba8c6e: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-76b89474eab82dbb2e63: Nightly time budget reached; remaining values retained
+- new-product / candidate-c3484975ee48aff9d8e8: Nightly time budget reached; remaining values retained
 - new-product / candidate-75c5dc91f50a869167fe: Source does not state the material pack weight; listing skipped
 - new-product / candidate-ffac242f13599d1b73be: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-bf9fc3816e5ced355507: Nightly time budget reached; remaining values retained
+- new-product / candidate-474454ec6605a7c2e52f: Nightly time budget reached; remaining values retained
 - new-product / candidate-d0b02d2b392def03a8c6: Source does not state the material pack weight; listing skipped
 - new-product / candidate-fd8978fbb9d6a26705a0: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-8c6a13058995e6331afa: Nightly time budget reached; remaining values retained
+- new-product / candidate-57d3fe80ab6578f37cd3: Nightly time budget reached; remaining values retained
 - new-product / candidate-560a6ed04d9f9be7f444: Source does not state the material pack weight; listing skipped
 - new-product / candidate-136f2d5dcd7ff8ae7c1a: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-24473b98e6cbf2f43366: Nightly time budget reached; remaining values retained
+- new-product / candidate-cdec783ec3efd0f4bc40: Nightly time budget reached; remaining values retained
 - new-product / candidate-673d88125378807372ad: Source does not state the material pack weight; listing skipped
 - new-product / candidate-354136fa30e50e9a4700: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-c279b02c50e0b9cddd5a: Nightly time budget reached; remaining values retained
+- new-product / candidate-49b91f949baa0b556751: Nightly time budget reached; remaining values retained
 - new-product / candidate-311b322c422b6ce152c6: Source does not state the material pack weight; listing skipped
-- new-product / candidate-07058e356827b57a9e24: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-486a2fe4639655ac678e: Nightly time budget reached; remaining values retained
+- new-product / candidate-1f930eebae8f7cd754cb: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-9615677b6ef90d700988: Nightly time budget reached; remaining values retained
 - new-product / candidate-d4d7fa6c6f9de626aea1: Source does not state the material pack weight; listing skipped
-- new-product / candidate-2282fbde10b5e92bc10c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-b40bb34403661d7c0756: Nightly time budget reached; remaining values retained
+- new-product / candidate-d459ef11a7c70e8ce2ff: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-6e8e42262483aac05544: Nightly time budget reached; remaining values retained
 - new-product / candidate-79b63592bfe425951087: Source does not state the material pack weight; listing skipped
-- new-product / candidate-a499be2290750c207feb: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-9bf04c0742d60c66de7a: Nightly time budget reached; remaining values retained
+- new-product / candidate-8a0357dd19d77bcf94c3: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-02bc734d2d9f2b33eb66: Nightly time budget reached; remaining values retained
 - new-product / candidate-ed404ad6326aa363a7be: Source does not state the material pack weight; listing skipped
-- new-product / candidate-852e8d645dee34514859: Pack weight outside the supported range
-- new-product / candidate-0f59b539ac940571f3be: Nightly time budget reached; remaining values retained
+- new-product / candidate-762154aa27294ad0f795: Pack weight outside the supported range
+- new-product / candidate-6c27e63d0e20df495ad5: Nightly time budget reached; remaining values retained
 - new-product / candidate-c12d239a57df3c838b12: Source does not state the material pack weight; listing skipped
-- new-product / candidate-7147d1e89774442c5fba: No verified product image URL
-- new-product / candidate-4ac8399fb1caf0379c59: Nightly time budget reached; remaining values retained
+- new-product / candidate-b3ebe6c9d58e7f947f56: No verified product image URL
+- new-product / candidate-07831f3d075d72a3d26e: Nightly time budget reached; remaining values retained
 - new-product / candidate-7b6cca37f5975f2617fd: Source does not state the material pack weight; listing skipped
-- new-product / candidate-1e4001f3d3006fec2d77: No verified product image URL
-- new-product / candidate-ecefdab4d1ba4bbb808d: Nightly time budget reached; remaining values retained
+- new-product / candidate-714f1d8730daa1edc04a: No verified product image URL
+- new-product / candidate-97f2d9a811c2c72f7738: Nightly time budget reached; remaining values retained
 - new-product / candidate-18c0b987587b308c43c4: No verified product image URL
-- new-product / candidate-2d49e95ec667d3649d1a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-e678290a864ce215139b: Nightly time budget reached; remaining values retained
+- new-product / candidate-2885cd6eb626861cebcf: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e77f4205d6d900972c4b: Nightly time budget reached; remaining values retained
 - new-product / candidate-2e8d67ff5d86707e3142: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-6306a9afc85db1cc146a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-6721b49123cf482bc207: Nightly time budget reached; remaining values retained
-- new-product / candidate-4ca76683ed61d1fc02ed: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-a3c614cda04baa1691a0: Nightly time budget reached; remaining values retained
-- new-product / candidate-da8018eac7d221432495: Nightly time budget reached; remaining values retained
-- new-product / candidate-037c05896107c410f796: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-09f898413bf6d4ea4eda: Nightly time budget reached; remaining values retained
+- new-product / candidate-5f05806773cc76afd450: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-f37cc258dac9f716f792: Nightly time budget reached; remaining values retained
+- new-product / candidate-3e9781d56f6c71868dfd: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c1b3bb7b2c166ec9abca: Nightly time budget reached; remaining values retained
+- new-product / candidate-c432cd7e93a3f4a15b41: Nightly time budget reached; remaining values retained
+- new-product / candidate-8bea018fa6265534e84d: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-eb10b10d5dca378fc0b4: Nightly time budget reached; remaining values retained
 - new-product / candidate-d4d99025d81c3fa4a7e5: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-7513158773154e149013: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-73de8a8e947df166702d: Nightly time budget reached; remaining values retained
-- new-product / candidate-eac5cce2f2fe6e99132e: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-cdcab36f46531ee410a2: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c91821b4e4bc77aedb6c: Nightly time budget reached; remaining values retained
+- new-product / candidate-ac2dea3b2bf057698cb4: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-1b4362e98a79d90dd834: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-2609462f8204277c20cb: Nightly time budget reached; remaining values retained
-- new-product / candidate-ac95a9ad32325639ef9b: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-edc8f13e0c1ff1683529: Nightly time budget reached; remaining values retained
+- new-product / candidate-4ae4296283fe8060a298: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-0e9630f081027e1957c4: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-65e020d4794ec73584e2: Nightly time budget reached; remaining values retained
-- new-product / candidate-5d65120fd3f6a414f3b9: Pack weight is ambiguous; listing skipped
-- new-product / candidate-1388d9c0d524be1cf679: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-d514a47b8cf95e176221: Nightly time budget reached; remaining values retained
+- new-product / candidate-527456efeec9065aba05: Nightly time budget reached; remaining values retained
 - new-product / candidate-3b9afd8a62f78e3c7906: No verified product image URL
+- new-product / candidate-1388d9c0d524be1cf679: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-89682a4a45b2d8084767: Nightly time budget reached; remaining values retained
+- new-product / candidate-5d65120fd3f6a414f3b9: Pack weight is ambiguous; listing skipped
 - new-product / candidate-7aa684bc0262dd122f19: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-3c419ffb6fef3916a1ca: Nightly time budget reached; remaining values retained
+- new-product / candidate-d1c24c0a6dcc18131254: Nightly time budget reached; remaining values retained
 - new-product / candidate-2895d1ef6a21ffabac57: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-04f467e2abaf271bca5a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-b6586f0b2d6ff8353a29: Nightly time budget reached; remaining values retained
+- new-product / candidate-bf099781b6ca9ade658d: Nightly time budget reached; remaining values retained
 - new-product / candidate-bd08183c77b67e90e9ac: Cannot confirm that the product is a material or printer
 - new-product / candidate-e0e620db44ab3b12ad11: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-db4b5b4841bdb412f0db: Nightly time budget reached; remaining values retained
-- new-product / candidate-9e2fd0439816edf412a0: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0f892904cb0562a9073d: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-bbeb44721a6d17d8f080: Nightly time budget reached; remaining values retained
-- new-product / candidate-f23fa495ca2c25929eeb: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-88ed1e06e987181659fe: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-e88128ef01744eb39ae1: Nightly time budget reached; remaining values retained
-- new-product / candidate-5cc50607d458b9a06c67: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8821ad5757efaee148ea: Nightly time budget reached; remaining values retained
+- new-product / candidate-2d5860902c33acfe3662: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-dd9153bd1675ef91ff96: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c2642c64b94d60807fcd: Nightly time budget reached; remaining values retained
+- new-product / candidate-831cfcba963ff623584a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e487bfc7c64b51889ec9: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-2ef202796d233ad1a026: Nightly time budget reached; remaining values retained
+- new-product / candidate-9df67c36aa2304d1d010: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-3454f64836a3295a0a86: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-26afa223894596c298e8: Nightly time budget reached; remaining values retained
+- new-product / candidate-c03ac7cd00b2d00fd085: Nightly time budget reached; remaining values retained
 - new-product / candidate-7f05cedbd3edf04dd11e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-e6a904a2928cd714a3bb: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-5bb82d9da28bc66dfb23: Nightly time budget reached; remaining values retained
+- new-product / candidate-35f4ceaa3c19f6fc66e1: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-4728e37bb92f62c357a0: Nightly time budget reached; remaining values retained
 - new-product / candidate-4230f713b30e301f872f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-de6333c720e502c59b2b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-88b8e0396075d672d494: Nightly time budget reached; remaining values retained
+- new-product / candidate-e7fd13af9a3def5dfcc8: Nightly time budget reached; remaining values retained
 - new-product / candidate-9ed7ffa5416cb5cc7402: Cannot confirm that the product is a material or printer
-- new-product / candidate-0d8521aaddd562776c1b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-239b0c152d872c3b62cf: Nightly time budget reached; remaining values retained
+- new-product / candidate-c18fd94bbde8eba100d9: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-97d383ee83aa7ab997c9: Nightly time budget reached; remaining values retained
 - new-product / candidate-39b158624b6890f8a399: No verified product image URL
 - new-product / candidate-edefc3a49cf8604d8ceb: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-f62d8c8b507be69f549f: Nightly time budget reached; remaining values retained
+- new-product / candidate-6061f08c4f1992a01ffa: Nightly time budget reached; remaining values retained
 - new-product / candidate-4e9257764cb5c87d34e1: No verified product image URL
-- new-product / candidate-0c04baeded29aa282516: No verified product image URL
-- new-product / candidate-8c108100e3c5065c84ef: Nightly time budget reached; remaining values retained
+- new-product / candidate-cd52606d7d38055e871d: No verified product image URL
+- new-product / candidate-5ab0bbda233f083448bd: Nightly time budget reached; remaining values retained
 - new-product / candidate-a8dd2a3658540931d8d4: No verified product image URL
 - new-product / candidate-d7bc47c15f245f1c9c7f: Pack weight outside the supported range
-- new-product / candidate-94f02fb8a709e1396aaf: Nightly time budget reached; remaining values retained
+- new-product / candidate-14f6bfb0d2f0c3c3823d: Nightly time budget reached; remaining values retained
 - new-product / candidate-d57775a7ea933c321bb8: No verified product image URL
-- new-product / candidate-3f4391ff9aea1f92d259: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-463af0979a2bbd76e9d3: Nightly time budget reached; remaining values retained
+- new-product / candidate-0adb0dbee1c1019fe2cf: No verified product image URL
+- new-product / candidate-d15d9be93d494414ffe9: Nightly time budget reached; remaining values retained
 - new-product / candidate-71703c930ecf2feccda6: No verified product image URL
 - new-product / candidate-d21313e607a7a2dd2722: No verified product image URL
-- new-product / candidate-8850c5b951103e8883d4: Nightly time budget reached; remaining values retained
+- new-product / candidate-2502ef5091fec707d225: Nightly time budget reached; remaining values retained
 - new-product / candidate-b29fddc9440819c396e2: No verified product image URL
-- new-product / candidate-8482830aa45b7db85485: No verified product image URL
-- new-product / candidate-df382ab764a029be2dfb: Nightly time budget reached; remaining values retained
-- new-product / candidate-a502959040b876a9afdd: No verified product image URL
-- new-product / candidate-cc5dc61be5277f61d74c: No verified product image URL
-- new-product / candidate-1b45bedff6cc56d94733: Nightly time budget reached; remaining values retained
-- new-product / candidate-715c789bf3faaf7296b9: No verified product image URL
 - new-product / candidate-d692b6bad9161551aa4b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-209799976ed06515ce48: Nightly time budget reached; remaining values retained
+- new-product / candidate-b96e50db38a7a7b4a557: Nightly time budget reached; remaining values retained
+- new-product / candidate-a502959040b876a9afdd: No verified product image URL
+- new-product / candidate-3f4391ff9aea1f92d259: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-6d21c0958f8349a733ac: Nightly time budget reached; remaining values retained
+- new-product / candidate-715c789bf3faaf7296b9: No verified product image URL
+- new-product / candidate-8482830aa45b7db85485: No verified product image URL
+- new-product / candidate-374812bf78689d4708fb: Nightly time budget reached; remaining values retained
 - new-product / candidate-a38fd94c7ffa148f6e9c: No verified product image URL
-- new-product / candidate-50676104cf3b4bc0cbcf: No verified product image URL
-- new-product / candidate-0203a369c26114d105bb: Nightly time budget reached; remaining values retained
+- new-product / candidate-cc5dc61be5277f61d74c: No verified product image URL
+- new-product / candidate-f3f35999dfdefdc5f87e: Nightly time budget reached; remaining values retained
 - new-product / candidate-bf28ec1f3ba24ead988a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-6b33698bf139e8451843: No verified product image URL
-- new-product / candidate-b83db0b8d3d66b22ebc5: Nightly time budget reached; remaining values retained
-- new-product / candidate-82913826a40b5f95b931: Nightly time budget reached; remaining values retained
 - new-product / candidate-3ce3ee5590730e43e001: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-1a6226b660bb9b269c6a: Nightly time budget reached; remaining values retained
-- new-product / candidate-e3898b026c2cdaca7c55: Nightly time budget reached; remaining values retained
+- new-product / candidate-565206e7538df0e45398: Nightly time budget reached; remaining values retained
+- new-product / candidate-9e6557d472dbd6dad293: Nightly time budget reached; remaining values retained
+- new-product / candidate-6b33698bf139e8451843: No verified product image URL
+- new-product / candidate-5f93144281e231cc4582: Nightly time budget reached; remaining values retained
+- new-product / candidate-ce1ff9a00b66dc7921fa: Nightly time budget reached; remaining values retained
 - new-product / candidate-7337533419a2d060f3a9: No verified product image URL
-- new-product / candidate-bb6af45960f9fbbfc2cb: Nightly time budget reached; remaining values retained
-- new-product / candidate-c25b647691f1469cc97c: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c1d8c0f0affd26a0f7ce: Nightly time budget reached; remaining values retained
+- new-product / candidate-59aa87fa51c2e0d5fb65: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e7ee16af773dfacc79e9: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-10d9be42259cdcd52785: Nightly time budget reached; remaining values retained
-- new-product / candidate-ab81e1abfcba9946417c: Source does not state the material pack weight; listing skipped
+- new-product / candidate-1e11d586f4eda7b8f85a: Nightly time budget reached; remaining values retained
+- new-product / candidate-5cd037a586501279f60a: Source does not state the material pack weight; listing skipped
 - new-product / candidate-04417df9008f69d6f19f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-3bf00419061016b1c420: Nightly time budget reached; remaining values retained
-- new-product / candidate-19d63fe05316829f33f2: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-52fdde62559b052c21d6: Nightly time budget reached; remaining values retained
+- new-product / candidate-9842f3f19768abb0b531: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-0b47c48909e76c01d0b5: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-d6d37f56ff5138cd6d26: Nightly time budget reached; remaining values retained
-- new-product / candidate-244e71fd3238a1f05288: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-bf442cc136bbcf194caa: Nightly time budget reached; remaining values retained
+- new-product / candidate-018757773cfc07af5ffb: Source does not state the material pack weight; listing skipped
 - new-product / candidate-b9c120ac93798ad7632b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-660a344c2751f6022493: Nightly time budget reached; remaining values retained
-- new-product / candidate-3ac6682e6ee7a4ff6af8: Source does not state the material pack weight; listing skipped
+- new-product / candidate-ff55109976c395b95724: Nightly time budget reached; remaining values retained
+- new-product / candidate-689fe6dcaae289682153: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c1a4b86a305d2dc52fa0: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-9f8578631e8883a61c8d: Nightly time budget reached; remaining values retained
-- new-product / candidate-269bd92d9b5c78e39e22: No verified product image URL
+- new-product / candidate-c52407630b564a8c8cfa: Nightly time budget reached; remaining values retained
+- new-product / candidate-0365a71211559e11c2cb: No verified product image URL
 - new-product / candidate-b58d44c815900cb5f9fc: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c0f46ae61023cd0834eb: Nightly time budget reached; remaining values retained
-- new-product / candidate-b7b30ed4357c40327b71: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-5570b63ca235a54f120e: Nightly time budget reached; remaining values retained
+- new-product / candidate-94408db9038d974039b8: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-11cc37ce91c77266c6ab: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-866d080217040d571b89: Nightly time budget reached; remaining values retained
-- new-product / candidate-07b1ac6855823719f928: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-a48d3acaaa0d9e2bfab3: Nightly time budget reached; remaining values retained
+- new-product / candidate-b20dd87b27341199906a: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-b2a73ec04aa77177f383: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-4297e446f4a3fb59329a: Nightly time budget reached; remaining values retained
-- new-product / candidate-8583b73d0f4f610cb829: Source does not state the material pack weight; listing skipped
+- new-product / candidate-6c750243fd0f513bb73f: Nightly time budget reached; remaining values retained
+- new-product / candidate-633c9eb836ea423a78f4: Source does not state the material pack weight; listing skipped
 - new-product / candidate-dabf077837e92424522f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-636d3852f9cf0acf7a69: Nightly time budget reached; remaining values retained
+- new-product / candidate-ea13f25b018c7a4bdd29: Nightly time budget reached; remaining values retained
 - new-product / candidate-245307d6a03a730d8a30: Source does not state the material pack weight; listing skipped
 - new-product / candidate-fb015bbca405e7fe6f45: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-fd69c4f1c84cde7a9c98: Nightly time budget reached; remaining values retained
-- new-product / candidate-910b3564deea805306f9: Source does not state the material pack weight; listing skipped
+- new-product / candidate-0bbde83ea5111c399fd6: Nightly time budget reached; remaining values retained
+- new-product / candidate-6cf12ecca6d44ed8aa14: Source does not state the material pack weight; listing skipped
 - new-product / candidate-a2f3e2505c110024e546: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-2a45cf3ccb07c13db1c8: Nightly time budget reached; remaining values retained
+- new-product / candidate-ad0e87c8552340224360: Nightly time budget reached; remaining values retained
 - new-product / candidate-ae2d08bb8e213cc02de5: Source does not state the material pack weight; listing skipped
 - new-product / candidate-46dcdf53e33a4809194b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-e1992394ceaa0b533c8b: Nightly time budget reached; remaining values retained
+- new-product / candidate-b592e8eac71faef3f366: Nightly time budget reached; remaining values retained
 - new-product / candidate-f2041e1a239e97598bc5: Source does not state the material pack weight; listing skipped
 - new-product / candidate-4672ef27412b01ace58f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-2c82504385a01e29e88c: Nightly time budget reached; remaining values retained
+- new-product / candidate-0dd487441ff2e9a71560: Nightly time budget reached; remaining values retained
 - new-product / candidate-851dc4127bed6369adee: Source does not state the material pack weight; listing skipped
 - new-product / candidate-36ce8d38cec5e657808d: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-2ff8ca310eeb5b815a2b: Nightly time budget reached; remaining values retained
+- new-product / candidate-70d1add9b7abeed56791: Nightly time budget reached; remaining values retained
 - new-product / candidate-e3749e6622328db3eb35: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f156615ba1989a94552e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-868cbb4f243ea130189e: Nightly time budget reached; remaining values retained
+- new-product / candidate-82440a90f97045566df4: Nightly time budget reached; remaining values retained
 - new-product / candidate-13629718ae0358645928: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f461f0ca9f1b9a9e9d5b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-825bb416351642ca1de6: Nightly time budget reached; remaining values retained
+- new-product / candidate-f101b86b88cdfbcfcca6: Nightly time budget reached; remaining values retained
 - new-product / candidate-5623e8af3194eb899c43: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-31a95ee7eaf353646489: Pack weight outside the supported range
-- new-product / candidate-3a691723757951dbb194: Nightly time budget reached; remaining values retained
+- new-product / candidate-f58c8b8c16f2311d23fd: Nightly time budget reached; remaining values retained
 - new-product / candidate-a6c9f104fc382e9d1bd7: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-999cd002046a0f0a106f: Pack weight outside the supported range
-- new-product / candidate-f1108bd9196262d83f33: Nightly time budget reached; remaining values retained
+- new-product / candidate-7516eda2fab19a92b400: Nightly time budget reached; remaining values retained
 - new-product / candidate-5586aa997c9127245cb3: No verified product image URL
 - new-product / candidate-d46dd3712e2986488c7b: Pack weight outside the supported range
-- new-product / candidate-f474f4c3ee5842bd52cb: Nightly time budget reached; remaining values retained
+- new-product / candidate-c8dd35074e4e5f830d13: Nightly time budget reached; remaining values retained
 - new-product / candidate-47ae18411c6eb8970f65: Source does not state the material pack weight; listing skipped
 - new-product / candidate-3b642b714f76a825ce73: Pack weight outside the supported range
-- new-product / candidate-311cf2f505127d7fc86c: Nightly time budget reached; remaining values retained
+- new-product / candidate-8af489b8d275b1783593: Nightly time budget reached; remaining values retained
 - new-product / candidate-f5e8a1457fed78d5283e: Source does not state the material pack weight; listing skipped
 - new-product / candidate-371b686467373b3f2e9c: Pack weight outside the supported range
-- new-product / candidate-010282f92b2ed0e6be54: Nightly time budget reached; remaining values retained
+- new-product / candidate-ca642c3d1f79e8af8eea: Nightly time budget reached; remaining values retained
 - new-product / candidate-45721675cb87d3facc68: Source does not state the material pack weight; listing skipped
 - new-product / candidate-7dfb7f9c4b61dee79ad5: No verified product image URL
-- new-product / candidate-3462d1176de35cbb22bf: Nightly time budget reached; remaining values retained
+- new-product / candidate-6f49773c950c789c839b: Nightly time budget reached; remaining values retained
 - new-product / candidate-cac0412a108315b86209: Source does not state the material pack weight; listing skipped
 - new-product / candidate-3c2c78386f8cd6b0e666: No verified product image URL
-- new-product / candidate-fbda37d9548217ac910d: Nightly time budget reached; remaining values retained
+- new-product / candidate-a7a1e96fc516c1f01fc3: Nightly time budget reached; remaining values retained
 - new-product / candidate-0da334e429eef7442292: Source does not state the material pack weight; listing skipped
 - new-product / candidate-620e3d78d034ae3226b2: No verified product image URL
-- new-product / candidate-c95d9150372b83f0363d: Nightly time budget reached; remaining values retained
+- new-product / candidate-d6d53061d54fb6d7b79c: Nightly time budget reached; remaining values retained
 - new-product / candidate-145b2a91993f82587d1f: Source does not state the material pack weight; listing skipped
 - new-product / candidate-c73ac6100a7028f21186: No verified product image URL
-- new-product / candidate-e96fea4edaa91f5ae620: Nightly time budget reached; remaining values retained
+- new-product / candidate-802c9b096cd1e210dc32: Nightly time budget reached; remaining values retained
 - new-product / candidate-b5ecf911faee80efa386: Source does not state the material pack weight; listing skipped
 - new-product / candidate-677ae4a4d0538a87333d: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-a12502111d1629293add: Nightly time budget reached; remaining values retained
+- new-product / candidate-8aa35194ed8f5a77bf0a: Nightly time budget reached; remaining values retained
 - new-product / candidate-fe0bb71e2cad9df304aa: Source does not state the material pack weight; listing skipped
-- new-product / candidate-701c608a8b497714ed7a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-bde189905be0a9fee23a: Nightly time budget reached; remaining values retained
-- new-product / candidate-49229f1599bc5ebcf3a0: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-fbb2f73452416a8a1c3c: Nightly time budget reached; remaining values retained
-- new-product / candidate-6fd2ef169e379c6cb4ed: Nightly time budget reached; remaining values retained
+- new-product / candidate-82c4cdad5ceff68125ae: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-938b6f2e0688b41b5ce6: Nightly time budget reached; remaining values retained
+- new-product / candidate-e1496a24e2128542bfef: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-823c0668a9cbbd0815b3: Nightly time budget reached; remaining values retained
+- new-product / candidate-edca1553cba0f71aeacb: Nightly time budget reached; remaining values retained
 - new-product / candidate-6e57ee4aeda7b7866fa2: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-84b2474e57ff448b9be7: Nightly time budget reached; remaining values retained
-- new-product / candidate-7f8efcbf22418fd973be: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-db85e02737b7a0c94f17: Nightly time budget reached; remaining values retained
+- new-product / candidate-e8cb49bbed0b687cda0e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e44293644f88d8c76ff1: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-17d4b7fd9384d01cc425: Nightly time budget reached; remaining values retained
-- new-product / candidate-bac0d259e0cceafe9787: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-7b0261c539e95f9abc8e: Nightly time budget reached; remaining values retained
+- new-product / candidate-6a3c1276aae9244f4776: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-280b6a389a5d88475a39: Source does not state the material pack weight; listing skipped
-- new-product / candidate-7a02ad806c9a9c0f22de: Nightly time budget reached; remaining values retained
-- new-product / candidate-31869407aa6aaeb99c8c: Pack weight is ambiguous; listing skipped
-- new-product / candidate-2fca4dd1dd1c0d2c858e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-6f6006ac2ea5a957cc2b: Nightly time budget reached; remaining values retained
+- new-product / candidate-bde140364aa96ab2b4aa: Nightly time budget reached; remaining values retained
 - new-product / candidate-818dbba01490c54429df: No verified product image URL
+- new-product / candidate-2fca4dd1dd1c0d2c858e: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c67ddfb47a274004b631: Nightly time budget reached; remaining values retained
+- new-product / candidate-31869407aa6aaeb99c8c: Pack weight is ambiguous; listing skipped
 - new-product / candidate-2bd66a5c466585a12a37: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-eb486dfb4ded2010c13d: Nightly time budget reached; remaining values retained
+- new-product / candidate-76777d62580ebde62c09: Nightly time budget reached; remaining values retained
 - new-product / candidate-efc7e28f7c698bb46946: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-5604a35c460b480d71b8: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-9f852553975fb6b36844: Nightly time budget reached; remaining values retained
+- new-product / candidate-c9ed26b7c357e35fc987: Nightly time budget reached; remaining values retained
 - new-product / candidate-98d286c5fb100ceb6f3e: Cannot confirm that the product is a material or printer
 - new-product / candidate-87ae66d70c32fe1a9264: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-8b514c448ddca0ecd3c8: Nightly time budget reached; remaining values retained
-- new-product / candidate-3d2adfb529603f424f32: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-bc1552822c95d671a6af: Nightly time budget reached; remaining values retained
+- new-product / candidate-547bb28d52d0445a672d: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-5b7a305b516340c4aab5: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-72578327b20146289990: Nightly time budget reached; remaining values retained
-- new-product / candidate-ebdbf60fbb0946eaea06: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-577614320965e89a46f6: Nightly time budget reached; remaining values retained
+- new-product / candidate-f3efeabae72fe57c33e1: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-3a2fa3a0a7c37d6cb567: Source does not state the material pack weight; listing skipped
-- new-product / candidate-c93be00843576c00b008: Nightly time budget reached; remaining values retained
-- new-product / candidate-f888cac1c91c871f56da: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ef1c99a3ddc09baadbe9: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-854c97dc7de053b4a952: Nightly time budget reached; remaining values retained
+- new-product / candidate-7dbf5449966c633a7a29: Nightly time budget reached; remaining values retained
+- new-product / candidate-504c4979719851f9b357: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-d9bf2f17e1703c021f73: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-6ed045f30a82e1ee3c3d: Nightly time budget reached; remaining values retained
 - new-product / candidate-128b101e444b6b2eaa53: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-521c9adc52945ca6f412: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-c5cfa20b035ca095da28: Nightly time budget reached; remaining values retained
+- new-product / candidate-c35295387c0ab58938be: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-4236ead56271c7383ef0: Nightly time budget reached; remaining values retained
 - new-product / candidate-6e230ff507b7f2627067: No verified product image URL
-- new-product / candidate-83e43fd002be332fd9ca: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-2f1e8456564999eba60e: Nightly time budget reached; remaining values retained
+- new-product / candidate-40782e72c6a49f3aa2e2: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-02d62c5a0403490d7bf0: Nightly time budget reached; remaining values retained
 - new-product / candidate-9588575c86d98f7b1f56: No verified product image URL
-- new-product / candidate-3292c0dacd9b4725618b: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-5df76f3b6a4b2fcdb098: Nightly time budget reached; remaining values retained
+- new-product / candidate-86f31d02e34958e23e59: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-2ab08b68dcd2be4c1bfa: Nightly time budget reached; remaining values retained
 - new-product / candidate-b10b59c18db828754b64: No verified product image URL
-- new-product / candidate-888c0cfa491f47b2d67c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-f5c4c3d48c5cb0e768f8: Nightly time budget reached; remaining values retained
+- new-product / candidate-fcb48913bebc34008e56: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-febf3893ac9637d457c8: Nightly time budget reached; remaining values retained
 - new-product / candidate-be9d7950ddc740f3d2c5: No verified product image URL
-- new-product / candidate-277840bc09da9e462809: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-31eb32cf0ec2ec21f44c: Nightly time budget reached; remaining values retained
+- new-product / candidate-5b0fe92ca399ea91a80b: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-b6dd90da42bb5a8704ef: Nightly time budget reached; remaining values retained
 - new-product / candidate-8c42a036a9372f134bfc: No verified product image URL
-- new-product / candidate-eeed94b708cd7689792e: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-526392d77490652afc66: Nightly time budget reached; remaining values retained
+- new-product / candidate-9da74ccd517c5c2a80c1: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-7668d1766c1f97504f1a: Nightly time budget reached; remaining values retained
 - new-product / candidate-839d79fc21f4d5217797: No verified product image URL
-- new-product / candidate-5df913f18005fa061fd8: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-ee22e98f6bb33b3260fc: Nightly time budget reached; remaining values retained
+- new-product / candidate-60219932971f5b1dec21: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-f29c4af959382567b604: Nightly time budget reached; remaining values retained
 - new-product / candidate-5727caaebb156f6085df: No verified product image URL
-- new-product / candidate-0176c063914cf52d4165: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-e9cf9838eab06ba2a4d2: Nightly time budget reached; remaining values retained
+- new-product / candidate-ff25e4db96a5613f28e9: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-22cf7ca3009f171719a3: Nightly time budget reached; remaining values retained
 - new-product / candidate-df2a646e7539f00af824: No verified product image URL
-- new-product / candidate-760d9e194473c3edf584: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-e7cc4c7bdc0af73ffadf: Nightly time budget reached; remaining values retained
+- new-product / candidate-be8c45bb6c4e65db5e27: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-eeeebd5fd1d1ae71de4c: Nightly time budget reached; remaining values retained
 - new-product / candidate-c6d45bf978396d19b0e7: No verified product image URL
-- new-product / candidate-efa0aebd15797290ff57: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-187f6d2d0f1ef651275f: Nightly time budget reached; remaining values retained
+- new-product / candidate-55206a75ecc17cf45b9a: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-5b0b810caea79fe7af67: Nightly time budget reached; remaining values retained
 - new-product / candidate-20fef61845f7c007d7fa: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-7e290310b307e21280ec: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-85499e987442886746ce: Nightly time budget reached; remaining values retained
-- new-product / candidate-920e3481fa27aba8efb0: Nightly time budget reached; remaining values retained
-- new-product / candidate-5447481363d83d5ae138: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-9d729d612153c8c7bedc: Nightly time budget reached; remaining values retained
-- new-product / candidate-cfd8d86a0af93f95c012: Nightly time budget reached; remaining values retained
-- new-product / candidate-f0b24c872652a75abf02: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-62482d2399668448f1a6: Nightly time budget reached; remaining values retained
-- new-product / candidate-7894cf12ad268f53c6cd: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-1e8667644f6e1e78f29c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0756a08d6043e923ec41: Nightly time budget reached; remaining values retained
-- new-product / candidate-b32c4431cac9e4f85bc9: Source does not state the material pack weight; listing skipped
-- new-product / candidate-e6b232f5fd1423391295: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-4b6c0fc9d7411d28e862: Nightly time budget reached; remaining values retained
-- new-product / candidate-1e6125ed435a3adf510a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-e615d9b1bcf217f4343a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-59d8c32f6eb8b885023b: Nightly time budget reached; remaining values retained
-- new-product / candidate-dff76aa660f4bcff0b38: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8b0acff91b0e05b12111: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-f629989a51105596f263: Nightly time budget reached; remaining values retained
+- new-product / candidate-60d29fd0569e15699e97: Nightly time budget reached; remaining values retained
+- new-product / candidate-0735c6c15dd9affe1a57: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-be7806b1d5fa2ffbcbe7: Nightly time budget reached; remaining values retained
+- new-product / candidate-ab4f66e14f0ab9f28466: Nightly time budget reached; remaining values retained
+- new-product / candidate-6cdafb1bfe0affbf1f62: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-011efc0a51bb8634a98d: Nightly time budget reached; remaining values retained
+- new-product / candidate-bc3f8734d198d923ec6e: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-4e59d9f7e58630b66d2a: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-a187dcbc280685f8006c: Nightly time budget reached; remaining values retained
+- new-product / candidate-9c35cd246dc3027a9602: Source does not state the material pack weight; listing skipped
+- new-product / candidate-72c004a9f3d051d8bb7b: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-86fc750a0bb3d22ec719: Nightly time budget reached; remaining values retained
+- new-product / candidate-039f33fb4de040b4650f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-3ab237e861dee9b829bc: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-b091029af7edc284d65d: Nightly time budget reached; remaining values retained
+- new-product / candidate-1f10ed13a26cb6ae742d: Source does not state the material pack weight; listing skipped
+- new-product / candidate-1ea4fdff2f4a43addfc2: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-ffdd9d6933accdcce503: Nightly time budget reached; remaining values retained
+- new-product / candidate-bf70c6199a7d623bc9ec: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-42e3addaa44d6520d6fd: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-1acbcc4ce93285a8ee9d: Nightly time budget reached; remaining values retained
-- new-product / candidate-61316cca0dc8fe56a182: Source does not state the material pack weight; listing skipped
-- new-product / candidate-b79a3167dbbf1e9ee2ea: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-9a3933bbc24f54b64cd4: Nightly time budget reached; remaining values retained
-- new-product / candidate-0365a71211559e11c2cb: No verified product image URL
-- new-product / candidate-067cdeebd74ef42117f1: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-ff25987d6ea467e33a30: Nightly time budget reached; remaining values retained
-- new-product / candidate-1635b3d61136f35d92a9: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-28250dbd35ce05a64ad3: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-9e1e4b022b9113c89ffb: Nightly time budget reached; remaining values retained
-- new-product / candidate-0382a40137752ff77d7f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-197f75f70fb53722f65d: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-2ff61ed6369068c5f182: Nightly time budget reached; remaining values retained
+- new-product / candidate-d4716070b8a1fc296bff: Nightly time budget reached; remaining values retained
+- new-product / candidate-2e60483896c781886ece: No verified product image URL
+- new-product / candidate-a95329584a95ff430ced: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-ac823fcee5a98ca47f5d: Nightly time budget reached; remaining values retained
+- new-product / candidate-4ad872479d24a53a68e0: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8e396e1e902e4ba24e08: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-d9966827757c70db2b0c: Nightly time budget reached; remaining values retained
+- new-product / candidate-907a9694d1dbcea6b1b1: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-ace613e2ef15c0d1740a: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-ba542a81828b6ed4776f: Nightly time budget reached; remaining values retained
 - new-product / candidate-abb62607bf55e95abe03: Source does not state the material pack weight; listing skipped
-- new-product / candidate-62b28781388c3ccdf315: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-71af3e9a5a65963e10c0: Nightly time budget reached; remaining values retained
+- new-product / candidate-4799e3c0ae1037c7aa6f: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-04e2a1bd23ba5e43c430: Nightly time budget reached; remaining values retained
 - new-product / candidate-c4323701e3ec78f83183: Source does not state the material pack weight; listing skipped
-- new-product / candidate-dd47dee76f815ec6954a: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-cd0250aecaac980476e9: Nightly time budget reached; remaining values retained
-- new-product / candidate-319e003333c7879664ff: Source does not state the material pack weight; listing skipped
-- new-product / candidate-90456e949439ac4ce09a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-4dedb36984571fbbdd2b: Nightly time budget reached; remaining values retained
+- new-product / candidate-9cce5a05459806ad0fcb: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-2d5605ce6fb9484451ec: Nightly time budget reached; remaining values retained
+- new-product / candidate-4131619f8fd6e8e238e2: Source does not state the material pack weight; listing skipped
+- new-product / candidate-d94531fc26499cabfcfb: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-c0cab2242fbaa595e36a: Nightly time budget reached; remaining values retained
 - new-product / candidate-82a3e384a12381c1b636: Source does not state the material pack weight; listing skipped
-- new-product / candidate-555802b9d6320be815f4: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-d94ce37af4084d6e18eb: Nightly time budget reached; remaining values retained
+- new-product / candidate-90cbb7b907d1e56854bf: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-5ca0c97c0a39bb95e81e: Nightly time budget reached; remaining values retained
 - new-product / candidate-b215ae86a892dabf3fda: Source does not state the material pack weight; listing skipped
-- new-product / candidate-22d4958aa4ea186bed0c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-f7f70f77bcbec1ca7f1a: Nightly time budget reached; remaining values retained
+- new-product / candidate-9eef1b9febec0f338e2f: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-5c0e083b24e1cd333e3b: Nightly time budget reached; remaining values retained
 - new-product / candidate-dce69ac64ef314ebd831: Source does not state the material pack weight; listing skipped
-- new-product / candidate-c0e53500afc623b1a0e4: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-85ac6b0ee40d6bd01f4c: Nightly time budget reached; remaining values retained
-- new-product / candidate-c1eefd073d0374ad8d16: Source does not state the material pack weight; listing skipped
-- new-product / candidate-dd2a45ac7c9ac316b2f3: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-f7535b52a889206277ca: Nightly time budget reached; remaining values retained
-- new-product / candidate-19fc14ffc3ff0cb7a86b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-d2db8c6642c6ed6b3289: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-b2538a2ad66c2b94a523: Nightly time budget reached; remaining values retained
-- new-product / candidate-218088aa5bc071c0915f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-adf66d00594cdcc36057: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-308d7235ab7cd59c36c7: Nightly time budget reached; remaining values retained
-- new-product / candidate-0f56bd5008e06cced2f1: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-561a49dd2ba89d5c3f57: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-cb89c6370a268789d2f0: Nightly time budget reached; remaining values retained
-- new-product / candidate-df7590df8ad58827846c: No verified product image URL
 - new-product / candidate-bc227547cbdd79f10a80: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-5b2ff9f745e83cc4dcf2: Nightly time budget reached; remaining values retained
-- new-product / candidate-35be96fd95c30ac0cfbd: Source does not state the material pack weight; listing skipped
+- new-product / candidate-e54ab630497f65cb7a83: Nightly time budget reached; remaining values retained
+- new-product / candidate-c1eefd073d0374ad8d16: Source does not state the material pack weight; listing skipped
 - new-product / candidate-3e76299c849658201f00: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-363da4503fa578da9acc: Nightly time budget reached; remaining values retained
-- new-product / candidate-190dd0386d9a61b960c4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-e3a9e3830828ffd9ebe1: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-68d95ff68a3dadc0bc4f: Nightly time budget reached; remaining values retained
-- new-product / candidate-a442a751bb2a7381c2c9: Source does not state the material pack weight; listing skipped
+- new-product / candidate-11fdbfcde906f03e8493: Nightly time budget reached; remaining values retained
+- new-product / candidate-19fc14ffc3ff0cb7a86b: Source does not state the material pack weight; listing skipped
+- new-product / candidate-3cb7a2e3428d087347a3: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-51e63802802a21dc7c85: Nightly time budget reached; remaining values retained
+- new-product / candidate-218088aa5bc071c0915f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-4ae0fbfca545f9fbf5e9: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-b58e4804a2850c002779: Nightly time budget reached; remaining values retained
+- new-product / candidate-0f56bd5008e06cced2f1: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-bbba60d66bfb16c33073: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-dbc0d90c3317a6238a15: Nightly time budget reached; remaining values retained
+- new-product / candidate-df7590df8ad58827846c: No verified product image URL
 - new-product / candidate-b2af858bfbf6a9e416f1: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-e0f554dea6ea5007c212: Nightly time budget reached; remaining values retained
-- new-product / candidate-6fa02e44a372d4e50480: Source does not state the material pack weight; listing skipped
+- new-product / candidate-6041de6b834c12326085: Nightly time budget reached; remaining values retained
+- new-product / candidate-35be96fd95c30ac0cfbd: Source does not state the material pack weight; listing skipped
+- new-product / candidate-561a49dd2ba89d5c3f57: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-2614b161582036328021: Nightly time budget reached; remaining values retained
+- new-product / candidate-190dd0386d9a61b960c4: Source does not state the material pack weight; listing skipped
+- new-product / candidate-575aec58452292dcd7d5: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-db60371dba16ef11274e: Nightly time budget reached; remaining values retained
+- new-product / candidate-a442a751bb2a7381c2c9: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f723b333f952fac237a2: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-73460a6959a6b26627d7: Nightly time budget reached; remaining values retained
-- new-product / candidate-4dce5cec9058f5fd89fe: Source does not state the material pack weight; listing skipped
+- new-product / candidate-5892724ce9756ad71afa: Nightly time budget reached; remaining values retained
+- new-product / candidate-6fa02e44a372d4e50480: Source does not state the material pack weight; listing skipped
 - new-product / candidate-45f51f66f0b0a8743bfd: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-53db6d2073ac41a86f72: Nightly time budget reached; remaining values retained
+- new-product / candidate-3f00ccb389f78faa06ce: Nightly time budget reached; remaining values retained
+- new-product / candidate-4dce5cec9058f5fd89fe: Source does not state the material pack weight; listing skipped
+- new-product / candidate-84612e6df55d63d920da: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-d930f8876e8a2842eff5: Nightly time budget reached; remaining values retained
 - new-product / candidate-82acc0fddd07d1043366: Source does not state the material pack weight; listing skipped
 - new-product / candidate-90e6a0d4b554684deccc: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-6c89019f92a59386371e: Nightly time budget reached; remaining values retained
+- new-product / candidate-7adf64bfb575b10d7fe3: Nightly time budget reached; remaining values retained
 - new-product / candidate-bb8c7bd9d2abe874bd38: Source does not state the material pack weight; listing skipped
-- new-product / candidate-1c51362ea4baf097ec42: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-e54953112435f7851f7d: Nightly time budget reached; remaining values retained
+- new-product / candidate-e3a9e3830828ffd9ebe1: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-52a4620525cbd68885c7: Nightly time budget reached; remaining values retained
 - new-product / candidate-e1018ed7789958ed6ff5: Source does not state the material pack weight; listing skipped
+- new-product / candidate-1c51362ea4baf097ec42: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-aaacf110cc7334e3b1b5: Nightly time budget reached; remaining values retained
 - new-product / candidate-2c13fd9ec3a082456637: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-3843af17cf677da2ce92: Nightly time budget reached; remaining values retained
-- new-product / candidate-d2260559bbb0b99229cf: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-fea8cb52897bf7880c08: Nightly time budget reached; remaining values retained
-- new-product / candidate-e39f581b4cf5f66fcecb: Nightly time budget reached; remaining values retained
+- new-product / candidate-707c27aa86b2f07612b6: Nightly time budget reached; remaining values retained
+- new-product / candidate-f6d51c6c4788254f6cfc: Nightly time budget reached; remaining values retained
 - new-product / candidate-12a34970292b027d7336: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-4f4ae5e11437352fddd1: Nightly time budget reached; remaining values retained
-- new-product / candidate-bcc4faf85f0984dc5989: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-66479cf8687a7dde5261: Nightly time budget reached; remaining values retained
+- new-product / candidate-4027d597bb89cd834c01: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-04917eb1f6b278e2e99e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0f404e6632e5d71fa28d: Nightly time budget reached; remaining values retained
-- new-product / candidate-86740f0b5e4fb5b70a3a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-9aec34d1cd9e9b39d5e4: Nightly time budget reached; remaining values retained
+- new-product / candidate-6b7bbc01fce744638cdf: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e1979a4a91c19adb30e4: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-424760994a8d0ccf9013: Nightly time budget reached; remaining values retained
-- new-product / candidate-abdeaa25795247f2d3c4: Pack weight is ambiguous; listing skipped
-- new-product / candidate-ed1449e689953baa758b: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-a76af1168e4e3d57e53e: Nightly time budget reached; remaining values retained
+- new-product / candidate-4107d1ee56bcb3a242df: Nightly time budget reached; remaining values retained
 - new-product / candidate-b3213602aa2773ca9d32: No verified product image URL
+- new-product / candidate-ed1449e689953baa758b: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-4e869244a267b441db1b: Nightly time budget reached; remaining values retained
+- new-product / candidate-abdeaa25795247f2d3c4: Pack weight is ambiguous; listing skipped
 - new-product / candidate-5afee14736454d88fc60: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-2881a70d246139a2ff78: Nightly time budget reached; remaining values retained
+- new-product / candidate-7aafc962292c90b0d78f: Nightly time budget reached; remaining values retained
 - new-product / candidate-cdb3767d138d2d7c6180: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-dc78f6edbe02fc40e1f7: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-85e42f31fd4715967639: Nightly time budget reached; remaining values retained
+- new-product / candidate-43b8308bc70027ad914f: Nightly time budget reached; remaining values retained
 - new-product / candidate-1aebc1c8312c8adf7906: Cannot confirm that the product is a material or printer
 - new-product / candidate-6822006f55a9798d645b: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-7a318a7d88fce19fcd88: Nightly time budget reached; remaining values retained
-- new-product / candidate-69247c9284791b0ebab2: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-41c84942aa0dc9adbf38: Nightly time budget reached; remaining values retained
+- new-product / candidate-ebf9b1d3e72f736bf24f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-3e14911085f0e6f34583: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-13c4c3f1eab5d8b2f7af: Nightly time budget reached; remaining values retained
-- new-product / candidate-2a2b68d211180ac4fa09: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-139e6fbb6ca09adcadfa: Nightly time budget reached; remaining values retained
+- new-product / candidate-4ea20b8ed299d9880cab: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-f74ed033086093348128: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-f33bfbf79c55caa97b7f: Nightly time budget reached; remaining values retained
-- new-product / candidate-da61853911348f351d42: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8b4a0c44e0e7aa65d9fc: Nightly time budget reached; remaining values retained
+- new-product / candidate-d5af9654d1aa5f033bcd: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-996e4bc5849cde77a140: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-c68f29fc3473f0ebdf78: Nightly time budget reached; remaining values retained
+- new-product / candidate-08b876cbfd5945451377: Nightly time budget reached; remaining values retained
 - new-product / candidate-49f39ed207cee461ac2b: No verified product image URL
 - new-product / candidate-586f98236ab9c9055895: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-0ec4abeebdf82398b988: Nightly time budget reached; remaining values retained
+- new-product / candidate-7ffbb236b856f4d89a98: Nightly time budget reached; remaining values retained
 - new-product / candidate-93e068de4a0df62c9511: No verified product image URL
 - new-product / candidate-da7e23e0a9e8eb10a4f3: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-3dc5e919bd2356103db7: Nightly time budget reached; remaining values retained
+- new-product / candidate-4f8cfa46ee37063aa1d3: Nightly time budget reached; remaining values retained
 - new-product / candidate-65419b7f4f83d183280c: No verified product image URL
 - new-product / candidate-3cb41463e53b59802e2c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-4ea61073dd743e730a0b: Nightly time budget reached; remaining values retained
+- new-product / candidate-744ff437632546f48ea4: Nightly time budget reached; remaining values retained
 - new-product / candidate-87e4f098927a5d528e7c: No verified product image URL
 - new-product / candidate-7539feb6f8c680f41c19: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-1d9561f28c352983e204: Nightly time budget reached; remaining values retained
+- new-product / candidate-fd0c92bc118eefa831d2: Nightly time budget reached; remaining values retained
 - new-product / candidate-b9e9ec6dde4c585175bd: No verified product image URL
 - new-product / candidate-bf1f1be3aadcd229b530: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-528f6f8237d2308f0eb3: Nightly time budget reached; remaining values retained
+- new-product / candidate-3fe4c118a671ddf12242: Nightly time budget reached; remaining values retained
 - new-product / candidate-04609d94bc27bb8b136b: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-901becf30900f431b126: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-b13e22c5b6c221732ca7: Nightly time budget reached; remaining values retained
-- new-product / candidate-7ba74608ae7633ba4141: Nightly time budget reached; remaining values retained
+- new-product / candidate-312ae1b60ab604d86fc8: Nightly time budget reached; remaining values retained
+- new-product / candidate-3541ce897964fb24d269: Nightly time budget reached; remaining values retained
 - new-product / candidate-310bd2417a8d666ccc7d: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-50b94fb09565585d81ea: Nightly time budget reached; remaining values retained
-- new-product / candidate-1838924060ed71f4c66f: Nightly time budget reached; remaining values retained
+- new-product / candidate-5696918e7b1728c6c43f: Nightly time budget reached; remaining values retained
+- new-product / candidate-67c5070042ebc58e6a29: Nightly time budget reached; remaining values retained
 - new-product / candidate-b90bb2aceedd36d36f06: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-983796725c7366d2a299: Nightly time budget reached; remaining values retained
-- new-product / candidate-1dc387a3e0742199eaed: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-3396b1f6bebba4170588: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-40a2c3936a893f64e5f2: Nightly time budget reached; remaining values retained
-- new-product / candidate-8a6d946acc889ea38c7e: Source does not state the material pack weight; listing skipped
-- new-product / candidate-887cf5b6d8e466939a53: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-6fdcf760befbbd0188b0: Nightly time budget reached; remaining values retained
-- new-product / candidate-373ce877d9c23ac717ca: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-d2ae4be1b8d91577d406: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-b913de33b4fa406f6c4a: Nightly time budget reached; remaining values retained
-- new-product / candidate-6f7cb75934b81620177c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-01ea03e20ef7a97a24c7: Pack weight outside the supported range
-- new-product / candidate-2268f8e61f69e43dbecf: Nightly time budget reached; remaining values retained
-- new-product / candidate-c92ae9359f2ed0e97bfe: Source does not state the material pack weight; listing skipped
-- new-product / candidate-ad171cf6e96d2d2cfd9d: No verified product image URL
-- new-product / candidate-2951a610177af48a6be2: Nightly time budget reached; remaining values retained
-- new-product / candidate-2e60483896c781886ece: No verified product image URL
-- new-product / candidate-6cee7964e6ee3f77148b: No verified product image URL
-- new-product / candidate-bd9f3670a362b0815332: Nightly time budget reached; remaining values retained
-- new-product / candidate-ff158362b14765e673c8: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-9fadf5cc7eef5d887cc1: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-6f04b04ed294321d93e4: Nightly time budget reached; remaining values retained
-- new-product / candidate-efae28091696448345b7: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-7751df47bbee7b30222b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-32d4fbbc5061cf178126: Nightly time budget reached; remaining values retained
+- new-product / candidate-597229ecedb064b58ce0: Nightly time budget reached; remaining values retained
+- new-product / candidate-8829d333015c8396dc5a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-6be3c34d8cc79a759a58: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-df59a29d2accf53f5247: Nightly time budget reached; remaining values retained
+- new-product / candidate-7db67dad28b40d6801f0: Source does not state the material pack weight; listing skipped
+- new-product / candidate-11a309203b94fe5870dc: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-7bc008198aebeb2f1a6e: Nightly time budget reached; remaining values retained
+- new-product / candidate-a045c82bc41c556f8293: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-6f63a5fb930487cb0a55: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-a17bf82c217b93badd77: Nightly time budget reached; remaining values retained
+- new-product / candidate-944c16cfb134d3b81373: Source does not state the material pack weight; listing skipped
+- new-product / candidate-243ef7eba720e8a5b5b1: Pack weight outside the supported range
+- new-product / candidate-9996dfd7c48695f076be: Nightly time budget reached; remaining values retained
+- new-product / candidate-922db40e7d4704a480f3: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-5f4c5706c8501871873e: No verified product image URL
+- new-product / candidate-e9c661d6fdda8a18b0cb: Nightly time budget reached; remaining values retained
+- new-product / candidate-bfed37a78275231b98c5: No verified product image URL
+- new-product / candidate-992db49097dd65b73d97: No verified product image URL
+- new-product / candidate-94b32782b07b9467b5c6: Nightly time budget reached; remaining values retained
+- new-product / candidate-01aa948e6767a7ee2112: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-de52e959b51252936fba: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e97f3caf15a28d2a39fb: Nightly time budget reached; remaining values retained
+- new-product / candidate-adf858b2817d30f707e4: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-9f94224ad377fe34d8cb: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8855bebe3d1c74f6234d: Nightly time budget reached; remaining values retained
 - new-product / candidate-ce2249dcdfde5ea18239: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f59be60f03df71f55f26: No verified product image URL
-- new-product / candidate-2d9cc70fdc1bd091d246: Nightly time budget reached; remaining values retained
+- new-product / candidate-29d74fbbf0864ea4c82e: No verified product image URL
+- new-product / candidate-1b4fe06eefeb628791de: Nightly time budget reached; remaining values retained
 - new-product / candidate-4bb4c509c86bf1f1bc9b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-c13c1d14dcaa4677400f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-3d1c1fe1b4190f8ffaeb: Nightly time budget reached; remaining values retained
-- new-product / candidate-5f37724eedb575c208f3: Source does not state the material pack weight; listing skipped
-- new-product / candidate-fd50a2b1590a2805869e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-3974d98ab11984e8952d: Nightly time budget reached; remaining values retained
+- new-product / candidate-4a9c2eb5b9c30b8b9ff9: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-1e0bf1671445602822ba: Nightly time budget reached; remaining values retained
+- new-product / candidate-587cc0b24ba5ee2c49f3: Source does not state the material pack weight; listing skipped
+- new-product / candidate-e7cdd785715f09a16428: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-45814e1664045ef395ed: Nightly time budget reached; remaining values retained
 - new-product / candidate-d69b73456b7eb4f699f0: Source does not state the material pack weight; listing skipped
 - new-product / candidate-0234a874fc6e75cf7ceb: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ff13ec30bbb0ddb2e24f: Nightly time budget reached; remaining values retained
+- new-product / candidate-5c384f361ed7ba678285: Nightly time budget reached; remaining values retained
 - new-product / candidate-01a3a6229640e1c16d2e: Source does not state the material pack weight; listing skipped
 - new-product / candidate-2319b4be81d888c3f990: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c36722c4a5ab32e5f153: Nightly time budget reached; remaining values retained
+- new-product / candidate-f62243e5bd28d308b0bd: Nightly time budget reached; remaining values retained
 - new-product / candidate-8a7a128cf8f684c7e1f9: Source does not state the material pack weight; listing skipped
 - new-product / candidate-eadcd7a067161d6ec25a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-739f6eb6eaacd4db6165: Nightly time budget reached; remaining values retained
+- new-product / candidate-a445f118391d0e5df482: Nightly time budget reached; remaining values retained
 - new-product / candidate-0add8859eddb3a16c161: No verified product image URL
 - new-product / candidate-5470c37cfe057b82fd58: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-bc7be09f9f6811d9f721: Nightly time budget reached; remaining values retained
+- new-product / candidate-c951c50b17e407fc0171: Nightly time budget reached; remaining values retained
 - new-product / candidate-0d9aed750e18c20317f4: Source does not state the material pack weight; listing skipped
 - new-product / candidate-5e0d03a54c205b4f80d0: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-21903210fe284801af29: Nightly time budget reached; remaining values retained
+- new-product / candidate-fc4bd874dd02920c02db: Nightly time budget reached; remaining values retained
 - new-product / candidate-511351e39ed99471b8b7: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f8c2353f962e5fcbfa4f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-39c69bd70676532a468e: Nightly time budget reached; remaining values retained
+- new-product / candidate-a0af96b7b60adf853844: Nightly time budget reached; remaining values retained
 - new-product / candidate-ba505e1f377bcee2ca6d: Source does not state the material pack weight; listing skipped
-- new-product / candidate-ef1fe0d11e7955bf92ba: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-013cfc7c768e26ee7da5: Nightly time budget reached; remaining values retained
+- new-product / candidate-cd00f6988046adf110a7: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-598c4d078b012fd08e18: Nightly time budget reached; remaining values retained
 - new-product / candidate-c4bbb190ee77f6b38f1b: Source does not state the material pack weight; listing skipped
-- new-product / candidate-98faf927374a914803f5: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0599f27851f5b7782e8f: Nightly time budget reached; remaining values retained
+- new-product / candidate-487b5f030bfe10394483: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-37aed836ed9a9e74a3cb: Nightly time budget reached; remaining values retained
 - new-product / candidate-75a4b56301e25645073a: Source does not state the material pack weight; listing skipped
 - new-product / candidate-e03ec3f5867183c9d545: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-97d91f192cdb9f1dcd4c: Nightly time budget reached; remaining values retained
+- new-product / candidate-e383f4afc0be9c6f473a: Nightly time budget reached; remaining values retained
 - new-product / candidate-cf09e39db656682aaa04: Source does not state the material pack weight; listing skipped
-- new-product / candidate-36adf1311b3f79c38ef7: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-dff89f90b226b6022031: Nightly time budget reached; remaining values retained
+- new-product / candidate-4c429694c9db80cada35: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-6aacb08af47113842246: Nightly time budget reached; remaining values retained
 - new-product / candidate-afd1af4380bd2f92a11e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-70aefd91079518340357: Nightly time budget reached; remaining values retained
-- new-product / candidate-9d1720930cccc44c9bc6: Nightly time budget reached; remaining values retained
-- new-product / candidate-47750fd49c8f9d952607: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-8bac00622e764436c7cd: Nightly time budget reached; remaining values retained
-- new-product / candidate-e82cedecde8b329b3121: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8312c01b790d6b294c15: Nightly time budget reached; remaining values retained
+- new-product / candidate-6d2ec8a2e963d8851ec9: Nightly time budget reached; remaining values retained
+- new-product / candidate-1eddf2a616f7f77c9f57: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-275de8b0dff80bf2e08e: Nightly time budget reached; remaining values retained
+- new-product / candidate-732bc500c4da78cc5489: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-0991882b948dd2b1962e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-5e8998d60bf89e7d570d: Nightly time budget reached; remaining values retained
-- new-product / candidate-8254bdf28c8839325d25: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0936aa81d696a31f8182: No verified product image URL
-- new-product / candidate-7de07f4ca6bede8786cf: Nightly time budget reached; remaining values retained
-- new-product / candidate-10a4c2ba156f96ee184b: Pack weight is ambiguous; listing skipped
-- new-product / candidate-1e96e17800019cba7353: Pack weight outside the supported range
-- new-product / candidate-05eb63297b6e3eb4b49d: Nightly time budget reached; remaining values retained
+- new-product / candidate-8584d82995ede6bf665e: Nightly time budget reached; remaining values retained
+- new-product / candidate-22a18d54f8b6154dde0d: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-710f40be91a3449cda6e: No verified product image URL
+- new-product / candidate-8561deb024c02f15ee67: Nightly time budget reached; remaining values retained
 - new-product / candidate-78aedc8b9b2e18ef121a: No verified product image URL
-- new-product / candidate-d6feb2d9b97f9bd87481: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-7f67693740c5aaa2a77c: Nightly time budget reached; remaining values retained
+- new-product / candidate-1e96e17800019cba7353: Pack weight outside the supported range
+- new-product / candidate-b2f28af3fcde60842354: Nightly time budget reached; remaining values retained
+- new-product / candidate-10a4c2ba156f96ee184b: Pack weight is ambiguous; listing skipped
+- new-product / candidate-50676104cf3b4bc0cbcf: No verified product image URL
+- new-product / candidate-04f119249c363802ad51: Nightly time budget reached; remaining values retained
 - new-product / candidate-8a6fa22808a9df5d1e37: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-03d0494d30d03806970a: No verified product image URL
-- new-product / candidate-032fd049683c8d3893fb: Nightly time budget reached; remaining values retained
+- new-product / candidate-6d1ca01ecc228b61a31a: Nightly time budget reached; remaining values retained
 - new-product / candidate-fd88792867f3ef7e6869: Cannot confirm that the product is a material or printer
-- new-product / candidate-3ae6e9e1e2e26f610bb9: No verified product image URL
-- new-product / candidate-aba29810d8b659b1c16c: Nightly time budget reached; remaining values retained
-- new-product / candidate-8c818f014748627225fa: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c58be09870e7a2c9263d: No verified product image URL
-- new-product / candidate-dafd08b182a6c053da50: Nightly time budget reached; remaining values retained
-- new-product / candidate-db1b8c3c7a4df36cb2bf: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-79eff769d78f1522af1a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c401f009aaad294acab9: Nightly time budget reached; remaining values retained
-- new-product / candidate-1e0abaad1afe6d1cdf47: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-50676104cf3b4bc0cbcf: No verified product image URL
-- new-product / candidate-6623ac85a614509ce251: Nightly time budget reached; remaining values retained
+- new-product / candidate-9cb0cae572e9d57ca0f9: Nightly time budget reached; remaining values retained
+- new-product / candidate-26658074bfe59c958f1d: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-d6feb2d9b97f9bd87481: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-0d7e230946dcff104983: Nightly time budget reached; remaining values retained
+- new-product / candidate-399e5642e5ac02b5df4a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-3ae6e9e1e2e26f610bb9: No verified product image URL
+- new-product / candidate-14c46b0df0ee61c84357: Nightly time budget reached; remaining values retained
+- new-product / candidate-8ecc2157c4f98dfd31d5: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c58be09870e7a2c9263d: No verified product image URL
+- new-product / candidate-744faa15d07d4e094f19: Nightly time budget reached; remaining values retained
 - new-product / candidate-6e1ecce341e24eb7ebcd: No verified product image URL
-- new-product / candidate-434e8e5937db89d18d45: No verified product image URL
-- new-product / candidate-d458d88a4e173868f5ec: Nightly time budget reached; remaining values retained
-- new-product / candidate-fb9dd5246cb17435e6bf: No verified product image URL
 - new-product / candidate-2b03e707d0e4de80cc21: No verified product image URL
-- new-product / candidate-b080618630e6519eaebc: Nightly time budget reached; remaining values retained
+- new-product / candidate-1dd41ce6df1d06634c41: Nightly time budget reached; remaining values retained
+- new-product / candidate-fb9dd5246cb17435e6bf: No verified product image URL
+- new-product / candidate-434e8e5937db89d18d45: No verified product image URL
+- new-product / candidate-71899220a8e59ccc8558: Nightly time budget reached; remaining values retained
 - new-product / candidate-40638aa6a9c209a7c45b: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-55f5e7d12814c741b256: No verified product image URL
-- new-product / candidate-5e24228527521a5f788d: Nightly time budget reached; remaining values retained
-- new-product / candidate-bb3ec99a522227ea6354: Nightly time budget reached; remaining values retained
+- new-product / candidate-fd117a270a26fba86f6b: Nightly time budget reached; remaining values retained
+- new-product / candidate-3e58856281935bb49802: Nightly time budget reached; remaining values retained
 - new-product / candidate-797d433de58d580eedad: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-63e3d8697aa0f8a696fe: Nightly time budget reached; remaining values retained
-- new-product / candidate-f2a7c959f30cb3ca64e5: Nightly time budget reached; remaining values retained
+- new-product / candidate-d9c0e3ca9ee0b0326229: Nightly time budget reached; remaining values retained
+- new-product / candidate-71c56ecefee6665b4ca1: Nightly time budget reached; remaining values retained
 - new-product / candidate-9cc14bbfd90eb87d64c9: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-2c176e22502ab7fbc8cd: Nightly time budget reached; remaining values retained
-- new-product / candidate-81f2c5343233fef6cab7: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-959af344333d6bf42d4d: Nightly time budget reached; remaining values retained
+- new-product / candidate-8ddd22f312adc40ea27c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-e6d1b7b4a7b3c1be7169: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-cc47675a191ed9a64dfc: Nightly time budget reached; remaining values retained
-- new-product / candidate-7987349b11318d5d7122: Source does not state the material pack weight; listing skipped
+- new-product / candidate-728cb9cee8adf1162b07: Nightly time budget reached; remaining values retained
+- new-product / candidate-57d82f510cd13730b768: Source does not state the material pack weight; listing skipped
 - new-product / candidate-c6800d36db5ebaf7d7e5: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-8d137acbed5cf716df96: Nightly time budget reached; remaining values retained
-- new-product / candidate-8d8afb60e358dc8b2637: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-b0629be5c4ef4fcd5a12: Nightly time budget reached; remaining values retained
+- new-product / candidate-0e92db8ccc4303c8246e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-a29cff698e526d1c1db6: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-7dcdd575c3b9ad260d2a: Nightly time budget reached; remaining values retained
-- new-product / candidate-8685ae813cbdb26cda3e: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-d0bf5a41904812584555: Nightly time budget reached; remaining values retained
+- new-product / candidate-624b0b8ef9d99f1b9c45: Source does not state the material pack weight; listing skipped
 - new-product / candidate-5bb21d6b104dc11a2657: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-edaef95192226117b8a0: Nightly time budget reached; remaining values retained
-- new-product / candidate-5257b819df179cddfdbc: Source does not state the material pack weight; listing skipped
+- new-product / candidate-5b43333056acdef69f47: Nightly time budget reached; remaining values retained
+- new-product / candidate-9d5eb9632af2217bdda8: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-2727035069b99f595386: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-9df63dfebe80b7078e75: Nightly time budget reached; remaining values retained
-- new-product / candidate-bfed37a78275231b98c5: No verified product image URL
+- new-product / candidate-c7a413b84ac0dd3b0ced: Nightly time budget reached; remaining values retained
+- new-product / candidate-27c4f2dcdb0e8222a33e: No verified product image URL
 - new-product / candidate-b67b1bcdbeb650b2235a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-4b020e8430cdffed4745: Nightly time budget reached; remaining values retained
-- new-product / candidate-2edca41b0293d2b93485: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-d23383eca95083b9a007: Nightly time budget reached; remaining values retained
+- new-product / candidate-8fd413ee8711e32aa42c: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7d69620c0b039a255fa4: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-b57db526c8ace25e7cb5: Nightly time budget reached; remaining values retained
-- new-product / candidate-1dab6a6a341f70d0119c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-7340287f0470bc253fb8: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-70d047199ad6a94ed49d: Nightly time budget reached; remaining values retained
+- new-product / candidate-c49d0550e961f3a5273e: Nightly time budget reached; remaining values retained
+- new-product / candidate-d0444530e0cc769dba71: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-eda9f575918075335532: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-6f8c7201c324baaa7713: Nightly time budget reached; remaining values retained
 - new-product / candidate-3bea745fc35b2df853a3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-865d683b6f17bc55ed88: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-2b17dfd1c1c8a75bb898: Nightly time budget reached; remaining values retained
+- new-product / candidate-4fde949f399f1938bc64: Nightly time budget reached; remaining values retained
 - new-product / candidate-621f2cd559d37c725d62: Source does not state the material pack weight; listing skipped
 - new-product / candidate-5164eb8f2a6240c24df2: Pack weight outside the supported range
-- new-product / candidate-f553e1490640a8efb727: Nightly time budget reached; remaining values retained
-- new-product / candidate-ac571b6a9cabf83ff133: Source does not state the material pack weight; listing skipped
+- new-product / candidate-a7059578c59273479c9e: Nightly time budget reached; remaining values retained
+- new-product / candidate-f7d93b556fa9c8afe4ef: Source does not state the material pack weight; listing skipped
 - new-product / candidate-a4bee4da1967d5788220: Pack weight outside the supported range
-- new-product / candidate-55c5443acd14fef89242: Nightly time budget reached; remaining values retained
+- new-product / candidate-a52638f090d44f2456bb: Nightly time budget reached; remaining values retained
 - new-product / candidate-5baeb8bcc2632cd1ba06: Source does not state the material pack weight; listing skipped
 - new-product / candidate-0264bc7afc19bf0f5e65: Pack weight outside the supported range
-- new-product / candidate-69d41c2288fdcd5316c6: Nightly time budget reached; remaining values retained
+- new-product / candidate-9e920d14fd56ae2b2b32: Nightly time budget reached; remaining values retained
 - new-product / candidate-773891648e0351b28856: Source does not state the material pack weight; listing skipped
 - new-product / candidate-81c6376b6619624a04e3: Pack weight outside the supported range
-- new-product / candidate-3274b4f8d767286aaecd: Nightly time budget reached; remaining values retained
+- new-product / candidate-e9441f49a002a579e069: Nightly time budget reached; remaining values retained
 - new-product / candidate-60baa3eb48d5bd28e09e: No verified product image URL
 - new-product / candidate-7dfb7f9c4b61dee79ad5: No verified product image URL
-- new-product / candidate-0654ae1f24b32b225234: Nightly time budget reached; remaining values retained
+- new-product / candidate-9aa72f7231cc4d97660d: Nightly time budget reached; remaining values retained
 - new-product / candidate-9698e0ac5c964708c259: Source does not state the material pack weight; listing skipped
 - new-product / candidate-3c2c78386f8cd6b0e666: No verified product image URL
-- new-product / candidate-833f31704523a3bf257c: Nightly time budget reached; remaining values retained
+- new-product / candidate-d098444b75dee51d056f: Nightly time budget reached; remaining values retained
 - new-product / candidate-6bc3c37bd3471536e2c0: Source does not state the material pack weight; listing skipped
 - new-product / candidate-7f935462c912140d0de8: No verified product image URL
-- new-product / candidate-2becf30d7adfd40d11c5: Nightly time budget reached; remaining values retained
+- new-product / candidate-4a766f02429879641f0c: Nightly time budget reached; remaining values retained
 - new-product / candidate-b936314ee2db99e213b6: No verified product image URL
-- new-product / candidate-c6f2f96e1237c091cb02: Nightly time budget reached; remaining values retained
-- new-product / candidate-41369866d31418706536: Nightly time budget reached; remaining values retained
-- new-product / candidate-c60920a2a9d71ddcfdd5: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-f4b052dfe50e3cdb8583: Nightly time budget reached; remaining values retained
-- new-product / candidate-fd8077f3986b55c09abb: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-8aa1c7ac02a61a2971a5: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-08ae1fd64db605c8cdf3: Nightly time budget reached; remaining values retained
-- new-product / candidate-946da20c7b32a5df84e5: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-166a4f86777ad5f266fe: Nightly time budget reached; remaining values retained
+- new-product / candidate-c506508b052734a41d4c: Nightly time budget reached; remaining values retained
+- new-product / candidate-bae4195fe76da3e21b85: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-1eedfa6df8c98aa0c057: Nightly time budget reached; remaining values retained
+- new-product / candidate-2dd81b242d796c355da3: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-172a031e44f899aa3a83: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-0863f4c4f965352ce49a: Nightly time budget reached; remaining values retained
+- new-product / candidate-3d797c72fac8ea781261: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-0997eb7543eca6ec71b2: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-723bcd0fd5eb3334c992: Nightly time budget reached; remaining values retained
-- new-product / candidate-1f46194391eaa53ba53b: Pack weight is ambiguous; listing skipped
-- new-product / candidate-2e503e165b5b5f9e37d6: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-6192ee1f6a972c8fb749: Nightly time budget reached; remaining values retained
+- new-product / candidate-fa5be47369661bdcc8cd: Nightly time budget reached; remaining values retained
 - new-product / candidate-8533d1e1b49e569ef7a1: No verified product image URL
+- new-product / candidate-2e503e165b5b5f9e37d6: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-a3f1523e86c6f4c2e30d: Nightly time budget reached; remaining values retained
+- new-product / candidate-1f46194391eaa53ba53b: Pack weight is ambiguous; listing skipped
 - new-product / candidate-22be3308632160b47954: Source does not state the material pack weight; listing skipped
-- new-product / candidate-2d2d8520de8865949491: Nightly time budget reached; remaining values retained
+- new-product / candidate-5e726ae301ef95a71470: Nightly time budget reached; remaining values retained
 - new-product / candidate-e2e322e447a0ed39ce5b: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-777f76d4b3bc677652fc: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c6c6e197a28ddcbaff92: Nightly time budget reached; remaining values retained
+- new-product / candidate-50e15c08829d541f8e11: Nightly time budget reached; remaining values retained
 - new-product / candidate-d3fc34120af6820bb5c8: Cannot confirm that the product is a material or printer
 - new-product / candidate-56b3a5930637f992af55: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-38035b4b0f34ca14e8cc: Nightly time budget reached; remaining values retained
-- new-product / candidate-af45ac2ada2a5fdaa399: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-93c229bed0afb8075fbc: Nightly time budget reached; remaining values retained
+- new-product / candidate-7f179831cc9071cda4d7: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-d48520b89076b64e3976: Source does not state the material pack weight; listing skipped
-- new-product / candidate-a225ef7b4ee09f5767dc: Nightly time budget reached; remaining values retained
-- new-product / candidate-7923e0b0abf44267981b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-741e15151bd45baaebe8: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c783da60f03062174cbe: Nightly time budget reached; remaining values retained
-- new-product / candidate-aff7cf5529ff7886d593: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ca777d8ba67b83850315: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-76e83af2f48fbde257c6: Nightly time budget reached; remaining values retained
+- new-product / candidate-c51656521e03a523f576: Nightly time budget reached; remaining values retained
+- new-product / candidate-8b9100e49a4783f050f7: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-b2f7a3b5bdc2cddc022e: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-5cd88dbf5c6f20678a91: Nightly time budget reached; remaining values retained
+- new-product / candidate-e1a25563cb22313eb095: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-5eb2e1a7530ae6a8de4a: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-a97c99fde432d8f9d90b: Nightly time budget reached; remaining values retained
 - new-product / candidate-66bd0411faa23d6e7899: No verified product image URL
-- new-product / candidate-af5476a3f85423d751b6: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-05323f906da7c7bf35bb: Nightly time budget reached; remaining values retained
+- new-product / candidate-79c2790e9b2ee5aad1f2: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-83c806ffd127c1c189ca: Nightly time budget reached; remaining values retained
 - new-product / candidate-a5e08baf0220c55e60fb: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-9d2b5e551cb2c34e2228: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-22aba0fb8faff72cc5ac: Nightly time budget reached; remaining values retained
-- new-product / candidate-a4f5f15fb2f7cd8591f0: Nightly time budget reached; remaining values retained
-- new-product / candidate-670f1ecb6ff0d787adb4: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-7015d14d656ab7265b00: Nightly time budget reached; remaining values retained
-- new-product / candidate-e0c6127959814b5a5ed1: Nightly time budget reached; remaining values retained
-- new-product / candidate-1b04edd7a4d3eb99cb23: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-d6a9f362ed2090066bb1: Nightly time budget reached; remaining values retained
-- new-product / candidate-99619c5e65df55b6fe4a: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-5628e47bb86bace7dbf4: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-e7c2f7abba2216f655eb: Nightly time budget reached; remaining values retained
-- new-product / candidate-9d26602430440dbec46c: Source does not state the material pack weight; listing skipped
-- new-product / candidate-cf364b829dad645fdae7: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-60c867201fca91225e9d: Nightly time budget reached; remaining values retained
-- new-product / candidate-b02126f6304eb0101a88: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c6afadb31fde60286c0d: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-4a0a562d85c302cc5a7a: Nightly time budget reached; remaining values retained
-- new-product / candidate-0d37b2ed627f8c1fde46: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-7e88dd1b9e40f3979028: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-c97e053cba1fef56d5f2: Nightly time budget reached; remaining values retained
-- new-product / candidate-76f4e8e125381f0262f4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-040ee27ca28d2943a0f2: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-3c6f4da26e5072c8c5fe: Nightly time budget reached; remaining values retained
-- new-product / candidate-27c4f2dcdb0e8222a33e: No verified product image URL
-- new-product / candidate-82d844f3ef88200ad93e: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-62c52075f08c6f257411: Nightly time budget reached; remaining values retained
-- new-product / candidate-8fd413ee8711e32aa42c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-993c285ee1d1d2a518bb: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-2ea82bdeed654527b95b: Nightly time budget reached; remaining values retained
-- new-product / candidate-29ca89dedc7aa5d3830f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-84d730f478fa35f23c23: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-4e233b6091c316b1b449: Nightly time budget reached; remaining values retained
-- new-product / candidate-0929aeeaa4018af60ad4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-d01a99ee3ecd5ba5cf00: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-dbb7ab464d11efdb35a1: Nightly time budget reached; remaining values retained
-- new-product / candidate-1cff3f67e95da1afe9e8: Source does not state the material pack weight; listing skipped
-- new-product / candidate-4a4711d217cc9d14fbae: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c1d962abb72c62a90150: Nightly time budget reached; remaining values retained
-- new-product / candidate-fe6ae1137636488188e2: Source does not state the material pack weight; listing skipped
-- new-product / candidate-0cb4b39a7b3b664b4753: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ad4ec2e7ba93efb36b1e: Nightly time budget reached; remaining values retained
-- new-product / candidate-68fb2c67d16fcef82a00: Source does not state the material pack weight; listing skipped
-- new-product / candidate-92b527b60b4e57c9065b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ba3e954f1e4b40aa5979: Nightly time budget reached; remaining values retained
-- new-product / candidate-e87494241b1aa1654fc2: Source does not state the material pack weight; listing skipped
-- new-product / candidate-19115da25f9cc78d0d01: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-bd35c6e88a3a7f26da68: Nightly time budget reached; remaining values retained
-- new-product / candidate-22f0d3a8e5997786947e: No verified product image URL
-- new-product / candidate-ef6ea85a2e5e5b2ec92c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-9778245d9c0a18801bdd: Nightly time budget reached; remaining values retained
-- new-product / candidate-b962c14d0b6c193d739d: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f104d8cd54aa13d6cfc0: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-e49d6ce9aaae73625600: Nightly time budget reached; remaining values retained
-- new-product / candidate-e5adec06823c7bb17e02: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-1391e6a8f988ffe47a67: Nightly time budget reached; remaining values retained
-- new-product / candidate-85cb2cdc46aea43ce909: Nightly time budget reached; remaining values retained
-- new-product / candidate-575aec58452292dcd7d5: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-3fd4f1866483df2d0222: Nightly time budget reached; remaining values retained
-- new-product / candidate-b524344df48bf505d07b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-777e7ff01ce281c7fc7c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-7f11ef7ebac825280774: Nightly time budget reached; remaining values retained
-- new-product / candidate-50204ace7ef5854fe995: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-a662ac6ce3ae79bb9dca: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0b8c1eb707126f048f58: Nightly time budget reached; remaining values retained
-- new-product / candidate-752e897630bfc7230c5c: Pack weight is ambiguous; listing skipped
-- new-product / candidate-3cce4a0d29789edb0a68: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-f0107a1c7de53aaac323: Nightly time budget reached; remaining values retained
-- new-product / candidate-7cc1cafb3bebb08dc731: No verified product image URL
-- new-product / candidate-1dc2a59a37b5d8199a20: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-714f1bba842fdf22ab5d: Nightly time budget reached; remaining values retained
-- new-product / candidate-6d8d57cad65ba6bf0221: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-84612e6df55d63d920da: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-80746d7eb08d057dd03c: Nightly time budget reached; remaining values retained
-- new-product / candidate-98065dad2d0c1fcd7cb4: Cannot confirm that the product is a material or printer
-- new-product / candidate-64abd9df351f5ed97c66: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-07062a3d224b6fea88a7: Nightly time budget reached; remaining values retained
-- new-product / candidate-4a70efc321491230595e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ea77189f458f0e9ac5fb: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-baff5986ca44dc4f9171: Nightly time budget reached; remaining values retained
-- new-product / candidate-edf0bb328646818aaca0: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-298663a97dfaf195336b: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-9b1ca1a3b733e9b76c62: Nightly time budget reached; remaining values retained
-- new-product / candidate-375596ccdea72a172625: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-92323e9f8286c40473a7: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-458ec0f40d83da41c6df: Nightly time budget reached; remaining values retained
-- new-product / candidate-2c9e4c6af4c74e396eca: No verified product image URL
-- new-product / candidate-494ba60c2aea2f73c28e: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-0fb3e76f4612358e3934: Nightly time budget reached; remaining values retained
-- new-product / candidate-10fb5dfd3344fc12a900: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-5ba9b308837cfd4d0816: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-7b67c66dccbdddae7696: Nightly time budget reached; remaining values retained
-- new-product / candidate-3ab0b8ebecfe791ec073: Nightly time budget reached; remaining values retained
-- new-product / candidate-e81dbebccf99cb2da4d7: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-2ac87905953be6dbab32: Nightly time budget reached; remaining values retained
-- new-product / candidate-2ac2b40c496dd0fcdcae: Nightly time budget reached; remaining values retained
-- new-product / candidate-33e5ebf1047ecd216c79: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-09ce1129d0b026cef7b8: Nightly time budget reached; remaining values retained
-- new-product / candidate-3a3b8b4dbd7abce11f42: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-71971d53204fa303e61e: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-df6e24c66560c7b68c3f: Nightly time budget reached; remaining values retained
-- new-product / candidate-0df35bd996f9527afdde: Source does not state the material pack weight; listing skipped
-- new-product / candidate-a7a57bb0f0c5016858e5: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-4107623d1442484bc84a: Nightly time budget reached; remaining values retained
-- new-product / candidate-7002453cb4743d08e29d: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-5a4ff0aae40fd79d9ab4: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-404709142e74ad6211fe: Nightly time budget reached; remaining values retained
-- new-product / candidate-177480d7c2b951a5415c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-9c8c0e35ddf932b10964: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-3347ce3039eee77f2c71: Nightly time budget reached; remaining values retained
-- new-product / candidate-2f9e17b1ab4d40d9170f: Source does not state the material pack weight; listing skipped
-- new-product / candidate-4aee272d602fef188df4: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-4c2238b8f8dd5183350d: Nightly time budget reached; remaining values retained
+- new-product / candidate-fb619b73e19b3e511ad8: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-e83778e8fa46801add6d: Nightly time budget reached; remaining values retained
+- new-product / candidate-f7b83e9e292e019f29be: Nightly time budget reached; remaining values retained
+- new-product / candidate-6816504786877521ef3e: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-96f367810489f9f71464: Nightly time budget reached; remaining values retained
+- new-product / candidate-23471692ba1272b1a9b8: Nightly time budget reached; remaining values retained
+- new-product / candidate-06d440a13417e58ab5e9: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-13492360b09a2d9b6477: Nightly time budget reached; remaining values retained
+- new-product / candidate-6cc04a14b92994f2a451: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-3429ae55d58c91e274c4: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-da646f4f3f6f217c4d1c: Nightly time budget reached; remaining values retained
+- new-product / candidate-8abba208974d5b85ee19: Source does not state the material pack weight; listing skipped
+- new-product / candidate-7ed120f4097bd28074c1: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-3fa665c6a42dd7181fa0: Nightly time budget reached; remaining values retained
+- new-product / candidate-38fb02377155dfedc6f2: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c5f37b3fa43b2ea8b72d: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-45897eeee6342dd65f0c: Nightly time budget reached; remaining values retained
+- new-product / candidate-58cd9aa090dd746c2e0d: Source does not state the material pack weight; listing skipped
+- new-product / candidate-9ad829ea4028fdf855bc: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-845bd91a6de27391f895: Nightly time budget reached; remaining values retained
+- new-product / candidate-0afa5f93320b13c11a78: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-f3c328e4e315bf50ef92: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-7761d2f2f487e477f9d9: Nightly time budget reached; remaining values retained
 - new-product / candidate-911ed296d1e0706b5e53: No verified product image URL
-- new-product / candidate-005812f1e9559d038380: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-86588ffc584d474b7719: Nightly time budget reached; remaining values retained
+- new-product / candidate-d263ca12b164c4194600: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-a74fbec8e9b54585f6df: Nightly time budget reached; remaining values retained
 - new-product / candidate-97d78d83285eeac360a9: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8fccc92d29d131812e19: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-1584bbac56dae468d0dd: Nightly time budget reached; remaining values retained
+- new-product / candidate-b4d94119f9d5e15abd5b: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-eb4fa1216a4deef2c97f: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-cbd02371d3c35ad77e6f: Nightly time budget reached; remaining values retained
+- new-product / candidate-0929aeeaa4018af60ad4: Source does not state the material pack weight; listing skipped
+- new-product / candidate-291d631cb95400885c7f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-fc1a4a16083ce265a0de: Nightly time budget reached; remaining values retained
+- new-product / candidate-1cff3f67e95da1afe9e8: Source does not state the material pack weight; listing skipped
+- new-product / candidate-d2260559bbb0b99229cf: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-d11dc2295d633a4ceff8: Nightly time budget reached; remaining values retained
+- new-product / candidate-e428205b7de6779ce969: Source does not state the material pack weight; listing skipped
+- new-product / candidate-99440aac98d5b3eaff0f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-3f2f76a2bcb085b31e05: Nightly time budget reached; remaining values retained
+- new-product / candidate-68fb2c67d16fcef82a00: Source does not state the material pack weight; listing skipped
+- new-product / candidate-1f22f45f155c17e83b41: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-0edca10f9e8c522dd792: Nightly time budget reached; remaining values retained
+- new-product / candidate-e87494241b1aa1654fc2: Source does not state the material pack weight; listing skipped
+- new-product / candidate-92b527b60b4e57c9065b: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-90c6d21ae61c4b094087: Nightly time budget reached; remaining values retained
+- new-product / candidate-22f0d3a8e5997786947e: No verified product image URL
+- new-product / candidate-133b384d1de63868808e: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e34a95ea30ec37079d7a: Nightly time budget reached; remaining values retained
+- new-product / candidate-b962c14d0b6c193d739d: Source does not state the material pack weight; listing skipped
+- new-product / candidate-9b69d23b21640a508b44: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-f25dd2eb380c3f69eb94: Nightly time budget reached; remaining values retained
+- new-product / candidate-7f0561afad2adcaf648f: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-cda9eb46fe42343af7e5: Nightly time budget reached; remaining values retained
+- new-product / candidate-eb081c1ece45680cad4b: Nightly time budget reached; remaining values retained
+- new-product / candidate-5edb3d3086380c613f85: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-01724366b35d5d737630: Nightly time budget reached; remaining values retained
+- new-product / candidate-58b7f5df5d13419f4b85: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-1255996e411d85b1c90c: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-8afd2dcfdc61afdc1179: Nightly time budget reached; remaining values retained
+- new-product / candidate-240ff13c7f91190e9ebe: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-7557e41d8f21a4bceec1: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-21bdf213c06e9406a4c4: Nightly time budget reached; remaining values retained
+- new-product / candidate-7cc1cafb3bebb08dc731: No verified product image URL
+- new-product / candidate-858318d82c2ec0a65eb1: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-867e3fd9b2de566bd8ff: Nightly time budget reached; remaining values retained
+- new-product / candidate-752e897630bfc7230c5c: Pack weight is ambiguous; listing skipped
+- new-product / candidate-298663a97dfaf195336b: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-56532a07364edde95afd: Nightly time budget reached; remaining values retained
+- new-product / candidate-6d8d57cad65ba6bf0221: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-494ba60c2aea2f73c28e: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-267ed447c348ec00f62c: Nightly time budget reached; remaining values retained
+- new-product / candidate-98065dad2d0c1fcd7cb4: Cannot confirm that the product is a material or printer
+- new-product / candidate-5ba9b308837cfd4d0816: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-92dbf82cfb655510ba43: Nightly time budget reached; remaining values retained
+- new-product / candidate-31c829ef3f31a657af30: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-d2db8c6642c6ed6b3289: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-1bb28b9bc8364d01b2de: Nightly time budget reached; remaining values retained
+- new-product / candidate-fbc0acc9cf1156f83610: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-06dac85064895d98c49f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c17e2a7839d8b0283d46: Nightly time budget reached; remaining values retained
+- new-product / candidate-3a6e2c8d700c8289ed3e: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-de719882ef81870d72ce: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-6d7886c1a308e836f63b: Nightly time budget reached; remaining values retained
+- new-product / candidate-2c9e4c6af4c74e396eca: No verified product image URL
+- new-product / candidate-33e5ebf1047ecd216c79: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-30c12a0d75de06a14809: Nightly time budget reached; remaining values retained
+- new-product / candidate-10fb5dfd3344fc12a900: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-92323e9f8286c40473a7: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-3713d3db76c870c37182: Nightly time budget reached; remaining values retained
+- new-product / candidate-1532fef2e191d1309886: Nightly time budget reached; remaining values retained
+- new-product / candidate-007bff64f2313f82100a: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-d91d3a2da0d440efc711: Nightly time budget reached; remaining values retained
+- new-product / candidate-35bec1de56a91f82f934: Nightly time budget reached; remaining values retained
+- new-product / candidate-71971d53204fa303e61e: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-4d4e6d53e2356904a882: Nightly time budget reached; remaining values retained
+- new-product / candidate-d5e8a63c603e312861a8: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-a7a57bb0f0c5016858e5: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-fb731ca1fe43dcf6da51: Nightly time budget reached; remaining values retained
+- new-product / candidate-7ecc5c74e358990659ba: Source does not state the material pack weight; listing skipped
+- new-product / candidate-644adc58155a006b1d7d: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-148a8a4dfb8f392d676f: Nightly time budget reached; remaining values retained
+- new-product / candidate-119698379972732a471a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-5a4ff0aae40fd79d9ab4: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-9925f10c7c4c9696aa43: Nightly time budget reached; remaining values retained
+- new-product / candidate-9fb91e376b1f8770f856: Source does not state the material pack weight; listing skipped
+- new-product / candidate-e81dbebccf99cb2da4d7: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-bd28c868e2818c5593bd: Nightly time budget reached; remaining values retained
+- new-product / candidate-ee1c57c3c02d2a042a1f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-9c8c0e35ddf932b10964: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e7c7b1634dfa76a8aa9a: Nightly time budget reached; remaining values retained
+- new-product / candidate-bb223be74b046f09b4d3: No verified product image URL
+- new-product / candidate-005812f1e9559d038380: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e51bada0562c084212f0: Nightly time budget reached; remaining values retained
+- new-product / candidate-1d09b5d94a4aa78db580: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-826e185d6413ca41efde: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-e7d3c7d6c85c7bcf98dc: Nightly time budget reached; remaining values retained
-- new-product / candidate-63e34b8ceb41c310e429: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-b78a61ae1a588d29713e: Nightly time budget reached; remaining values retained
+- new-product / candidate-4e19c7ba5ea4db4ad641: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-7af7eb1bce91cbdcf85c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-9e529abdf2c93a85e315: Nightly time budget reached; remaining values retained
+- new-product / candidate-f2ecc23faef6bbf05c1d: Nightly time budget reached; remaining values retained
 - new-product / candidate-35e18b38e9c22a973f4d: Source does not state the material pack weight; listing skipped
 - new-product / candidate-855fb8562fd03578fa6c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-e257a241c4312ce89cc4: Nightly time budget reached; remaining values retained
+- new-product / candidate-b3ee011b1f1834ce350e: Nightly time budget reached; remaining values retained
 - new-product / candidate-131e3d9f0f313e69bd63: Source does not state the material pack weight; listing skipped
 - new-product / candidate-068d3a0c74126fd1d016: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-557faf077f8f4c145551: Nightly time budget reached; remaining values retained
-- new-product / candidate-b4f571d944feb8e7c64e: Source does not state the material pack weight; listing skipped
+- new-product / candidate-ca8669f09def7f58fffc: Nightly time budget reached; remaining values retained
+- new-product / candidate-488002b6bccfb6564ef3: Source does not state the material pack weight; listing skipped
 - new-product / candidate-a5d99b0f51fdc0bfcc47: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-103a665d50f789bd6db7: Nightly time budget reached; remaining values retained
+- new-product / candidate-a1efe9cbfd55752306cd: Nightly time budget reached; remaining values retained
 - new-product / candidate-d111bc72dc1622cbea4f: Source does not state the material pack weight; listing skipped
 - new-product / candidate-f94929effa7a300103c9: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-ca4689af86b8c1de2d5c: Nightly time budget reached; remaining values retained
+- new-product / candidate-3f777643b54266da6913: Nightly time budget reached; remaining values retained
 - new-product / candidate-287f9e321ada63a6c36e: Source does not state the material pack weight; listing skipped
 - new-product / candidate-986672534d394a25feda: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-a8d43393bc1be570ef29: Nightly time budget reached; remaining values retained
+- new-product / candidate-207b477672b09f235448: Nightly time budget reached; remaining values retained
 - new-product / candidate-01687b011525f354a7a4: No verified product image URL
-- new-product / candidate-b4baf7fb5e570bdb11e2: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0f2c0490a72893d4a04b: Nightly time budget reached; remaining values retained
-- new-product / candidate-1ddf72e2a5e55bbadbb9: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-24e311cf6a099dcd6bb2: Nightly time budget reached; remaining values retained
-- new-product / candidate-dc40fd9679b378bdd1d9: Nightly time budget reached; remaining values retained
-- new-product / candidate-92174ba939d0d064a1ae: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0d9798f9f1a32db54ce2: Nightly time budget reached; remaining values retained
-- new-product / candidate-a4d8a0312040eecc4153: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c9f02e3773d8b8303054: Pack weight outside the supported range
-- new-product / candidate-0ca62a40152fb899c827: Nightly time budget reached; remaining values retained
-- new-product / candidate-3d79dcb5a20d129b2e15: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0507e68604918058eaee: No verified product image URL
-- new-product / candidate-8cf995f573633c3ef3e9: Nightly time budget reached; remaining values retained
-- new-product / candidate-d8eb2a0ac9889d5e3041: Pack weight is ambiguous; listing skipped
-- new-product / candidate-c95aee85ef81c211c5c7: No verified product image URL
-- new-product / candidate-a3f0704dc168671053ec: Nightly time budget reached; remaining values retained
+- new-product / candidate-702dfb051a0ba501b0a1: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-df25a0859de6fba99742: Nightly time budget reached; remaining values retained
+- new-product / candidate-584bce8d93569dbf4536: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-83c36ff4f8d1a57608e9: Nightly time budget reached; remaining values retained
+- new-product / candidate-594bd40058bf30d479e1: Nightly time budget reached; remaining values retained
+- new-product / candidate-b95c0775277dbd6dd24f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-c18e6b1f0deb4934fc18: Nightly time budget reached; remaining values retained
+- new-product / candidate-974033d847849103ddfc: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-7708ae87299cbe64f301: Pack weight outside the supported range
+- new-product / candidate-f5e47749bc1e4a235d4f: Nightly time budget reached; remaining values retained
+- new-product / candidate-12a08c85ca9353956648: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e659cb3110504c218e85: No verified product image URL
+- new-product / candidate-72b6a372afa7898e9b41: Nightly time budget reached; remaining values retained
 - new-product / candidate-cbe9e290f1db39bd4e14: No verified product image URL
-- new-product / candidate-d82522117bc2b7af82ac: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-63d1ef68f4547bf9de4c: Nightly time budget reached; remaining values retained
+- new-product / candidate-daadbf0d5d8ebae62fd4: No verified product image URL
+- new-product / candidate-5e77d4ec482820299bce: Nightly time budget reached; remaining values retained
+- new-product / candidate-d8eb2a0ac9889d5e3041: Pack weight is ambiguous; listing skipped
+- new-product / candidate-b36d078e84d6a7a2a56e: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-97a5e4368c6eb1ad227d: Nightly time budget reached; remaining values retained
 - new-product / candidate-fc18a1faa755683d49bd: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-259b1c1bf62a8d536f75: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-32d62fdca5d71296b60f: Nightly time budget reached; remaining values retained
+- new-product / candidate-5e7b6547c3693620e7e9: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-75547e005cd1be8dd1c8: Nightly time budget reached; remaining values retained
 - new-product / candidate-8ffe502e3061da5c0f8d: Cannot confirm that the product is a material or printer
-- new-product / candidate-f59be60f03df71f55f26: No verified product image URL
-- new-product / candidate-c7ad655748a1fbd1de40: Nightly time budget reached; remaining values retained
+- new-product / candidate-87cdbbf89b15adebafd5: No verified product image URL
+- new-product / candidate-202399b9794660471d68: Nightly time budget reached; remaining values retained
 - new-product / candidate-dc55a6151d91d1d79c18: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-479881a60d086895fd57: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-cec1db6f141b8ce9728b: Nightly time budget reached; remaining values retained
+- new-product / candidate-a410baa2b1d5b26aedbd: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-a06a283a91017a2436a0: Nightly time budget reached; remaining values retained
 - new-product / candidate-07b70d13ad2120f9b099: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ee3d0574ca92381edf5e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-eeae41a7d3457b9894c4: Nightly time budget reached; remaining values retained
+- new-product / candidate-726cda600e280a0a4f85: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-5aeb7b14145d759a48d0: Nightly time budget reached; remaining values retained
 - new-product / candidate-eb925cc272c930520169: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-9495b557932f11ac99b3: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-f8c7955fa4005b578032: Nightly time budget reached; remaining values retained
+- new-product / candidate-87a543cc45dd6a679114: Nightly time budget reached; remaining values retained
 - new-product / candidate-d225c76e19c788dfa5f1: No verified product image URL
 - new-product / candidate-6c2c5838ed6c97f3a97e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-5809c2cc90cf6a660ff6: Nightly time budget reached; remaining values retained
+- new-product / candidate-361339aceb8a4940dab5: Nightly time budget reached; remaining values retained
 - new-product / candidate-eac6fc313b3947e425e8: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-5761be978497cc54b18c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-5c96a9ec6d6187d81d0f: Nightly time budget reached; remaining values retained
-- new-product / candidate-c83dce5f59a7b9896e7e: Nightly time budget reached; remaining values retained
+- new-product / candidate-d4be7206cb110a2f97b7: Nightly time budget reached; remaining values retained
+- new-product / candidate-1bbbfa8fc5c3e13c3d78: Nightly time budget reached; remaining values retained
 - new-product / candidate-720e31d1c717e75d3c4c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-898a4664c0bf5337926f: Nightly time budget reached; remaining values retained
-- new-product / candidate-f15ffca35c2f900bbc1a: Nightly time budget reached; remaining values retained
+- new-product / candidate-98f5759b4384cc60c66c: Nightly time budget reached; remaining values retained
+- new-product / candidate-6ea537d388667c947e5d: Nightly time budget reached; remaining values retained
 - new-product / candidate-aadb0934ee32520cef90: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-09d1645aa5ef4a0edf2e: Nightly time budget reached; remaining values retained
-- new-product / candidate-5f517cccae040f663e44: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-b5bf404ae630a5acd0d9: Nightly time budget reached; remaining values retained
+- new-product / candidate-cb8dd5a7b9f8fdb389db: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-2ff7fe423e28f6e27f34: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-8f05754cd35a38cb3b40: Nightly time budget reached; remaining values retained
-- new-product / candidate-eb48d283c9a6db608ab7: Source does not state the material pack weight; listing skipped
-- new-product / candidate-ef61457858a79108956c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ea423241900504cfb003: Nightly time budget reached; remaining values retained
-- new-product / candidate-731ac28da9ffc51ae67f: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-fc4378a7f179fe05c717: Nightly time budget reached; remaining values retained
+- new-product / candidate-a9779f0e6354e50caea5: Source does not state the material pack weight; listing skipped
+- new-product / candidate-528cf08aec941f19eb90: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-b2ab067982b47ab65948: Nightly time budget reached; remaining values retained
+- new-product / candidate-f8456ae2a0f2e70a9ab2: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-2df06a2570a305b6cc45: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-a142de66d90b63237fd2: Nightly time budget reached; remaining values retained
-- new-product / candidate-ec35b22d30ae012b17d0: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8f420db7cc1228d70156: Nightly time budget reached; remaining values retained
+- new-product / candidate-1de3a6a4fb01c351e336: Source does not state the material pack weight; listing skipped
 - new-product / candidate-5702be98bf84e7034db5: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-41fb92c3bb52b8eb69ca: Nightly time budget reached; remaining values retained
-- new-product / candidate-40cb06fe68a834e6e384: Source does not state the material pack weight; listing skipped
+- new-product / candidate-38b9b54ee5233f09b9b7: Nightly time budget reached; remaining values retained
+- new-product / candidate-414abea4ed87c5bd3ce4: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-fcf3cdfa0dc6bd02dde3: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-cb0e8a95954be286e3e2: Nightly time budget reached; remaining values retained
-- new-product / candidate-bb223be74b046f09b4d3: No verified product image URL
+- new-product / candidate-80c800d50eeeae92a098: Nightly time budget reached; remaining values retained
+- new-product / candidate-e7e9679b35697227a80b: No verified product image URL
 - new-product / candidate-f2fe8417728f7444bd8b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-cfcb81dca086f479ca92: Nightly time budget reached; remaining values retained
-- new-product / candidate-1d09b5d94a4aa78db580: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-85d23ee389d3d3d779eb: Nightly time budget reached; remaining values retained
+- new-product / candidate-7615f3ee3212bd8b95bd: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-70367aa5e53315b126d6: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-39989b5b8108c454bc2d: Nightly time budget reached; remaining values retained
-- new-product / candidate-3fcf49ca4a9fed4fcf70: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-5869191702150e54e62a: Nightly time budget reached; remaining values retained
+- new-product / candidate-14478100128b651f96b6: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-beb111769687433bba7e: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-817ab08bbb7a4d38c5b5: Nightly time budget reached; remaining values retained
+- new-product / candidate-7b665d24df93250d1ec2: Nightly time budget reached; remaining values retained
 - new-product / candidate-22036b7e32910ac14036: Source does not state the material pack weight; listing skipped
 - new-product / candidate-eb13b7f93b8392b3c518: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-f84931b268eff6669881: Nightly time budget reached; remaining values retained
+- new-product / candidate-51f70c5eff23da236b5a: Nightly time budget reached; remaining values retained
 - new-product / candidate-355e0b75c82c51b337c0: Source does not state the material pack weight; listing skipped
 - new-product / candidate-2b6b7dac57e389947fee: Pack weight outside the supported range
-- new-product / candidate-4e60750f31afc9936db0: Nightly time budget reached; remaining values retained
-- new-product / candidate-bb68dc24915aa13d56e7: Source does not state the material pack weight; listing skipped
-- new-product / candidate-51bdde145c0f6046edcd: No verified product image URL
-- new-product / candidate-61a8b6b31288f2f888c4: Nightly time budget reached; remaining values retained
+- new-product / candidate-27061bca9b4d0c921a78: Nightly time budget reached; remaining values retained
+- new-product / candidate-e4fa897312e0531f8a3b: Source does not state the material pack weight; listing skipped
+- new-product / candidate-6cd81d8480fa7de771e7: No verified product image URL
+- new-product / candidate-f2511d733b22eff830f2: Nightly time budget reached; remaining values retained
 - new-product / candidate-058b6e9d3c0722939b38: Source does not state the material pack weight; listing skipped
 - new-product / candidate-15f580458911fce9ca3b: No verified product image URL
-- new-product / candidate-594f903cf9efd142298e: Nightly time budget reached; remaining values retained
+- new-product / candidate-2473dcb4ca0ffab9829a: Nightly time budget reached; remaining values retained
 - new-product / candidate-5d696f76294ac44ee885: Source does not state the material pack weight; listing skipped
-- new-product / candidate-3ae6e9e1e2e26f610bb9: No verified product image URL
-- new-product / candidate-8552010276ce73398353: Nightly time budget reached; remaining values retained
-- new-product / candidate-8df8022e8f11787fc851: No verified product image URL
-- new-product / candidate-c58be09870e7a2c9263d: No verified product image URL
-- new-product / candidate-7e4df27e6a1f5f75bfd2: Nightly time budget reached; remaining values retained
 - new-product / candidate-0c546a8ed0bee1a6fb03: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-00a6068d057e416aed3d: Nightly time budget reached; remaining values retained
-- new-product / candidate-7e0ea3adb2cacbcdb49e: Nightly time budget reached; remaining values retained
-- new-product / candidate-6cd81d8480fa7de771e7: No verified product image URL
-- new-product / candidate-5e5e7b0bf395414ff636: Nightly time budget reached; remaining values retained
-- new-product / candidate-5a1e25692757cbff919d: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-434e8e5937db89d18d45: No verified product image URL
-- new-product / candidate-5b0a5fa9fb13ac64cc1d: Nightly time budget reached; remaining values retained
-- new-product / candidate-c14fe8f6e1339c5fdc9b: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-ab1bcf8b6cf9cfaedea4: Nightly time budget reached; remaining values retained
+- new-product / candidate-8df8022e8f11787fc851: No verified product image URL
+- new-product / candidate-51bdde145c0f6046edcd: No verified product image URL
+- new-product / candidate-8ade1ab69bb38496f779: Nightly time budget reached; remaining values retained
+- new-product / candidate-3ae6e9e1e2e26f610bb9: No verified product image URL
+- new-product / candidate-4fbf7eadc08673a82eab: Nightly time budget reached; remaining values retained
+- new-product / candidate-c71ad3532fd571727365: Nightly time budget reached; remaining values retained
+- new-product / candidate-c58be09870e7a2c9263d: No verified product image URL
+- new-product / candidate-520a252ad383f0ce6f33: Nightly time budget reached; remaining values retained
+- new-product / candidate-0dde349c32cc04b9be44: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-180b2c5e3e0b17af0b2b: No verified product image URL
-- new-product / candidate-cf5c8739d1b6cc57b7d1: Nightly time budget reached; remaining values retained
-- new-product / candidate-c045a4b24e482cb5425b: Pack weight is ambiguous; listing skipped
-- new-product / candidate-55f5e7d12814c741b256: No verified product image URL
-- new-product / candidate-9e0749aadb2fd4324df7: Nightly time budget reached; remaining values retained
+- new-product / candidate-6062869a029bf5a2a506: Nightly time budget reached; remaining values retained
+- new-product / candidate-a7a891c42296ba1f349a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-434e8e5937db89d18d45: No verified product image URL
+- new-product / candidate-fbb52b57109be7f19fcc: Nightly time budget reached; remaining values retained
 - new-product / candidate-f6f5272de9e92939651e: No verified product image URL
+- new-product / candidate-55f5e7d12814c741b256: No verified product image URL
+- new-product / candidate-fdd6b2abf07315702e58: Nightly time budget reached; remaining values retained
+- new-product / candidate-c045a4b24e482cb5425b: Pack weight is ambiguous; listing skipped
 - new-product / candidate-1e9929e3aefcbf552f29: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-175ecc26eabc782733f9: Nightly time budget reached; remaining values retained
+- new-product / candidate-556cf1c420fc3a0c2657: Nightly time budget reached; remaining values retained
 - new-product / candidate-f0ca27274fb11bb8c03f: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-394cbae7c1b77f43c6e5: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-64bcb1969bf6890274a2: Nightly time budget reached; remaining values retained
+- new-product / candidate-7cbac451f166333d5ad0: Nightly time budget reached; remaining values retained
 - new-product / candidate-da7c0e3b11ed4a4988c5: Cannot confirm that the product is a material or printer
 - new-product / candidate-aa32db1b70ab3b95e76c: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-b7d2a7e44cd8446c64d5: Nightly time budget reached; remaining values retained
+- new-product / candidate-688e60121cc41f77b705: Nightly time budget reached; remaining values retained
 - new-product / candidate-81d192e035ddb0045bdc: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c7916d8c0ec9f102f424: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-81ca98b696051f4b555c: Nightly time budget reached; remaining values retained
+- new-product / candidate-ee7f4b63ef6fa19a78ed: Nightly time budget reached; remaining values retained
 - new-product / candidate-ca66257b5df2207ff4d0: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-41011e154ed611452272: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-a03836cd3bedbc83727b: Nightly time budget reached; remaining values retained
+- new-product / candidate-9c2269b711963d59cf21: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-7df2a2c2b814f4e95bae: Nightly time budget reached; remaining values retained
 - new-product / candidate-4011f1978cd55d76598e: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c900123fcd13260398a2: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0091069966de792a01fc: Nightly time budget reached; remaining values retained
+- new-product / candidate-b4cb0b203393ad2a8418: Nightly time budget reached; remaining values retained
 - new-product / candidate-104b6565493804266a36: No verified product image URL
 - new-product / candidate-a69debb0647c702d8721: No verified product image URL
-- new-product / candidate-2f8a29fa1424f473e7e8: Nightly time budget reached; remaining values retained
-- new-product / candidate-17093896347190872b81: Nightly time budget reached; remaining values retained
+- new-product / candidate-868eefb5d5a6b4c4e05e: Nightly time budget reached; remaining values retained
+- new-product / candidate-46a692e6924ff95eaf31: Nightly time budget reached; remaining values retained
 - new-product / candidate-7e188d72855ceef6ac6c: No verified product image URL
-- new-product / candidate-9dc592a33db3d6509021: Nightly time budget reached; remaining values retained
-- new-product / candidate-2be1bd263622793dc27b: Nightly time budget reached; remaining values retained
+- new-product / candidate-c0752383035afe7cbbaa: Nightly time budget reached; remaining values retained
+- new-product / candidate-a9ea0cb268a305362471: Nightly time budget reached; remaining values retained
 - new-product / candidate-ea499154b1663be3a451: No verified product image URL
-- new-product / candidate-32ac01e341c6008cf285: Nightly time budget reached; remaining values retained
-- new-product / candidate-49df135a8c51dcaf22bd: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-40df86177907f2f14ecb: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-5dcfb551d850691ab0e4: Nightly time budget reached; remaining values retained
-- new-product / candidate-ec62823fa1b241f7dbfc: Source does not state the material pack weight; listing skipped
-- new-product / candidate-9756d9b1850b2d84afa7: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0fb2a20e5bf143c997a3: Nightly time budget reached; remaining values retained
-- new-product / candidate-2c8983f68d911b153177: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-223af51dacdb975ce051: Nightly time budget reached; remaining values retained
+- new-product / candidate-037690b19ffbb64bdfad: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-04b3ea25b9d26b69c5b1: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-05cf9519272713d477a2: Nightly time budget reached; remaining values retained
+- new-product / candidate-97e2e73aff684a2426b7: Source does not state the material pack weight; listing skipped
+- new-product / candidate-f098396d8a5bb58cfed5: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-132ebe0c347a9ea88968: Nightly time budget reached; remaining values retained
+- new-product / candidate-d6c66b329e8729799f54: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-096d7d6279698586e5b3: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-bd495ba25ae0dd8b50ed: Nightly time budget reached; remaining values retained
-- new-product / candidate-d6c2ca4a9a688bcc79d6: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8bc1dd4d2ef1df0bc0fe: Nightly time budget reached; remaining values retained
+- new-product / candidate-50551052c14ff9c40cfa: Source does not state the material pack weight; listing skipped
 - new-product / candidate-c4ee0c480bc3d4fc0e9f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ee80c225ed3537802e42: Nightly time budget reached; remaining values retained
-- new-product / candidate-22068e1f0dead15d7c5c: Source does not state the material pack weight; listing skipped
+- new-product / candidate-b2117fa876f7bb8a7eb6: Nightly time budget reached; remaining values retained
+- new-product / candidate-48945ec2160edfb3d1fd: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-285d26be413bb754c520: Source does not state the material pack weight; listing skipped
-- new-product / candidate-e16443313b1a222d0d29: Nightly time budget reached; remaining values retained
-- new-product / candidate-e7e9679b35697227a80b: No verified product image URL
+- new-product / candidate-6f58c5dc2d76c05d9ead: Nightly time budget reached; remaining values retained
+- new-product / candidate-711595e94450f8c00d08: No verified product image URL
 - new-product / candidate-66f1d00bb3ed784c2df5: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-dd504e6ac8e6b9a92325: Nightly time budget reached; remaining values retained
-- new-product / candidate-7615f3ee3212bd8b95bd: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-e23550a6f7ca8912fdd6: Nightly time budget reached; remaining values retained
+- new-product / candidate-1e955ccf6baabd111047: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-c7e1a546f2f1a0ecf2c4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-7ff120536cadb4fa6cc7: Nightly time budget reached; remaining values retained
-- new-product / candidate-905bb0e835edb185b66b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ce6cb0b55ca8d0ae98ba: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-b01aff7b5d951e47ce2b: Nightly time budget reached; remaining values retained
+- new-product / candidate-2c4ace86fd77b03cee25: Nightly time budget reached; remaining values retained
+- new-product / candidate-9d7dc42671e7dbc45125: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-f83070099af79ff3fe00: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-a38df451fb9becfba82b: Nightly time budget reached; remaining values retained
 - new-product / candidate-048155a99f4fce11441f: Source does not state the material pack weight; listing skipped
-- new-product / candidate-c2fc946df7d942036770: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-25d064267c39f05b60e6: Nightly time budget reached; remaining values retained
+- new-product / candidate-81fbaa0b4c206a2ce591: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-c4d61ec52bacf647233e: Nightly time budget reached; remaining values retained
 - new-product / candidate-16c80c8729f964c79ee4: Source does not state the material pack weight; listing skipped
-- new-product / candidate-ad373d788253adbe1bc6: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-b4e8d5d5a717323a926a: Nightly time budget reached; remaining values retained
+- new-product / candidate-13fd8f386ebe97182680: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-9def2ad5ac70a50e3c3b: Nightly time budget reached; remaining values retained
 - new-product / candidate-ad7ab3aac149cb245686: Source does not state the material pack weight; listing skipped
-- new-product / candidate-fad828cbcc887da63a33: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-6d34ce335f56ac7bda46: Nightly time budget reached; remaining values retained
+- new-product / candidate-bf01b959394925c7c97a: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-98b3b42a5cd930e26ee4: Nightly time budget reached; remaining values retained
 - new-product / candidate-f122be0ee52852ef8f40: Source does not state the material pack weight; listing skipped
-- new-product / candidate-7ba58993e0a4ec93a75a: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-0e2075fbeb47580d8976: Nightly time budget reached; remaining values retained
+- new-product / candidate-e19ac81b51e0deb1b345: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-86acabba21561bd0c577: Nightly time budget reached; remaining values retained
 - new-product / candidate-ba737588e74d98d321d8: Source does not state the material pack weight; listing skipped
-- new-product / candidate-0e3e03164a99c6f76634: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-1f7fb1b0a3106e8cc1a6: Nightly time budget reached; remaining values retained
+- new-product / candidate-da0f9434e66b885ea8c1: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-c6d9e75446edcd2e6206: Nightly time budget reached; remaining values retained
 - new-product / candidate-2bf63c9d781a598a2e4d: No verified product image URL
-- new-product / candidate-a8dc73a5e7bbf0cef67b: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-4d6429ca16dc79871e9c: Nightly time budget reached; remaining values retained
-- new-product / candidate-f25979003b72bc73c2dc: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ad0ef2ed7ebddde51464: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-b415486a7dd60f6ca58d: Nightly time budget reached; remaining values retained
-- new-product / candidate-c041798c132dac712d9f: Nightly time budget reached; remaining values retained
-- new-product / candidate-985d9df80c3ed6e97adb: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-014dff89d9758adc4bff: Nightly time budget reached; remaining values retained
-- new-product / candidate-14b667958c02974c10d7: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-0fd0875d1fadce3c733c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-f2709d297c0e03fdc925: Nightly time budget reached; remaining values retained
-- new-product / candidate-830fecb8fd0c4123e82d: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-7d79e7e0f9d5708a4c70: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-a42cba09d1847ab09952: Nightly time budget reached; remaining values retained
-- new-product / candidate-7f033ffe03adf9c799a8: Pack weight is ambiguous; listing skipped
-- new-product / candidate-c1b0e8812f9b015b3b22: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-bac1a43603d288563404: Nightly time budget reached; remaining values retained
+- new-product / candidate-4b7cea4f8a9de8d486a9: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-74b821ceb5d285eb5773: Nightly time budget reached; remaining values retained
+- new-product / candidate-97c657282e94ac9b32a5: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-0b0bda7c1d2fd67c5525: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-9c4af779caaa8f24b9ef: Nightly time budget reached; remaining values retained
+- new-product / candidate-fbc61f9f00eddd4f11cc: Nightly time budget reached; remaining values retained
+- new-product / candidate-fb67affc6efc5fc9c483: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-71be30285977331c88cc: Nightly time budget reached; remaining values retained
+- new-product / candidate-6c99d28da32472dd111a: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-2ae3efeaedc3a94574b7: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-c7220e5762ea909a0d29: Nightly time budget reached; remaining values retained
+- new-product / candidate-95fe56717b2fa14bf400: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-f7519f1eeba1f1ed6f9f: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-1b43d7088570caa12162: Nightly time budget reached; remaining values retained
 - new-product / candidate-fa06ce31ca808693ac6a: No verified product image URL
-- new-product / candidate-b9388f658df0ccc19238: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-ca32946e91b44916d7c7: Nightly time budget reached; remaining values retained
-- new-product / candidate-cc0c5c9f3391a76af80b: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-cc7b91a4a15e47c1e9a3: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-3f556a0a1b0dce2c9628: Nightly time budget reached; remaining values retained
+- new-product / candidate-dbfb5095224afe76312f: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-d3f0cc8e11677ec22344: Nightly time budget reached; remaining values retained
+- new-product / candidate-292fc7f09cd4bb63ebca: Pack weight is ambiguous; listing skipped
+- new-product / candidate-9dcc930eefaa4cc035fd: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-8433ca28c87da2062eb7: Nightly time budget reached; remaining values retained
+- new-product / candidate-d7d2edc50ad51a9f9ac1: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-07c56997d80320bfa71d: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-2a072c6277f36b2c3be1: Nightly time budget reached; remaining values retained
 - new-product / candidate-b43ef0360c2f3da5615c: Cannot confirm that the product is a material or printer
-- new-product / candidate-aac598c7f135b5168f07: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c8bf6a329a528eb8e1cd: Nightly time budget reached; remaining values retained
+- new-product / candidate-231b13d920440fbfef48: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-79d83d13a4c0047cc9c6: Nightly time budget reached; remaining values retained
 - new-product / candidate-7d9e757a7e3f88d569b2: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-97886512bc4c210e24fc: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-93c344b885746e4bc283: Nightly time budget reached; remaining values retained
+- new-product / candidate-4aee272d602fef188df4: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-1a1019a1dcdbfe318bc5: Nightly time budget reached; remaining values retained
 - new-product / candidate-d5089d928617c26e9bf7: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-d6d6810f2b9020ab439f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-f5f58c02fb2bed3eaf15: Nightly time budget reached; remaining values retained
+- new-product / candidate-97886512bc4c210e24fc: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-4f12e4d55137c27e642c: Nightly time budget reached; remaining values retained
 - new-product / candidate-91c351a91a8b39d216d5: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-ac6f51416cd88d8c7e24: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-354165e54edca318ada1: Nightly time budget reached; remaining values retained
+- new-product / candidate-f42799b0387fe1a233b5: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-8ea0e6fda4480ff50528: Nightly time budget reached; remaining values retained
 - new-product / candidate-57a23a95e96a2d0b8331: No verified product image URL
-- new-product / candidate-19b3a7d4310a8e067d32: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-947b4c10c4dc4b71299c: Nightly time budget reached; remaining values retained
-- new-product / candidate-fff9987d87fc34e57dd2: Nightly time budget reached; remaining values retained
-- new-product / candidate-12f59ea7d5b5bc914245: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-1136d661b52624b2368e: Nightly time budget reached; remaining values retained
-- new-product / candidate-8b2762dee3e6770a41f0: Nightly time budget reached; remaining values retained
-- new-product / candidate-7bd631c24f63e4265133: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-964efec766d49154c76e: Nightly time budget reached; remaining values retained
-- new-product / candidate-d877de9f43c414379772: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-a8307e3ce6bfee5fa63c: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-ff4dfec70a445d215244: Nightly time budget reached; remaining values retained
-- new-product / candidate-c967d7df2b11fce21b08: Source does not state the material pack weight; listing skipped
-- new-product / candidate-f119ca1010ec89496cbe: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-ddb458aa549866ef0688: Nightly time budget reached; remaining values retained
-- new-product / candidate-65e62cea7a491f492745: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-ac6f51416cd88d8c7e24: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-5952b13c946605f6dabf: Nightly time budget reached; remaining values retained
+- new-product / candidate-8859f870c6877f0ffdec: Nightly time budget reached; remaining values retained
+- new-product / candidate-26e3d658c3d2f86bff9d: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-9c98451c27a3f5f6cebd: Nightly time budget reached; remaining values retained
+- new-product / candidate-7480f8a3078f7a71c3f8: Nightly time budget reached; remaining values retained
+- new-product / candidate-07ac566c6b802df8bf30: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-f7923df2037def2448d0: Nightly time budget reached; remaining values retained
+- new-product / candidate-2929a2da0324fe91a44b: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-3e193fb6420fee8a693a: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-55fa7890cba69081e76d: Nightly time budget reached; remaining values retained
-- new-product / candidate-d4cb88348a4fbc0a3c80: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-06dac85064895d98c49f: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-c72a48d913782ca8795e: Nightly time budget reached; remaining values retained
-- new-product / candidate-114147dccea258525097: Source does not state the material pack weight; listing skipped
-- new-product / candidate-de719882ef81870d72ce: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-0fc3e3ec66934f538f78: Nightly time budget reached; remaining values retained
-- new-product / candidate-0f13da661de063027162: No verified product image URL
+- new-product / candidate-cb741efa7811c34d1532: Nightly time budget reached; remaining values retained
+- new-product / candidate-df99df715dfb9a8092c0: Source does not state the material pack weight; listing skipped
+- new-product / candidate-b3fb9ac3e87abac666c9: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-b5c2d0440da1f7fbb7fa: Nightly time budget reached; remaining values retained
+- new-product / candidate-f93594bb407eb83ff3b2: Exact variant no longer appears in the retailer catalogue
 - new-product / candidate-45996a925535bd1b5bf1: Accessories and spare parts are not printers or printing materials
-- new-product / candidate-3cbfa3c904e25f8aa1b5: Nightly time budget reached; remaining values retained
+- new-product / candidate-708860f0f2150b551f2b: Nightly time budget reached; remaining values retained
+- new-product / candidate-cc52d925e01a43136952: Source does not state the material pack weight; listing skipped
+- new-product / candidate-a8307e3ce6bfee5fa63c: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-f9c21f569c8de112fe54: Nightly time budget reached; remaining values retained
+- new-product / candidate-ce0c1af6746bd9a02a9b: Exact variant no longer appears in the retailer catalogue
+- new-product / candidate-64abd9df351f5ed97c66: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-01ecdd8a3448a0ca9da4: Nightly time budget reached; remaining values retained
+- new-product / candidate-0f13da661de063027162: No verified product image URL
+- new-product / candidate-caf92da3d4c594c5fb5c: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-b03811116f3d8e4ce31c: Nightly time budget reached; remaining values retained
 - new-product / candidate-f94d609e6c5072de25a9: Exact variant no longer appears in the retailer catalogue
-- new-product / candidate-644adc58155a006b1d7d: Accessories and spare parts are not printers or printing materials
+- new-product / candidate-6ce363bb7d5845ce6286: Accessories and spare parts are not printers or printing materials
