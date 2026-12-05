@@ -48,3 +48,10 @@ test('complimentary Pro replaces a trial in the dashboard only when Stripe is se
  const shortGrant=new Map([['site-uid',{active:true,until:now+86400}]]);
  assert.equal(summarizeSubscriptions([sub],prices,true,shortGrant,now).trialing,1);
 });
+
+ test('daily traffic parses dates and metrics, sorts newest first, and handles missing data',()=>{
+  const {parseDailyTraffic}=require('./admin-dashboard-core');
+  const rows=[{dimensionValues:[{value:'20261203'}],metricValues:[{value:'5'},{value:'8'},{value:'12'}]},{dimensionValues:[{value:'20261204'}],metricValues:[{value:'7'},{value:'9'},{value:'15'}]},{dimensionValues:[{value:'bad'}]}];
+  assert.deepEqual(parseDailyTraffic(rows),[{date:'2026-12-04',visitors:7,sessions:9,pageViews:15},{date:'2026-12-03',visitors:5,sessions:8,pageViews:12}]);
+  assert.deepEqual(parseDailyTraffic(),[]);
+ });
