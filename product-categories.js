@@ -4,8 +4,8 @@ const catalogue={"version":2,"groups":[{"id":"filament","label":"Filament","allL
 const groups=new Map(catalogue.groups.map(group=>[group.id,group]));
 const categories=catalogue.categories.map(category=>({...category,rules:category.rules.map(rule=>rule.all.map(condition=>({...condition,regex:new RegExp(condition.pattern,'i')})))}));
 function classify(product){
- const name=String(product.name||''),nameBase=name.split(' - ')[0],type=String(product.type||'');
- const variant=name.split(' - ').slice(1).join(' - ').replace(/\bHS(?=PLA|PETG)/gi,'');
+ const name=String(product.name||''),nameBase=name.split(' — ')[0],type=String(product.type||'');
+ const variant=name.split(' — ').slice(1).join(' — ').replace(/\bHS(?=PLA|PETG)/gi,'');
  const selected=/\b(?:PLA|PETG?|PCTG|ABS|ASA|TPU|TPE|Nylon|PA(?:6|12|66)?|PC|PVA|HIPS|resin)(?=$|[^a-z0-9])/i.test(variant)?variant:'';
  // Collection titles list sibling materials; the selected variant is more precise.
  const fields={name,nameBase,type,legacyCategory:String(product.category||''),materialText:selected||type+' '+nameBase};
@@ -14,5 +14,3 @@ function classify(product){
 }
 window.PRINTPROFIT_CATEGORIES={...catalogue,classify};
 })();
-
-
