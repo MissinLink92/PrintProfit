@@ -269,7 +269,7 @@ match /forumTopics/{topicId} {
       && request.resource.data.removed == false && posted('forumTopics/' + topicId + '/replies/' + replyId);
     allow update: if forumVerified() && (resource.data.authorId == request.auth.uid || forumModerator()) && !resource.data.removed
       && replyValid(request.resource.data) && stable() && request.resource.data.updatedAt == request.time && request.resource.data.removed == true;
-    allow delete: if forumModerator();
+    allow delete: if forumModerator() || (forumVerified() && exists(parent()) && get(parent()).data.authorId == request.auth.uid);
   }
 }
 // Moderator grants can only be managed by trusted administrators in Firebase.
