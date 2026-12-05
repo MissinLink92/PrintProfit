@@ -23,7 +23,7 @@ const M={
     negativeLead:'This print is currently losing {amount} per print.',
     positiveLead:'This print is profitable. Here are the biggest places you could improve your margin.',
     breakEven:'Break-even price',
-    target:'Target price · 30% margin',
+    target:'Target price � 30% margin',
     opportunities:'Biggest opportunities',
     printSettings:'Print settings',
     printSettingsBody:'Where the model allows it, consider reducing infill, wall count, supports or layer height while keeping the strength and quality you need.',
@@ -48,178 +48,178 @@ const M={
     noData:'Add some costs or upload a print file and the advisor will become more specific.',
     batchNote:'Based on the current batch result.',
     singleNote:'Based on the current single-print result.',
-    lowestDelivery:'Lowest listed reference rate: {option} — {price}. This may not fit every parcel size or service requirement.',
-    lowestFee:'Lowest configured selling fee: {platform} — {fee} on this sale. Check the platform terms and any optional fees before choosing where to sell.',
+    lowestDelivery:'Lowest listed reference rate: {option} - {price}. This may not fit every parcel size or service requirement.',
+    lowestFee:'Lowest configured selling fee: {platform} - {fee} on this sale. Check the platform terms and any optional fees before choosing where to sell.',
     saveAmount:'That is {amount} less than your current cost.'
   },
   pl:{
     title:'Doradca zysku',
-    negativeLead:'Ten wydruk obecnie generuje stratę {amount} na sztuce.',
-    positiveLead:'Ten wydruk jest opłacalny. Oto obszary, w których możesz jeszcze poprawić marżę.',
-    breakEven:'Cena progu rentowności',
-    target:'Cena docelowa · marża 30%',
-    opportunities:'Największe możliwości',
+    negativeLead:'Ten wydruk obecnie generuje strate {amount} na sztuce.',
+    positiveLead:'Ten wydruk jest oplacalny. Oto obszary, w kt�rych mozesz jeszcze poprawic marze.',
+    breakEven:'Cena progu rentownosci',
+    target:'Cena docelowa � marza 30%',
+    opportunities:'Najwieksze mozliwosci',
     printSettings:'Ustawienia druku',
-    printSettingsBody:'Jeśli model na to pozwala, rozważ zmniejszenie wypełnienia, liczby ścian, podpór lub wysokości warstwy, zachowując wymaganą wytrzymałość i jakość.',
-    material:'Materiał',
-    materialBody:'Koszt materiału to {amount} na wydruk. Sprawdź ceny przy zakupie hurtowym lub tańszy odpowiedni materiał w Moich materiałach.',
+    printSettingsBody:'Jesli model na to pozwala, rozwaz zmniejszenie wypelnienia, liczby scian, podp�r lub wysokosci warstwy, zachowujac wymagana wytrzymalosc i jakosc.',
+    material:'Material',
+    materialBody:'Koszt materialu to {amount} na wydruk. Sprawdz ceny przy zakupie hurtowym lub tanszy odpowiedni material w Moich materialach.',
     labour:'Robocizna',
-    labourBody:'Koszt robocizny to {amount} na wydruk. Każde 5 minut mniej oszczędza około {saving} przy obecnej stawce.',
+    labourBody:'Koszt robocizny to {amount} na wydruk. Kazde 5 minut mniej oszczedza okolo {saving} przy obecnej stawce.',
     packaging:'Opakowanie i inne',
-    packagingBody:'Wydajesz tutaj {amount} na wydruk. Kupuj opakowania hurtowo i unikaj zbyt dużych opakowań, gdy jest to możliwe.',
+    packagingBody:'Wydajesz tutaj {amount} na wydruk. Kupuj opakowania hurtowo i unikaj zbyt duzych opakowan, gdy jest to mozliwe.',
     delivery:'Dostawa',
-    deliveryBody:'Za dostawę płacisz {amount}. Porównaj stawki kurierów i kont firmowych lub nalicz dostawę osobno.',
-    fees:'Opłaty za sprzedaż',
-    feesBody:'Opłaty platformy i płatności kosztują obecnie {amount}. Porównaj kanały sprzedaży i sprawdź wybrane stawki.',
-    price:'Cena sprzedaży',
-    priceBody:'Obecna cena sprzedaży to {amount}. Cena progu rentowności to {breakEven}; istniejące przyciski ceny docelowej pozwalają ustawić więcej.',
-    electricity:'Prąd',
-    electricityBody:'Prąd kosztuje {amount} na wydruk. Przy długich zadaniach skrócenie czasu druku może obniżyć ten koszt.',
+    deliveryBody:'Za dostawe placisz {amount}. Por�wnaj stawki kurier�w i kont firmowych lub nalicz dostawe osobno.',
+    fees:'Oplaty za sprzedaz',
+    feesBody:'Oplaty platformy i platnosci kosztuja obecnie {amount}. Por�wnaj kanaly sprzedazy i sprawdz wybrane stawki.',
+    price:'Cena sprzedazy',
+    priceBody:'Obecna cena sprzedazy to {amount}. Cena progu rentownosci to {breakEven}; istniejace przyciski ceny docelowej pozwalaja ustawic wiecej.',
+    electricity:'Prad',
+    electricityBody:'Prad kosztuje {amount} na wydruk. Przy dlugich zadaniach skr�cenie czasu druku moze obnizyc ten koszt.',
     machine:'Koszt drukarki',
-    machineBody:'Amortyzacja drukarki to {amount} na wydruk. Krótszy czas druku lub więcej części na przebieg może lepiej rozłożyć koszt.',
-    review:'Sprawdź',
-    healthy:'Dobra marża. Poniższe sugestie mogą pomóc poprawić ją jeszcze bardziej.',
-    noData:'Dodaj koszty lub prześlij plik druku, aby doradca mógł podać więcej szczegółów.',
-    batchNote:'Na podstawie bieżącego wyniku partii.',
-    singleNote:'Na podstawie bieżącego wyniku pojedynczego wydruku.',
-    lowestDelivery:'Najniższa podana stawka referencyjna: {option} — {price}. Może nie pasować do każdego rozmiaru paczki lub usługi.',
-    lowestFee:'Najniższa skonfigurowana opłata sprzedażowa: {platform} — {fee} przy tej sprzedaży. Sprawdź warunki platformy i ewentualne opłaty dodatkowe.',
-    saveAmount:'To {amount} mniej niż obecny koszt.'
+    machineBody:'Amortyzacja drukarki to {amount} na wydruk. Kr�tszy czas druku lub wiecej czesci na przebieg moze lepiej rozlozyc koszt.',
+    review:'Sprawdz',
+    healthy:'Dobra marza. Ponizsze sugestie moga pom�c poprawic ja jeszcze bardziej.',
+    noData:'Dodaj koszty lub przeslij plik druku, aby doradca m�gl podac wiecej szczeg�l�w.',
+    batchNote:'Na podstawie biezacego wyniku partii.',
+    singleNote:'Na podstawie biezacego wyniku pojedynczego wydruku.',
+    lowestDelivery:'Najnizsza podana stawka referencyjna: {option} - {price}. Moze nie pasowac do kazdego rozmiaru paczki lub uslugi.',
+    lowestFee:'Najnizsza skonfigurowana oplata sprzedazowa: {platform} - {fee} przy tej sprzedazy. Sprawdz warunki platformy i ewentualne oplaty dodatkowe.',
+    saveAmount:'To {amount} mniej niz obecny koszt.'
   },
   de:{
     title:'Gewinnberater',
-    negativeLead:'Dieser Druck macht derzeit {amount} Verlust pro Stück.',
+    negativeLead:'Dieser Druck macht derzeit {amount} Verlust pro St�ck.',
     positiveLead:'Dieser Druck ist profitabel. Hier sind die wichtigsten Bereiche, in denen du die Marge weiter verbessern kannst.',
     breakEven:'Break-even-Preis',
-    target:'Zielpreis · 30 % Marge',
-    opportunities:'Größte Möglichkeiten',
+    target:'Zielpreis � 30 % Marge',
+    opportunities:'Gr��te M�glichkeiten',
     printSettings:'Druckeinstellungen',
-    printSettingsBody:'Wenn es das Modell erlaubt, kannst du Füllung, Wandanzahl, Stützen oder Schichthöhe reduzieren und dabei die benötigte Festigkeit und Qualität beibehalten.',
+    printSettingsBody:'Wenn es das Modell erlaubt, kannst du F�llung, Wandanzahl, St�tzen oder Schichth�he reduzieren und dabei die ben�tigte Festigkeit und Qualit�t beibehalten.',
     material:'Material',
-    materialBody:'Deine Materialkosten betragen {amount} pro Druck. Prüfe Mengenpreise oder ein günstigeres geeignetes Material in Meine Materialien.',
+    materialBody:'Deine Materialkosten betragen {amount} pro Druck. Pr�fe Mengenpreise oder ein g�nstigeres geeignetes Material in Meine Materialien.',
     labour:'Arbeitszeit',
     labourBody:'Deine Arbeitskosten betragen {amount} pro Druck. Jede eingesparte Minute senkt die Kosten; 5 Minuten entsprechen bei deinem aktuellen Satz etwa {saving}.',
     packaging:'Verpackung & Sonstiges',
-    packagingBody:'Hier fallen {amount} pro Druck an. Verpackungen in größeren Mengen kaufen und unnötig große Verpackungen vermeiden.',
+    packagingBody:'Hier fallen {amount} pro Druck an. Verpackungen in gr��eren Mengen kaufen und unn�tig gro�e Verpackungen vermeiden.',
     delivery:'Versand',
-    deliveryBody:'Du zahlst {amount} für den Versand. Vergleiche Versanddienste, Geschäftskonditionen oder berechne den Versand separat.',
-    fees:'Verkaufsgebühren',
-    feesBody:'Plattform- und Zahlungsgebühren kosten aktuell {amount}. Vergleiche Verkaufskanäle und prüfe das gewählte Gebührenprofil.',
+    deliveryBody:'Du zahlst {amount} f�r den Versand. Vergleiche Versanddienste, Gesch�ftskonditionen oder berechne den Versand separat.',
+    fees:'Verkaufsgeb�hren',
+    feesBody:'Plattform- und Zahlungsgeb�hren kosten aktuell {amount}. Vergleiche Verkaufskan�le und pr�fe das gew�hlte Geb�hrenprofil.',
     price:'Verkaufspreis',
-    priceBody:'Der aktuelle Verkaufspreis beträgt {amount}. Der Break-even liegt bei {breakEven}; die vorhandenen Zielpreis-Schaltflächen können einen höheren Preis setzen.',
+    priceBody:'Der aktuelle Verkaufspreis betr�gt {amount}. Der Break-even liegt bei {breakEven}; die vorhandenen Zielpreis-Schaltfl�chen k�nnen einen h�heren Preis setzen.',
     electricity:'Strom',
-    electricityBody:'Strom kostet {amount} pro Druck. Bei langen Aufträgen kann eine kürzere Druckzeit die Kosten senken.',
+    electricityBody:'Strom kostet {amount} pro Druck. Bei langen Auftr�gen kann eine k�rzere Druckzeit die Kosten senken.',
     machine:'Druckerkosten',
-    machineBody:'Die Druckerabschreibung beträgt {amount} pro Druck. Kürzere Druckzeiten oder mehr Teile pro Lauf können die Maschinenkosten besser verteilen.',
-    review:'Prüfen',
-    healthy:'Gute Marge. Die folgenden Vorschläge können sie noch weiter verbessern.',
-    noData:'Füge Kosten hinzu oder lade eine Druckdatei hoch, damit der Berater genauer werden kann.',
+    machineBody:'Die Druckerabschreibung betr�gt {amount} pro Druck. K�rzere Druckzeiten oder mehr Teile pro Lauf k�nnen die Maschinenkosten besser verteilen.',
+    review:'Pr�fen',
+    healthy:'Gute Marge. Die folgenden Vorschl�ge k�nnen sie noch weiter verbessern.',
+    noData:'F�ge Kosten hinzu oder lade eine Druckdatei hoch, damit der Berater genauer werden kann.',
     batchNote:'Basierend auf dem aktuellen Batch-Ergebnis.',
     singleNote:'Basierend auf dem aktuellen Einzel-Druck-Ergebnis.',
-    lowestDelivery:'Niedrigster gelisteter Referenztarif: {option} — {price}. Er ist möglicherweise nicht für jedes Paket oder jede Versandart geeignet.',
-    lowestFee:'Niedrigste konfigurierte Verkaufsgebühr: {platform} — {fee} für diesen Verkauf. Prüfe die Plattformbedingungen und optionale Gebühren.',
+    lowestDelivery:'Niedrigster gelisteter Referenztarif: {option} - {price}. Er ist m�glicherweise nicht f�r jedes Paket oder jede Versandart geeignet.',
+    lowestFee:'Niedrigste konfigurierte Verkaufsgeb�hr: {platform} - {fee} f�r diesen Verkauf. Pr�fe die Plattformbedingungen und optionale Geb�hren.',
     saveAmount:'Das sind {amount} weniger als deine aktuellen Kosten.'
   },
   fr:{
-    title:'Conseiller de rentabilité',
-    negativeLead:'Cette impression perd actuellement {amount} par pièce.',
-    positiveLead:'Cette impression est rentable. Voici les principaux leviers pour améliorer encore votre marge.',
-    breakEven:'Prix d’équilibre',
-    target:'Prix cible · marge de 30 %',
-    opportunities:'Plus grandes possibilités',
-    printSettings:'Paramètres d’impression',
-    printSettingsBody:'Lorsque le modèle le permet, réduisez le remplissage, le nombre de parois, les supports ou la hauteur de couche tout en conservant la solidité et la qualité nécessaires.',
-    material:'Matériau',
-    materialBody:'Votre coût matière est de {amount} par impression. Vérifiez les tarifs en achat groupé ou un matériau adapté moins cher dans Mes matériaux.',
-    labour:'Main-d’œuvre',
-    labourBody:'Votre coût de main-d’œuvre est de {amount} par impression. Réduire 5 minutes économiserait environ {saving} au tarif actuel.',
+    title:'Conseiller de rentabilit�',
+    negativeLead:'Cette impression perd actuellement {amount} par pi�ce.',
+    positiveLead:'Cette impression est rentable. Voici les principaux leviers pour am�liorer encore votre marge.',
+    breakEven:'Prix d'�quilibre',
+    target:'Prix cible � marge de 30 %',
+    opportunities:'Plus grandes possibilit�s',
+    printSettings:'Param�tres d'impression',
+    printSettingsBody:'Lorsque le mod�le le permet, r�duisez le remplissage, le nombre de parois, les supports ou la hauteur de couche tout en conservant la solidit� et la qualit� n�cessaires.',
+    material:'Mat�riau',
+    materialBody:'Votre co�t mati�re est de {amount} par impression. V�rifiez les tarifs en achat group� ou un mat�riau adapt� moins cher dans Mes mat�riaux.',
+    labour:'Main-d'ouvre',
+    labourBody:'Votre co�t de main-d'ouvre est de {amount} par impression. R�duire 5 minutes �conomiserait environ {saving} au tarif actuel.',
     packaging:'Emballage & autres',
-    packagingBody:'Vous dépensez {amount} par impression ici. Achetez les emballages en volume et évitez les formats surdimensionnés lorsque possible.',
+    packagingBody:'Vous d�pensez {amount} par impression ici. Achetez les emballages en volume et �vitez les formats surdimensionn�s lorsque possible.',
     delivery:'Livraison',
-    deliveryBody:'Vous payez {amount} pour la livraison. Comparez les tarifs des transporteurs ou facturez la livraison séparément.',
+    deliveryBody:'Vous payez {amount} pour la livraison. Comparez les tarifs des transporteurs ou facturez la livraison s�par�ment.',
     fees:'Frais de vente',
-    feesBody:'Les frais de plateforme et de paiement représentent {amount}. Comparez les canaux de vente et vérifiez que le profil choisi correspond à vos frais réels.',
+    feesBody:'Les frais de plateforme et de paiement repr�sentent {amount}. Comparez les canaux de vente et v�rifiez que le profil choisi correspond � vos frais r�els.',
     price:'Prix de vente',
-    priceBody:'Le prix de vente actuel est de {amount}. Le prix d’équilibre est {breakEven}; les boutons de prix cible peuvent aller plus haut.',
-    electricity:'Électricité',
-    electricityBody:'L’électricité coûte {amount} par impression. Pour les longues impressions, réduire le temps d’impression peut diminuer ce coût.',
-    machine:'Coût de l’imprimante',
-    machineBody:'L’amortissement de l’imprimante est de {amount} par impression. Réduire le temps d’impression ou produire plus de pièces par lancement peut mieux répartir ce coût.',
-    review:'Vérifier',
-    healthy:'Marge saine. Les suggestions ci-dessous peuvent encore l’améliorer.',
-    noData:'Ajoutez des coûts ou téléversez un fichier d’impression pour obtenir des conseils plus précis.',
-    batchNote:'Basé sur le résultat actuel du lot.',
-    singleNote:'Basé sur le résultat actuel d’une impression.',
-    lowestDelivery:'Tarif de référence le plus bas listé : {option} — {price}. Il peut ne pas convenir à tous les colis ou services.',
-    lowestFee:'Frais de vente configurés les plus bas : {platform} — {fee} sur cette vente. Vérifiez les conditions et les frais optionnels.',
-    saveAmount:'Soit {amount} de moins que votre coût actuel.'
+    priceBody:'Le prix de vente actuel est de {amount}. Le prix d'�quilibre est {breakEven}; les boutons de prix cible peuvent aller plus haut.',
+    electricity:'�lectricit�',
+    electricityBody:'L'�lectricit� co�te {amount} par impression. Pour les longues impressions, r�duire le temps d'impression peut diminuer ce co�t.',
+    machine:'Co�t de l'imprimante',
+    machineBody:'L'amortissement de l'imprimante est de {amount} par impression. R�duire le temps d'impression ou produire plus de pi�ces par lancement peut mieux r�partir ce co�t.',
+    review:'V�rifier',
+    healthy:'Marge saine. Les suggestions ci-dessous peuvent encore l'am�liorer.',
+    noData:'Ajoutez des co�ts ou t�l�versez un fichier d'impression pour obtenir des conseils plus pr�cis.',
+    batchNote:'Bas� sur le r�sultat actuel du lot.',
+    singleNote:'Bas� sur le r�sultat actuel d'une impression.',
+    lowestDelivery:'Tarif de r�f�rence le plus bas list� : {option} - {price}. Il peut ne pas convenir � tous les colis ou services.',
+    lowestFee:'Frais de vente configur�s les plus bas : {platform} - {fee} sur cette vente. V�rifiez les conditions et les frais optionnels.',
+    saveAmount:'Soit {amount} de moins que votre co�t actuel.'
   },
   es:{
     title:'Asesor de beneficios',
-    negativeLead:'Esta impresión actualmente pierde {amount} por unidad.',
-    positiveLead:'Esta impresión es rentable. Estas son las áreas principales en las que puedes mejorar aún más el margen.',
+    negativeLead:'Esta impresi�n actualmente pierde {amount} por unidad.',
+    positiveLead:'Esta impresi�n es rentable. Estas son las �reas principales en las que puedes mejorar a�n m�s el margen.',
     breakEven:'Precio de equilibrio',
-    target:'Precio objetivo · margen del 30 %',
+    target:'Precio objetivo � margen del 30 %',
     opportunities:'Mayores oportunidades',
-    printSettings:'Ajustes de impresión',
-    printSettingsBody:'Cuando el modelo lo permita, considera reducir el relleno, el número de paredes, los soportes o la altura de capa manteniendo la resistencia y calidad necesarias.',
+    printSettings:'Ajustes de impresi�n',
+    printSettingsBody:'Cuando el modelo lo permita, considera reducir el relleno, el n�mero de paredes, los soportes o la altura de capa manteniendo la resistencia y calidad necesarias.',
     material:'Material',
-    materialBody:'El material cuesta {amount} por impresión. Comprueba precios por volumen o un material adecuado más barato en Mis materiales.',
+    materialBody:'El material cuesta {amount} por impresi�n. Comprueba precios por volumen o un material adecuado m�s barato en Mis materiales.',
     labour:'Mano de obra',
-    labourBody:'La mano de obra cuesta {amount} por impresión. Reducir 5 minutos ahorraría aproximadamente {saving} con tu tarifa actual.',
+    labourBody:'La mano de obra cuesta {amount} por impresi�n. Reducir 5 minutos ahorrar�a aproximadamente {saving} con tu tarifa actual.',
     packaging:'Embalaje y otros',
-    packagingBody:'Gastas {amount} por impresión aquí. Compra embalajes en volumen y evita tamaños excesivos cuando sea posible.',
+    packagingBody:'Gastas {amount} por impresi�n aqu�. Compra embalajes en volumen y evita tama�os excesivos cuando sea posible.',
     delivery:'Entrega',
-    deliveryBody:'Pagas {amount} por el envío. Compara tarifas de mensajería o cobra el envío por separado.',
+    deliveryBody:'Pagas {amount} por el env�o. Compara tarifas de mensajer�a o cobra el env�o por separado.',
     fees:'Comisiones de venta',
     feesBody:'Las comisiones de plataforma y pago cuestan {amount}. Compara canales de venta y comprueba que el perfil de comisiones coincida con tus tarifas reales.',
     price:'Precio de venta',
     priceBody:'El precio actual es {amount}. El precio de equilibrio es {breakEven}; los botones de precio objetivo existentes permiten establecer uno superior.',
     electricity:'Electricidad',
-    electricityBody:'La electricidad cuesta {amount} por impresión. En trabajos largos, reducir el tiempo de impresión puede bajar este coste.',
+    electricityBody:'La electricidad cuesta {amount} por impresi�n. En trabajos largos, reducir el tiempo de impresi�n puede bajar este coste.',
     machine:'Coste de impresora',
-    machineBody:'La depreciación de la impresora es de {amount} por impresión. Reducir el tiempo o producir más piezas por ejecución puede repartir mejor el coste.',
+    machineBody:'La depreciaci�n de la impresora es de {amount} por impresi�n. Reducir el tiempo o producir m�s piezas por ejecuci�n puede repartir mejor el coste.',
     review:'Revisar',
-    healthy:'Margen saludable. Las sugerencias de abajo pueden mejorarlo aún más.',
-    noData:'Añade costes o sube un archivo de impresión para obtener sugerencias más específicas.',
+    healthy:'Margen saludable. Las sugerencias de abajo pueden mejorarlo a�n m�s.',
+    noData:'A�ade costes o sube un archivo de impresi�n para obtener sugerencias m�s espec�ficas.',
     batchNote:'Basado en el resultado actual del lote.',
-    singleNote:'Basado en el resultado actual de una impresión.',
-    lowestDelivery:'Tarifa de referencia más baja indicada: {option} — {price}. Puede no ser adecuada para todos los tamaños de paquete o servicios.',
-    lowestFee:'Comisión de venta configurada más baja: {platform} — {fee} en esta venta. Comprueba las condiciones y posibles cargos opcionales.',
+    singleNote:'Basado en el resultado actual de una impresi�n.',
+    lowestDelivery:'Tarifa de referencia m�s baja indicada: {option} - {price}. Puede no ser adecuada para todos los tama�os de paquete o servicios.',
+    lowestFee:'Comisi�n de venta configurada m�s baja: {platform} - {fee} en esta venta. Comprueba las condiciones y posibles cargos opcionales.',
     saveAmount:'Son {amount} menos que tu coste actual.'
   },
   it:{
     title:'Consulente del profitto',
     negativeLead:'Questa stampa sta attualmente perdendo {amount} per pezzo.',
-    positiveLead:'Questa stampa è redditizia. Ecco le aree principali in cui puoi migliorare ulteriormente il margine.',
+    positiveLead:'Questa stampa � redditizia. Ecco le aree principali in cui puoi migliorare ulteriormente il margine.',
     breakEven:'Prezzo di pareggio',
-    target:'Prezzo obiettivo · margine 30%',
-    opportunities:'Maggiori opportunità',
+    target:'Prezzo obiettivo � margine 30%',
+    opportunities:'Maggiori opportunit�',
     printSettings:'Impostazioni di stampa',
-    printSettingsBody:'Quando il modello lo consente, valuta di ridurre riempimento, numero di pareti, supporti o altezza del layer mantenendo la resistenza e la qualità necessarie.',
+    printSettingsBody:'Quando il modello lo consente, valuta di ridurre riempimento, numero di pareti, supporti o altezza del layer mantenendo la resistenza e la qualit� necessarie.',
     material:'Materiale',
-    materialBody:'Il costo del materiale è {amount} per stampa. Controlla prezzi all’ingrosso o un materiale adatto più economico in I miei materiali.',
+    materialBody:'Il costo del materiale � {amount} per stampa. Controlla prezzi all'ingrosso o un materiale adatto pi� economico in I miei materiali.',
     labour:'Manodopera',
-    labourBody:'Il costo della manodopera è {amount} per stampa. Ridurre 5 minuti farebbe risparmiare circa {saving} alla tariffa attuale.',
+    labourBody:'Il costo della manodopera � {amount} per stampa. Ridurre 5 minuti farebbe risparmiare circa {saving} alla tariffa attuale.',
     packaging:'Imballaggio e altro',
-    packagingBody:'Spendi {amount} per stampa in questa voce. Acquista gli imballaggi in quantità e limita le confezioni sovradimensionate quando possibile.',
+    packagingBody:'Spendi {amount} per stampa in questa voce. Acquista gli imballaggi in quantit� e limita le confezioni sovradimensionate quando possibile.',
     delivery:'Consegna',
     deliveryBody:'Paghi {amount} per la consegna. Confronta le tariffe dei corrieri o addebita la consegna separatamente.',
     fees:'Commissioni di vendita',
     feesBody:'Le commissioni di piattaforma e pagamento costano {amount}. Confronta i canali di vendita e verifica che il profilo corrisponda alle commissioni reali.',
     price:'Prezzo di vendita',
-    priceBody:'Il prezzo attuale è {amount}. Il prezzo di pareggio è {breakEven}; i pulsanti del prezzo obiettivo possono impostare un valore maggiore.',
-    electricity:'Elettricità',
-    electricityBody:'L’elettricità costa {amount} per stampa. Per lavori lunghi, ridurre il tempo di stampa può abbassare questo costo.',
+    priceBody:'Il prezzo attuale � {amount}. Il prezzo di pareggio � {breakEven}; i pulsanti del prezzo obiettivo possono impostare un valore maggiore.',
+    electricity:'Elettricit�',
+    electricityBody:'L'elettricit� costa {amount} per stampa. Per lavori lunghi, ridurre il tempo di stampa pu� abbassare questo costo.',
     machine:'Costo stampante',
-    machineBody:'L’ammortamento della stampante è {amount} per stampa. Ridurre il tempo o produrre più pezzi per ciclo può distribuire meglio il costo.',
+    machineBody:'L'ammortamento della stampante � {amount} per stampa. Ridurre il tempo o produrre pi� pezzi per ciclo pu� distribuire meglio il costo.',
     review:'Controlla',
     healthy:'Margine buono. I suggerimenti qui sotto possono migliorarlo ancora.',
-    noData:'Aggiungi alcuni costi o carica un file di stampa per ricevere consigli più specifici.',
+    noData:'Aggiungi alcuni costi o carica un file di stampa per ricevere consigli pi� specifici.',
     batchNote:'Basato sul risultato attuale del lotto.',
     singleNote:'Basato sul risultato attuale di una singola stampa.',
-    lowestDelivery:'Tariffa di riferimento più bassa indicata: {option} — {price}. Potrebbe non essere adatta a ogni dimensione di pacco o servizio.',
-    lowestFee:'Commissione di vendita configurata più bassa: {platform} — {fee} su questa vendita. Controlla condizioni ed eventuali costi opzionali.',
+    lowestDelivery:'Tariffa di riferimento pi� bassa indicata: {option} - {price}. Potrebbe non essere adatta a ogni dimensione di pacco o servizio.',
+    lowestFee:'Commissione di vendita configurata pi� bassa: {platform} - {fee} su questa vendita. Controlla condizioni ed eventuali costi opzionali.',
     saveAmount:'Sono {amount} in meno rispetto al costo attuale.'
   },
   nl:{
@@ -227,7 +227,7 @@ const M={
     negativeLead:'Deze print maakt momenteel {amount} verlies per stuk.',
     positiveLead:'Deze print is winstgevend. Dit zijn de belangrijkste punten waarop je de marge verder kunt verbeteren.',
     breakEven:'Break-evenprijs',
-    target:'Doelprijs · 30% marge',
+    target:'Doelprijs � 30% marge',
     opportunities:'Grootste kansen',
     printSettings:'Printinstellingen',
     printSettingsBody:'Waar het model het toelaat, kun je infill, wandenaantal, supports of laaghoogte verlagen terwijl de benodigde sterkte en kwaliteit behouden blijven.',
@@ -251,146 +251,146 @@ const M={
     healthy:'Gezonde marge. Met de suggesties hieronder kun je die verder verbeteren.',
     noData:'Voeg kosten toe of upload een printbestand voor specifiekere adviezen.',
     batchNote:'Gebaseerd op het huidige batchresultaat.',
-    singleNote:'Gebaseerd op het huidige resultaat van één print.',
-    lowestDelivery:'Laagste vermelde referentietarief: {option} — {price}. Dit past mogelijk niet bij elk pakketformaat of elke dienst.',
-    lowestFee:'Laagste geconfigureerde verkoopkosten: {platform} — {fee} bij deze verkoop. Controleer voorwaarden en eventuele extra kosten.',
+    singleNote:'Gebaseerd op het huidige resultaat van ��n print.',
+    lowestDelivery:'Laagste vermelde referentietarief: {option} - {price}. Dit past mogelijk niet bij elk pakketformaat of elke dienst.',
+    lowestFee:'Laagste geconfigureerde verkoopkosten: {platform} - {fee} bij deze verkoop. Controleer voorwaarden en eventuele extra kosten.',
     saveAmount:'Dat is {amount} minder dan je huidige kosten.'
   },
   pt:{
     title:'Consultor de lucro',
-    negativeLead:'Esta impressão está atualmente a perder {amount} por unidade.',
-    positiveLead:'Esta impressão é rentável. Aqui estão as principais áreas onde pode melhorar ainda mais a margem.',
-    breakEven:'Preço de equilíbrio',
-    target:'Preço alvo · margem de 30%',
+    negativeLead:'Esta impress�o est� atualmente a perder {amount} por unidade.',
+    positiveLead:'Esta impress�o � rent�vel. Aqui est�o as principais �reas onde pode melhorar ainda mais a margem.',
+    breakEven:'Pre�o de equil�brio',
+    target:'Pre�o alvo � margem de 30%',
     opportunities:'Maiores oportunidades',
-    printSettings:'Definições de impressão',
-    printSettingsBody:'Quando o modelo permitir, considere reduzir o preenchimento, o número de paredes, os suportes ou a altura da camada, mantendo a resistência e qualidade necessárias.',
+    printSettings:'Defini��es de impress�o',
+    printSettingsBody:'Quando o modelo permitir, considere reduzir o preenchimento, o n�mero de paredes, os suportes ou a altura da camada, mantendo a resist�ncia e qualidade necess�rias.',
     material:'Material',
-    materialBody:'O custo do material é {amount} por impressão. Verifique preços de compra em quantidade ou um material adequado mais barato em Os meus materiais.',
-    labour:'Mão de obra',
-    labourBody:'O custo de mão de obra é {amount} por impressão. Reduzir 5 minutos pouparia cerca de {saving} à taxa atual.',
+    materialBody:'O custo do material � {amount} por impress�o. Verifique pre�os de compra em quantidade ou um material adequado mais barato em Os meus materiais.',
+    labour:'M�o de obra',
+    labourBody:'O custo de m�o de obra � {amount} por impress�o. Reduzir 5 minutos pouparia cerca de {saving} � taxa atual.',
     packaging:'Embalagem e outros',
-    packagingBody:'Gasta {amount} por impressão nesta área. Compre embalagens em quantidade e evite tamanhos excessivos quando possível.',
+    packagingBody:'Gasta {amount} por impress�o nesta �rea. Compre embalagens em quantidade e evite tamanhos excessivos quando poss�vel.',
     delivery:'Entrega',
     deliveryBody:'Paga {amount} pela entrega. Compare transportadoras, tarifas empresariais ou cobre a entrega separadamente.',
     fees:'Taxas de venda',
     feesBody:'As taxas da plataforma e do pagamento custam {amount}. Compare canais de venda e confirme o perfil de taxas.',
-    price:'Preço de venda',
-    priceBody:'O preço atual é {amount}. O preço de equilíbrio é {breakEven}; os botões de preço alvo existentes podem definir um valor superior.',
+    price:'Pre�o de venda',
+    priceBody:'O pre�o atual � {amount}. O pre�o de equil�brio � {breakEven}; os bot�es de pre�o alvo existentes podem definir um valor superior.',
     electricity:'Eletricidade',
-    electricityBody:'A eletricidade custa {amount} por impressão. Em trabalhos longos, reduzir o tempo de impressão pode baixar este custo.',
+    electricityBody:'A eletricidade custa {amount} por impress�o. Em trabalhos longos, reduzir o tempo de impress�o pode baixar este custo.',
     machine:'Custo da impressora',
-    machineBody:'A depreciação da impressora é {amount} por impressão. Reduzir o tempo ou produzir mais peças por execução pode distribuir melhor o custo.',
+    machineBody:'A deprecia��o da impressora � {amount} por impress�o. Reduzir o tempo ou produzir mais pe�as por execu��o pode distribuir melhor o custo.',
     review:'Rever',
-    healthy:'Margem saudável. As sugestões abaixo podem melhorá-la ainda mais.',
-    noData:'Adicione custos ou carregue um ficheiro de impressão para obter sugestões mais específicas.',
+    healthy:'Margem saud�vel. As sugest�es abaixo podem melhor�-la ainda mais.',
+    noData:'Adicione custos ou carregue um ficheiro de impress�o para obter sugest�es mais espec�ficas.',
     batchNote:'Com base no resultado atual do lote.',
-    singleNote:'Com base no resultado atual de uma impressão.',
-    lowestDelivery:'Tarifa de referência mais baixa indicada: {option} — {price}. Pode não ser adequada a todos os tamanhos de encomenda ou serviços.',
-    lowestFee:'Taxa de venda configurada mais baixa: {platform} — {fee} nesta venda. Verifique os termos e eventuais taxas opcionais.',
-    saveAmount:'São {amount} menos do que o seu custo atual.'
+    singleNote:'Com base no resultado atual de uma impress�o.',
+    lowestDelivery:'Tarifa de refer�ncia mais baixa indicada: {option} - {price}. Pode n�o ser adequada a todos os tamanhos de encomenda ou servi�os.',
+    lowestFee:'Taxa de venda configurada mais baixa: {platform} - {fee} nesta venda. Verifique os termos e eventuais taxas opcionais.',
+    saveAmount:'S�o {amount} menos do que o seu custo atual.'
   },
   cs:{
     title:'Poradce zisku',
-    negativeLead:'Tento tisk nyní vytváří ztrátu {amount} na kus.',
-    positiveLead:'Tento tisk je ziskový. Zde jsou hlavní oblasti, kde můžete marži ještě zlepšit.',
+    negativeLead:'Tento tisk nyn� vytv�r� ztr�tu {amount} na kus.',
+    positiveLead:'Tento tisk je ziskov�. Zde jsou hlavn� oblasti, kde muzete marzi jeste zlepsit.',
     breakEven:'Bod zvratu',
-    target:'Cílová cena · marže 30 %',
-    opportunities:'Největší příležitosti',
-    printSettings:'Nastavení tisku',
-    printSettingsBody:'Pokud to model dovoluje, zvažte snížení výplně, počtu stěn, podpor nebo výšky vrstvy při zachování potřebné pevnosti a kvality.',
-    material:'Materiál',
-    materialBody:'Náklady na materiál jsou {amount} na tisk. Zkontrolujte velkoobchodní ceny nebo levnější vhodný materiál v Moje materiály.',
-    labour:'Práce',
-    labourBody:'Náklady na práci jsou {amount} na tisk. Každých 5 minut méně by při současné sazbě ušetřilo přibližně {saving}.',
-    packaging:'Balení a ostatní',
-    packagingBody:'Zde utratíte {amount} na tisk. Nakupujte obaly ve větším množství a vyhněte se zbytečně velkým balením.',
-    delivery:'Doručení',
-    deliveryBody:'Za doručení platíte {amount}. Porovnejte ceny dopravců, firemní sazby nebo účtujte dopravu zvlášť.',
-    fees:'Prodejní poplatky',
-    feesBody:'Poplatky platformy a platby nyní stojí {amount}. Porovnejte prodejní kanály a ověřte zvolený profil poplatků.',
-    price:'Prodejní cena',
-    priceBody:'Aktuální prodejní cena je {amount}. Bod zvratu je {breakEven}; stávající tlačítka cílové ceny mohou nastavit vyšší cenu.',
-    electricity:'Elektřina',
-    electricityBody:'Elektřina stojí {amount} na tisk. U dlouhých tisků může kratší doba tisku tyto náklady snížit.',
-    machine:'Náklady tiskárny',
-    machineBody:'Odpis tiskárny činí {amount} na tisk. Kratší tisk nebo více kusů na jednu dávku může náklad lépe rozložit.',
+    target:'C�lov� cena � marze 30 %',
+    opportunities:'Nejvets� pr�lezitosti',
+    printSettings:'Nastaven� tisku',
+    printSettingsBody:'Pokud to model dovoluje, zvazte sn�zen� v�plne, poctu sten, podpor nebo v�sky vrstvy pri zachov�n� potrebn� pevnosti a kvality.',
+    material:'Materi�l',
+    materialBody:'N�klady na materi�l jsou {amount} na tisk. Zkontrolujte velkoobchodn� ceny nebo levnejs� vhodn� materi�l v Moje materi�ly.',
+    labour:'Pr�ce',
+    labourBody:'N�klady na pr�ci jsou {amount} na tisk. Kazd�ch 5 minut m�ne by pri soucasn� sazbe usetrilo priblizne {saving}.',
+    packaging:'Balen� a ostatn�',
+    packagingBody:'Zde utrat�te {amount} na tisk. Nakupujte obaly ve vets�m mnozstv� a vyhnete se zbytecne velk�m balen�m.',
+    delivery:'Dorucen�',
+    deliveryBody:'Za dorucen� plat�te {amount}. Porovnejte ceny dopravcu, firemn� sazby nebo �ctujte dopravu zvl�st.',
+    fees:'Prodejn� poplatky',
+    feesBody:'Poplatky platformy a platby nyn� stoj� {amount}. Porovnejte prodejn� kan�ly a overte zvolen� profil poplatku.',
+    price:'Prodejn� cena',
+    priceBody:'Aktu�ln� prodejn� cena je {amount}. Bod zvratu je {breakEven}; st�vaj�c� tlac�tka c�lov� ceny mohou nastavit vyss� cenu.',
+    electricity:'Elektrina',
+    electricityBody:'Elektrina stoj� {amount} na tisk. U dlouh�ch tisku muze krats� doba tisku tyto n�klady sn�zit.',
+    machine:'N�klady tisk�rny',
+    machineBody:'Odpis tisk�rny cin� {amount} na tisk. Krats� tisk nebo v�ce kusu na jednu d�vku muze n�klad l�pe rozlozit.',
     review:'Zkontrolovat',
-    healthy:'Zdravá marže. Níže uvedené tipy ji mohou dále zlepšit.',
-    noData:'Přidejte náklady nebo nahrajte soubor tisku, aby byl poradce konkrétnější.',
-    batchNote:'Na základě aktuálního výsledku dávky.',
-    singleNote:'Na základě aktuálního výsledku jednoho tisku.',
-    lowestDelivery:'Nejnižší uvedená referenční sazba: {option} — {price}. Nemusí vyhovovat každé velikosti zásilky nebo službě.',
-    lowestFee:'Nejnižší nakonfigurovaný prodejní poplatek: {platform} — {fee} při tomto prodeji. Ověřte podmínky platformy a volitelné poplatky.',
-    saveAmount:'To je o {amount} méně než váš současný náklad.'
+    healthy:'Zdrav� marze. N�ze uveden� tipy ji mohou d�le zlepsit.',
+    noData:'Pridejte n�klady nebo nahrajte soubor tisku, aby byl poradce konkr�tnejs�.',
+    batchNote:'Na z�klade aktu�ln�ho v�sledku d�vky.',
+    singleNote:'Na z�klade aktu�ln�ho v�sledku jednoho tisku.',
+    lowestDelivery:'Nejnizs� uveden� referencn� sazba: {option} - {price}. Nemus� vyhovovat kazd� velikosti z�silky nebo sluzbe.',
+    lowestFee:'Nejnizs� nakonfigurovan� prodejn� poplatek: {platform} - {fee} pri tomto prodeji. Overte podm�nky platformy a voliteln� poplatky.',
+    saveAmount:'To je o {amount} m�ne nez v�s soucasn� n�klad.'
   },
   sv:{
     title:'Vinstguide',
-    negativeLead:'Den här utskriften går just nu {amount} back per styck.',
-    positiveLead:'Den här utskriften är lönsam. Här är de viktigaste områdena där du kan förbättra marginalen ytterligare.',
+    negativeLead:'Den h�r utskriften g�r just nu {amount} back per styck.',
+    positiveLead:'Den h�r utskriften �r l�nsam. H�r �r de viktigaste omr�dena d�r du kan f�rb�ttra marginalen ytterligare.',
     breakEven:'Nollpunktspris',
-    target:'Målpris · 30 % marginal',
-    opportunities:'Största möjligheterna',
-    printSettings:'Utskriftsinställningar',
-    printSettingsBody:'När modellen tillåter det kan du minska infill, antal väggar, stöd eller lagerhöjd och ändå behålla den styrka och kvalitet du behöver.',
+    target:'M�lpris � 30 % marginal',
+    opportunities:'St�rsta m�jligheterna',
+    printSettings:'Utskriftsinst�llningar',
+    printSettingsBody:'N�r modellen till�ter det kan du minska infill, antal v�ggar, st�d eller lagerh�jd och �nd� beh�lla den styrka och kvalitet du beh�ver.',
     material:'Material',
-    materialBody:'Materialkostnaden är {amount} per utskrift. Kontrollera mängdpriser eller ett billigare lämpligt material i Mina material.',
+    materialBody:'Materialkostnaden �r {amount} per utskrift. Kontrollera m�ngdpriser eller ett billigare l�mpligt material i Mina material.',
     labour:'Arbete',
-    labourBody:'Arbetskostnaden är {amount} per utskrift. 5 minuter mindre skulle spara cirka {saving} med din nuvarande timkostnad.',
-    packaging:'Förpackning & övrigt',
-    packagingBody:'Du spenderar {amount} per utskrift här. Köp förpackningar i större mängder och undvik överdimensionerade emballage när det går.',
+    labourBody:'Arbetskostnaden �r {amount} per utskrift. 5 minuter mindre skulle spara cirka {saving} med din nuvarande timkostnad.',
+    packaging:'F�rpackning & �vrigt',
+    packagingBody:'Du spenderar {amount} per utskrift h�r. K�p f�rpackningar i st�rre m�ngder och undvik �verdimensionerade emballage n�r det g�r.',
     delivery:'Leverans',
-    deliveryBody:'Du betalar {amount} för leveransen. Jämför transportörspriser, företagspriser eller ta betalt för frakten separat.',
-    fees:'Försäljningsavgifter',
-    feesBody:'Plattforms- och betalningsavgifter kostar {amount}. Jämför försäljningskanaler och kontrollera avgiftsprofilen.',
-    price:'Försäljningspris',
-    priceBody:'Nuvarande försäljningspris är {amount}. Nollpunkten är {breakEven}; de befintliga målprisknapparna kan sätta ett högre pris.',
+    deliveryBody:'Du betalar {amount} f�r leveransen. J�mf�r transport�rspriser, f�retagspriser eller ta betalt f�r frakten separat.',
+    fees:'F�rs�ljningsavgifter',
+    feesBody:'Plattforms- och betalningsavgifter kostar {amount}. J�mf�r f�rs�ljningskanaler och kontrollera avgiftsprofilen.',
+    price:'F�rs�ljningspris',
+    priceBody:'Nuvarande f�rs�ljningspris �r {amount}. Nollpunkten �r {breakEven}; de befintliga m�lprisknapparna kan s�tta ett h�gre pris.',
     electricity:'El',
-    electricityBody:'El kostar {amount} per utskrift. Vid långa jobb kan kortare utskriftstid sänka kostnaden.',
+    electricityBody:'El kostar {amount} per utskrift. Vid l�nga jobb kan kortare utskriftstid s�nka kostnaden.',
     machine:'Skrivarkostnad',
-    machineBody:'Skrivarens avskrivning är {amount} per utskrift. Kortare utskriftstid eller fler delar per körning kan fördela kostnaden bättre.',
+    machineBody:'Skrivarens avskrivning �r {amount} per utskrift. Kortare utskriftstid eller fler delar per k�rning kan f�rdela kostnaden b�ttre.',
     review:'Granska',
-    healthy:'Bra marginal. Förslagen nedan kan förbättra den ytterligare.',
-    noData:'Lägg till kostnader eller ladda upp en utskriftsfil för mer specifika råd.',
-    batchNote:'Baserat på det aktuella batchresultatet.',
-    singleNote:'Baserat på det aktuella resultatet för en utskrift.',
-    lowestDelivery:'Lägsta angivna referenspris: {option} — {price}. Det kanske inte passar alla paketstorlekar eller tjänster.',
-    lowestFee:'Lägsta konfigurerade försäljningsavgift: {platform} — {fee} på denna försäljning. Kontrollera villkoren och eventuella tillvalskostnader.',
-    saveAmount:'Det är {amount} mindre än din nuvarande kostnad.'
+    healthy:'Bra marginal. F�rslagen nedan kan f�rb�ttra den ytterligare.',
+    noData:'L�gg till kostnader eller ladda upp en utskriftsfil f�r mer specifika r�d.',
+    batchNote:'Baserat p� det aktuella batchresultatet.',
+    singleNote:'Baserat p� det aktuella resultatet f�r en utskrift.',
+    lowestDelivery:'L�gsta angivna referenspris: {option} - {price}. Det kanske inte passar alla paketstorlekar eller tj�nster.',
+    lowestFee:'L�gsta konfigurerade f�rs�ljningsavgift: {platform} - {fee} p� denna f�rs�ljning. Kontrollera villkoren och eventuella tillvalskostnader.',
+    saveAmount:'Det �r {amount} mindre �n din nuvarande kostnad.'
   },
   da:{
     title:'Fortjenesteassistent',
-    negativeLead:'Dette print giver i øjeblikket et tab på {amount} pr. stk.',
-    positiveLead:'Dette print er rentabelt. Her er de vigtigste områder, hvor du stadig kan forbedre din margen.',
+    negativeLead:'Dette print giver i �jeblikket et tab p� {amount} pr. stk.',
+    positiveLead:'Dette print er rentabelt. Her er de vigtigste omr�der, hvor du stadig kan forbedre din margen.',
     breakEven:'Break-even-pris',
-    target:'Målpris · 30 % margen',
-    opportunities:'Største muligheder',
+    target:'M�lpris � 30 % margen',
+    opportunities:'St�rste muligheder',
     printSettings:'Printindstillinger',
-    printSettingsBody:'Når modellen tillader det, kan du overveje at reducere infill, antal vægge, supports eller laghøjde, mens den nødvendige styrke og kvalitet bevares.',
+    printSettingsBody:'N�r modellen tillader det, kan du overveje at reducere infill, antal v�gge, supports eller lagh�jde, mens den n�dvendige styrke og kvalitet bevares.',
     material:'Materiale',
     materialBody:'Materialeomkostningen er {amount} pr. print. Tjek bulkpriser eller et billigere egnet materiale i Mine materialer.',
     labour:'Arbejde',
-    labourBody:'Arbejdsomkostningen er {amount} pr. print. 5 minutter mindre ville spare cirka {saving} ved din nuværende sats.',
+    labourBody:'Arbejdsomkostningen er {amount} pr. print. 5 minutter mindre ville spare cirka {saving} ved din nuv�rende sats.',
     packaging:'Emballage & andet',
-    packagingBody:'Du bruger {amount} pr. print her. Køb emballage i større mængder og undgå overdimensioneret emballage, når det er muligt.',
+    packagingBody:'Du bruger {amount} pr. print her. K�b emballage i st�rre m�ngder og undg� overdimensioneret emballage, n�r det er muligt.',
     delivery:'Levering',
-    deliveryBody:'Du betaler {amount} for levering. Sammenlign fragtpriser, erhvervspriser eller opkræv levering separat.',
+    deliveryBody:'Du betaler {amount} for levering. Sammenlign fragtpriser, erhvervspriser eller opkr�v levering separat.',
     fees:'Salgsgebyrer',
     feesBody:'Platform- og betalingsgebyrer koster {amount}. Sammenlign salgskanaler og kontroller den valgte gebyrprofil.',
     price:'Salgspris',
-    priceBody:'Den aktuelle salgspris er {amount}. Break-even er {breakEven}; de eksisterende målpris-knapper kan sætte en højere pris.',
+    priceBody:'Den aktuelle salgspris er {amount}. Break-even er {breakEven}; de eksisterende m�lpris-knapper kan s�tte en h�jere pris.',
     electricity:'Elektricitet',
     electricityBody:'Elektricitet koster {amount} pr. print. Ved lange jobs kan kortere printtid reducere omkostningen.',
     machine:'Printeromkostning',
-    machineBody:'Printerafskrivning er {amount} pr. print. Kortere printtid eller flere dele pr. kørsel kan fordele maskinomkostningen bedre.',
+    machineBody:'Printerafskrivning er {amount} pr. print. Kortere printtid eller flere dele pr. k�rsel kan fordele maskinomkostningen bedre.',
     review:'Se',
     healthy:'God margen. Forslagene nedenfor kan forbedre den yderligere.',
-    noData:'Tilføj omkostninger eller upload en printfil for mere specifikke råd.',
-    batchNote:'Baseret på det aktuelle batchresultat.',
-    singleNote:'Baseret på det aktuelle resultat for ét print.',
-    lowestDelivery:'Laveste angivne referencesats: {option} — {price}. Den passer muligvis ikke til alle pakkestørrelser eller tjenester.',
-    lowestFee:'Laveste konfigurerede salgsgebyr: {platform} — {fee} på dette salg. Tjek vilkår og eventuelle ekstra gebyrer.',
-    saveAmount:'Det er {amount} mindre end din nuværende omkostning.'
+    noData:'Tilf�j omkostninger eller upload en printfil for mere specifikke r�d.',
+    batchNote:'Baseret p� det aktuelle batchresultat.',
+    singleNote:'Baseret p� det aktuelle resultat for �t print.',
+    lowestDelivery:'Laveste angivne referencesats: {option} - {price}. Den passer muligvis ikke til alle pakkest�rrelser eller tjenester.',
+    lowestFee:'Laveste konfigurerede salgsgebyr: {platform} - {fee} p� dette salg. Tjek vilk�r og eventuelle ekstra gebyrer.',
+    saveAmount:'Det er {amount} mindre end din nuv�rende omkostning.'
   }
 };
 
@@ -421,7 +421,7 @@ function money(v){
     const locales={EUR:'de-DE',USD:'en-US',PLN:'pl-PL',CAD:'en-CA',AUD:'en-AU',CHF:'de-CH',SEK:'sv-SE',NOK:'nb-NO',DKK:'da-DK',CZK:'cs-CZ',JPY:'ja-JP',CNY:'zh-CN',INR:'en-IN',NZD:'en-NZ',SGD:'en-SG',BRL:'pt-BR',MXN:'es-MX',ZAR:'en-ZA'};
     if(code!=='GBP')return new Intl.NumberFormat(locales[code]||'en-GB',{style:'currency',currency:code,minimumFractionDigits:2,maximumFractionDigits:2}).format(value*rate);
   }catch(e){}
-  return '£'+value.toFixed(2);
+  return '�'+value.toFixed(2);
 }
 
 function snapshot(){
@@ -477,7 +477,7 @@ function snapshot(){
     :null;
 
   const activeMargin=batchViewForSnapshot?batchMargin:(sell?syncedProfit/sell:0);
-  return {qty,disc,hours,materialCost,materialPack:pack,materialPackCost:packPrice,materialUsed:used,elec,depreciation,labour,labourHours:num('labourHours'),labourRate:num('labourRate'),packagingOther,delivery,deliveryCharge,base,sell,feeRate,shippingFees,fixedFee:num('fixedFee'),fees,profit:syncedProfit,margin:activeMargin,batchProfit,batchMargin,batchBreakEven,batchTarget30};
+  return {qty,disc,hours,materialCost,materialPack:pack,materialPackCost:packPrice,materialUsed:used,elec,depreciation,labour,labourHours:num('labourHours'),labourRate:num('labourRate'),packagingOther,delivery,deliveryCharge,base,sell,feeRate,shippingFees,fixedFee:num('fixedFee'),fees,profit:syncedProfit,margin:activeMargin,breakEven,target30,batchProfit,batchMargin,batchBreakEven,batchTarget30};
 }
 
 function cheapestDelivery(){
@@ -1044,12 +1044,12 @@ function advisorConfigs(s){
   const packaging=s.packagingOther;
   const deliveryAbsorbed=Math.max(0,s.delivery-s.deliveryCharge);
 
-  /* Pricing — show when price itself is a clear problem. */
+  /* Pricing - show when price itself is a clear problem. */
   if(s.sell>0&&s.breakEven!==null&&s.sell<s.breakEven){
     const suggested=Math.max(s.breakEven*1.05,s.target30||s.breakEven*1.05);
     add({
       key:'sellingPrice',group:'price',kind:'apply',score:100+(s.breakEven-s.sell),
-      icon:'◇',title:'Raise the selling price',impactLabel:'Highest priority',
+      icon:'?',title:'Raise the selling price',impactLabel:'Highest priority',
       canApply:true,suggested,currentText:()=>money(s.sell),suggestedText:v=>money(v),
       scenario:()=>({materialUsage:0,labourMinutes:0,deliveryCost:s.delivery,sellingPrice:suggested,materialCost:s.materialCost}),
       why:()=> 'Your price is '+money(s.sell)+' but break-even is '+money(s.breakEven)+'. You are '+money(s.breakEven-s.sell)+' below the point where the calculated costs and fees are covered.',
@@ -1060,7 +1060,7 @@ function advisorConfigs(s){
     const suggested=Math.max(s.sell*1.15,s.target30||s.sell*1.15);
     add({
       key:'sellingPrice',group:'price',kind:'apply',score:75,
-      icon:'◇',title:'Improve the selling price',impactLabel:'High impact',
+      icon:'?',title:'Improve the selling price',impactLabel:'High impact',
       canApply:true,suggested,currentText:()=>money(s.sell),suggestedText:v=>money(v),
       scenario:()=>({materialUsage:0,labourMinutes:0,deliveryCost:s.delivery,sellingPrice:suggested,materialCost:s.materialCost}),
       why:()=> 'Your current margin is '+(margin*100).toFixed(1)+'%. PrintProfit suggests testing a higher price because price is one of the few changes that can improve profit without changing the print.',
@@ -1069,12 +1069,12 @@ function advisorConfigs(s){
     });
   }
 
-  /* Material — only show the stronger of the two material suggestions. */
+  /* Material - only show the stronger of the two material suggestions. */
   const materialShare=productionCost>0?s.materialCost/productionCost:0;
   if(s.materialUsed>0&&s.materialCost>0&&materialShare>=.25){
     add({
       key:'materialUsage',group:'material',kind:'apply',score:78+materialShare*10,
-      icon:'⬡',title:'Use less material',impactLabel:'High impact',
+      icon:'?',title:'Use less material',impactLabel:'High impact',
       canApply:true,suggested:s.materialUsed*.85,suggestedText:v=>v.toFixed(2)+' g',currentText:()=>s.materialUsed.toFixed(2)+' g',
       scenario:()=>({materialUsage:15,labourMinutes:0,deliveryCost:s.delivery,sellingPrice:s.sell,materialCost:s.materialCost}),
       why:()=> 'Material is '+money(s.materialCost)+' of the production cost and is currently the largest cost driver. A 15% usage reduction would save about '+money(s.materialCost*.15)+' per print before other effects.',
@@ -1090,7 +1090,7 @@ function advisorConfigs(s){
   }else if(s.materialCost>0&&s.materialPackCost>0){
     add({
       key:'materialCost',group:'material',kind:'apply',score:58,
-      icon:'◈',title:'Use cheaper material',impactLabel:'Medium impact',
+      icon:'?',title:'Use cheaper material',impactLabel:'Medium impact',
       canApply:true,suggested:s.materialPackCost*.85,suggestedText:v=>money(v)+' / pack',currentText:()=>money(s.materialPackCost)+' / pack',
       scenario:()=>({materialUsage:0,labourMinutes:0,deliveryCost:s.delivery,sellingPrice:s.sell,materialCost:s.materialCost*.85}),
       why:()=> 'Material costs '+money(s.materialCost)+' per print. A suitable spool or bottle that costs less would reduce a recurring production cost without changing the print itself.',
@@ -1104,11 +1104,11 @@ function advisorConfigs(s){
     });
   }
 
-  /* Delivery — choose either cheaper postage OR recovering undercharged delivery. */
+  /* Delivery - choose either cheaper postage OR recovering undercharged delivery. */
   if(deliveryAbsorbed>.05){
     add({
       key:'deliveryCharge',group:'delivery',kind:'review',score:82+deliveryAbsorbed*5,
-      icon:'⇩',title:'You are absorbing part of the delivery cost',impactLabel:'Worth fixing',
+      icon:'?',title:'You are absorbing part of the delivery cost',impactLabel:'Worth fixing',
       relevant:true,currentText:()=>money(deliveryAbsorbed)+' absorbed',
       why:()=> 'Delivery costs you '+money(s.delivery)+' but you are only charging the customer '+money(s.deliveryCharge)+'. That leaves you absorbing '+money(deliveryAbsorbed)+' on every sale.',
       changeText:()=> 'Review the customer delivery charge so you are not automatically paying the difference.',
@@ -1119,7 +1119,7 @@ function advisorConfigs(s){
     const save=s.delivery-cheapest.price;
     add({
       key:'deliveryCost',group:'delivery',kind:'apply',score:65+save*6,
-      icon:'▱',title:'Lower the delivery cost',impactLabel:'Medium impact',
+      icon:'?',title:'Lower the delivery cost',impactLabel:'Medium impact',
       canApply:true,suggested:cheapest.price,suggestedText:v=>money(v),currentText:()=>money(s.delivery),
       scenario:()=>({materialUsage:0,labourMinutes:0,deliveryCost:cheapest.price,sellingPrice:s.sell,materialCost:s.materialCost}),
       why:()=> 'You currently pay '+money(s.delivery)+' for delivery. The lowest tracked reference is '+money(cheapest.price)+' ('+cheapest.label+'), so there may be '+money(save)+' to save per print.',
@@ -1128,13 +1128,13 @@ function advisorConfigs(s){
     });
   }
 
-  /* Labour — only when it actually matters. */
+  /* Labour - only when it actually matters. */
   if(s.labour>0&&s.labourHours>0){
     const labourShare=productionCost>0?s.labour/productionCost:0;
     if(s.labour>=.25||labourShare>=.10){
       add({
         key:'labourMinutes',group:'labour',kind:'apply',score:55+labourShare*50,
-        icon:'◷',title:'Reduce labour time',impactLabel:'Medium impact',
+        icon:'?',title:'Reduce labour time',impactLabel:'Medium impact',
         canApply:true,suggested:Math.max(0,s.labourHours-5/60),suggestedText:v=>v.toFixed(2)+' h',currentText:()=>s.labourHours.toFixed(2)+' h',
         scenario:()=>({materialUsage:0,labourMinutes:Math.min(5,s.labourHours*60),deliveryCost:s.delivery,sellingPrice:s.sell,materialCost:s.materialCost}),
         why:()=> 'Labour is costing '+money(s.labour)+' per print. At your current rate, five minutes less hands-on time would save about '+money(s.labourRate*(5/60))+'.',
@@ -1149,7 +1149,7 @@ function advisorConfigs(s){
     }
   }
 
-  /* Selling fees — useful when they are taking a meaningful slice of the sale. */
+  /* Selling fees - useful when they are taking a meaningful slice of the sale. */
   if(s.fees>0&&s.sell>0&&(feeShare>=.08||s.fees>=.75)){
     const potential=lowestFee&&lowestFee.fee<s.fees?s.fees-lowestFee.fee:0;
     add({
@@ -1165,12 +1165,12 @@ function advisorConfigs(s){
     });
   }
 
-  /* Electricity — recommend a review only when it is a meaningful cost. */
+  /* Electricity - recommend a review only when it is a meaningful cost. */
   if(s.elec>0&&costTotal>0&&(s.elec>=.25||s.elec/costTotal>=.08)){
     const saving=s.elec*.20;
     add({
       key:'electricity',group:'electricity',kind:'review',score:52+(s.elec/costTotal)*60,
-      icon:'⚡',title:'Reduce electricity cost',impactLabel:'Worth checking',
+      icon:'?',title:'Reduce electricity cost',impactLabel:'Worth checking',
       relevant:true,currentText:()=>money(s.elec)+' per print',
       why:()=> 'This print is using '+money(s.elec)+' of electricity. That is '+((s.elec/costTotal)*100).toFixed(0)+'% of the current production cost.',
       changeText:()=> 'Review print time and machine power settings. A 20% electricity reduction would save roughly '+money(saving)+' per print.',
@@ -1184,11 +1184,11 @@ function advisorConfigs(s){
     });
   }
 
-  /* Printer depreciation — only when machine cost is genuinely significant. */
+  /* Printer depreciation - only when machine cost is genuinely significant. */
   if(s.depreciation>0&&costTotal>0&&(s.depreciation>=.25||s.depreciation/costTotal>=.10)){
     add({
       key:'depreciation',group:'machine',kind:'review',score:48+(s.depreciation/costTotal)*50,
-      icon:'🖨',title:'Review printer cost',impactLabel:'Worth checking',
+      icon:'??',title:'Review printer cost',impactLabel:'Worth checking',
       relevant:true,currentText:()=>money(s.depreciation)+' per print',
       why:()=> 'Printer depreciation is '+money(s.depreciation)+' per print, which is '+((s.depreciation/costTotal)*100).toFixed(0)+'% of your production cost.',
       changeText:()=> 'Check that the printer purchase price and expected life are realistic. Better machine utilisation can also spread the cost across more prints.',
@@ -1197,11 +1197,11 @@ function advisorConfigs(s){
     });
   }
 
-  /* Packaging / other — only when it is worth noticing. */
+  /* Packaging / other - only when it is worth noticing. */
   if(packaging>=.25|| (productionCost>0&&packaging/productionCost>=.10)){
     add({
       key:'packaging',group:'packaging',kind:'review',score:45+(packaging/Math.max(0.01,productionCost))*35,
-      icon:'□',title:'Reduce packaging & other costs',impactLabel:'Worth checking',
+      icon:'?',title:'Reduce packaging & other costs',impactLabel:'Worth checking',
       relevant:true,currentText:()=>money(packaging)+' per print',
       why:()=> 'Packaging and other costs add up to '+money(packaging)+' per print. That is a recurring cost on every item you make.',
       changeText:()=> 'Check whether bulk-buying packaging or using a simpler package would lower this cost.',
@@ -1210,12 +1210,12 @@ function advisorConfigs(s){
     });
   }
 
-  /* Batch — useful only when there is something to spread across a run. */
+  /* Batch - useful only when there is something to spread across a run. */
   if(s.qty===1&&(s.delivery>0||s.fixedFee>0)){
     const spread=s.delivery+s.fixedFee;
     add({
       key:'batch',group:'batch',kind:'batch',score:40+Math.min(25,spread*6),
-      icon:'▦',title:'Try batch pricing',impactLabel:'Could help',
+      icon:'?',title:'Try batch pricing',impactLabel:'Could help',
       relevant:true,currentText:()=> '1 item',
       why:()=> 'You have '+money(s.delivery)+' delivery cost'+(s.fixedFee>0?' and '+money(s.fixedFee)+' of fixed selling fees':'')+' that can be spread across a larger order.',
       changeText:()=> 'Try the Batch Pricing view before quoting multiple items at once.',
@@ -1262,22 +1262,22 @@ function suggestionRow(cfg,s,batchView){
 
   if(applied){
     row.innerHTML=
-      '<div class="pp-advisor-suggestion-head"><div class="pp-advisor-suggestion-icon">'+cfg.icon+'</div><div class="pp-advisor-suggestion-title"><strong>'+cfg.title+'</strong><small>'+cfg.impactLabel+'</small></div><span class="pp-advisor-applied-badge">✓ Applied</span></div>'+
+      '<div class="pp-advisor-suggestion-head"><div class="pp-advisor-suggestion-icon">'+cfg.icon+'</div><div class="pp-advisor-suggestion-title"><strong>'+cfg.title+'</strong><small>'+cfg.impactLabel+'</small></div><span class="pp-advisor-applied-badge">V Applied</span></div>'+
       '<div class="pp-advisor-applied-note"><b>Applied successfully</b><span>The calculator is using this change now. Undo restores the value from immediately before you applied it.</span></div>'+
       '<div class="pp-advisor-why-box"><span class="pp-advisor-section-label">WHY WE SUGGESTED IT</span><p>'+cfg.why(s)+'</p></div>'+
-      '<div class="pp-advisor-impact-row"><div><span>RESULT AFTER APPLYING</span><strong class="'+advisorProfitState(projected)+'">'+money(projected)+'</strong></div><div class="pp-advisor-impact '+(change>=0?'up':'down')+'"><span>ACTUAL CHANGE</span><strong>'+(change>=0?'↑ ':'↓ ')+money(Math.abs(change))+'</strong></div></div>'+
-      '<button type="button" class="pp-advisor-suggestion-apply undo" data-advisor-apply="'+cfg.key+'">Undo suggestion ↩</button>';
+      '<div class="pp-advisor-impact-row"><div><span>RESULT AFTER APPLYING</span><strong class="'+advisorProfitState(projected)+'">'+money(projected)+'</strong></div><div class="pp-advisor-impact '+(change>=0?'up':'down')+'"><span>ACTUAL CHANGE</span><strong>'+(change>=0?' ':' ')+money(Math.abs(change))+'</strong></div></div>'+
+      '<button type="button" class="pp-advisor-suggestion-apply undo" data-advisor-apply="'+cfg.key+'">Undo suggestion ?</button>';
     return row;
   }
 
   if(cfg.kind==='apply'){
-    const buttonLabel=cfg.canApply?'Apply suggestion →':'Add a value first';
+    const buttonLabel=cfg.canApply?'Apply suggestion ':'Add a value first';
     row.innerHTML=
       '<div class="pp-advisor-suggestion-head"><div class="pp-advisor-suggestion-icon">'+cfg.icon+'</div><div class="pp-advisor-suggestion-title"><strong>'+cfg.title+'</strong><small>'+cfg.impactLabel+'</small></div></div>'+
       '<div class="pp-advisor-why-box"><span class="pp-advisor-section-label">WHY WE SUGGESTED THIS</span><p>'+cfg.why(s)+'</p></div>'+
       (cfg.tips&&cfg.tips.length?'<div class="pp-advisor-tips-box"><span class="pp-advisor-section-label">THINGS TO TRY IN YOUR SLICER</span><ul>'+cfg.tips.map(x=>'<li>'+x+'</li>').join('')+'</ul></div>':'')+
-      '<div class="pp-advisor-change-box"><span class="pp-advisor-section-label">TRY THIS</span><strong>'+cfg.changeText(s)+'</strong><div class="pp-advisor-value-row"><div><small>Current</small><b>'+cfg.currentText()+'</b></div><div class="pp-advisor-arrow">→</div><div><small>Suggested</small><b>'+cfg.suggestedText(cfg.suggested)+'</b></div></div></div>'+
-      '<div class="pp-advisor-impact-row"><div><span>PROJECTED PROFIT</span><strong class="'+advisorProfitState(projected)+'">'+money(projected)+'</strong></div><div class="pp-advisor-impact '+(change>=0?'up':'down')+'"><span>ESTIMATED CHANGE</span><strong>'+(change>=0?'↑ ':'↓ ')+money(Math.abs(change))+'</strong></div></div>'+
+      '<div class="pp-advisor-change-box"><span class="pp-advisor-section-label">TRY THIS</span><strong>'+cfg.changeText(s)+'</strong><div class="pp-advisor-value-row"><div><small>Current</small><b>'+cfg.currentText()+'</b></div><div class="pp-advisor-arrow"></div><div><small>Suggested</small><b>'+cfg.suggestedText(cfg.suggested)+'</b></div></div></div>'+
+      '<div class="pp-advisor-impact-row"><div><span>PROJECTED PROFIT</span><strong class="'+advisorProfitState(projected)+'">'+money(projected)+'</strong></div><div class="pp-advisor-impact '+(change>=0?'up':'down')+'"><span>ESTIMATED CHANGE</span><strong>'+(change>=0?' ':' ')+money(Math.abs(change))+'</strong></div></div>'+
       '<button type="button" class="pp-advisor-suggestion-apply" data-advisor-apply="'+cfg.key+'" '+(cfg.canApply?'':'disabled')+'>'+buttonLabel+'</button>';
     return row;
   }
@@ -1288,7 +1288,7 @@ function suggestionRow(cfg,s,batchView){
     '<div class="pp-advisor-why-box"><span class="pp-advisor-section-label">WHY WE SUGGESTED THIS</span><p>'+cfg.why(s)+'</p></div>'+
     '<div class="pp-advisor-change-box"><span class="pp-advisor-section-label">WHAT TO DO</span><strong>'+cfg.changeText(s)+'</strong></div>'+
     '<div class="pp-advisor-impact-row"><div><span>'+cfg.metricLabel+'</span><strong>'+cfg.metricText()+'</strong></div><div class="pp-advisor-impact up"><span>THE NEXT STEP</span><strong>Review</strong></div></div>'+
-    '<button type="button" class="pp-advisor-suggestion-apply" '+actionAttr+'>'+(cfg.kind==='batch'?'Try batch pricing →':'Review setting →')+'</button>';
+    '<button type="button" class="pp-advisor-suggestion-apply" '+actionAttr+'>'+(cfg.kind==='batch'?'Try batch pricing ':'Review setting ')+'</button>';
   return row;
 }
 
@@ -1317,7 +1317,7 @@ function buildProfitPlan(picked,s,batchView){
   const current=currentProfitFor(s,batchView);
   let headline=top.kind==='apply'?'Start with '+top.title:top.title;
   let intro=top.why(s);
-  let actionText=top.kind==='apply'?'Start with this →':top.kind==='batch'?'Try batch pricing →':'Review this →';
+  let actionText=top.kind==='apply'?'Start with this ':top.kind==='batch'?'Try batch pricing ':'Review this ';
   let actionAttr=top.kind==='apply'
     ?'data-advisor-apply="'+top.key+'"'
     :top.kind==='batch'
@@ -1358,15 +1358,22 @@ function render(){
 
   const title=shownProfit<0?'Currently at a loss':shownProfit>0?'Currently profitable':'At break-even';
   const text=shownProfit<0
-    ?'You\'re losing '+money(Math.abs(shownProfit))+' per '+(batchView?'batch item':'print')+'. The suggestions below target the costs or price affecting that result.'
+    ?'You\'re losing '+money(Math.abs(shownProfit))+' per '+(batchView?'batch':'print')+'. The suggestions below target the costs or price affecting that result.'
     :shownProfit>0
-      ?'You\'re making '+money(shownProfit)+' per '+(batchView?'batch item':'print')+'. The suggestions below show ways to improve it further.'
+      ?'You\'re making '+money(shownProfit)+' per '+(batchView?'batch':'print')+'. The suggestions below show ways to improve it further.'
       :'Your current calculation is at break-even. The suggestions below show areas that can move it into profit.';
 
   const header=document.createElement('div');
   header.className='pp-advisor-header';
-  header.innerHTML='<div class="pp-advisor-heading"><div class="pp-profit-icon">💡</div><div><h3>'+t('title')+'</h3><p>'+text+'</p></div></div><div class="pp-advisor-alert '+(shownProfit>0?'good':'')+'"><strong>'+title+'</strong><span>Current profit: '+money(shownProfit)+' per '+(batchView?'batch item':'print')+'.</span></div>';
+  header.innerHTML='<div class="pp-advisor-heading"><div class="pp-profit-icon">??</div><div><h3>'+t('title')+'</h3><p>'+text+'</p></div></div><div class="pp-advisor-alert '+(shownProfit>0?'good':'')+'"><strong>'+title+'</strong><span>Current profit: '+money(shownProfit)+' per '+(batchView?'batch':'print')+'.</span></div>';
   box.appendChild(header);
+
+  if(!s.materialUsed || !s.materialPackCost || !s.hours){
+    const warning=document.createElement('p');
+    warning.setAttribute('role','status');
+    warning.textContent='Heads up - material usage, material cost or print time is missing. Add the figures that apply to get a more reliable estimate.';
+    box.appendChild(warning);
+  }
 
   if(!hasData)return true;
 
@@ -1374,17 +1381,17 @@ function render(){
   const t30=batchView?s.batchTarget30:s.target30;
   const stats=document.createElement('div');
   stats.className='pp-advisor-stat-grid';
-  stats.innerHTML='<div class="pp-advisor-stat"><span>Current profit</span><strong class="'+advisorProfitState(shownProfit)+'">'+money(shownProfit)+'</strong><span style="margin-top:3px">Actual calculator result</span></div><div class="pp-advisor-stat"><span>'+t('breakEven')+'</span><strong class="neutral">'+(be===null?'—':money(be))+'</strong><span style="margin-top:3px">Minimum price to cover costs</span></div><div class="pp-advisor-stat"><span>'+t('target')+'</span><strong class="neutral">'+(t30===null?'—':money(t30))+'</strong><span style="margin-top:3px">Using current fee assumptions</span></div><div class="pp-advisor-stat"><span>Sales price</span><strong class="neutral">'+money(s.sell)+'</strong><span style="margin-top:3px">Current calculator price</span></div>';
+  stats.innerHTML='<div class="pp-advisor-stat"><span>Current profit</span><strong class="'+advisorProfitState(shownProfit)+'">'+money(shownProfit)+'</strong><span style="margin-top:3px">Actual calculator result</span></div><div class="pp-advisor-stat"><span>'+t('breakEven')+'</span><strong class="neutral">'+(be===null?'-':money(be))+'</strong><span style="margin-top:3px">Minimum price to cover costs</span></div><div class="pp-advisor-stat"><span>'+t('target')+'</span><strong class="neutral">'+(t30===null?'-':money(t30))+'</strong><span style="margin-top:3px">Using current fee assumptions</span></div><div class="pp-advisor-stat"><span>Sales price</span><strong class="neutral">'+money(s.sell)+'</strong><span style="margin-top:3px">Current calculator price</span></div>';
   box.appendChild(stats);
 
   const undoBar=document.createElement('div');
   undoBar.className='pp-advisor-undo-bar';
-  undoBar.innerHTML='<span>'+ (advisorLastAppliedKey&&advisorAppliedSnapshots[advisorLastAppliedKey] ? 'Last change: <b>'+advisorLastAppliedKey.replace(/([A-Z])/g,' $1').replace(/^./,m=>m.toUpperCase())+'</b>' : 'You can safely undo any applied suggestion.') +'</span><button type="button" class="pp-advisor-undo-last" data-advisor-undo-last '+(advisorLastAppliedKey&&advisorAppliedSnapshots[advisorLastAppliedKey]?'':'disabled')+'>↩ Undo last change</button>';
+  undoBar.innerHTML='<span>'+ (advisorLastAppliedKey&&advisorAppliedSnapshots[advisorLastAppliedKey] ? 'Last change: <b>'+advisorLastAppliedKey.replace(/([A-Z])/g,' $1').replace(/^./,m=>m.toUpperCase())+'</b>' : 'You can safely undo any applied suggestion.') +'</span><button type="button" class="pp-advisor-undo-last" data-advisor-undo-last '+(advisorLastAppliedKey&&advisorAppliedSnapshots[advisorLastAppliedKey]?'':'disabled')+'>? Undo last change</button>';
   box.appendChild(undoBar);
 
   const how=document.createElement('div');
   how.className='pp-advisor-how';
-  how.innerHTML='<strong>How the suggestions work</strong><span>Read why it was suggested → see what would change → apply it → check the new profit. Every applied suggestion has an Undo button.</span>';
+  how.innerHTML='<strong>How the suggestions work</strong><span>Read why it was suggested  see what would change  apply it  check the new profit. Every applied suggestion has an Undo button.</span>';
   box.appendChild(how);
 
   const section=document.createElement('div');
@@ -1491,8 +1498,8 @@ function applySingleAdvisorSuggestion(key){
         const afterProfit=currentProfitFor(result,batchView);
         advisorAppliedSnapshots[key].afterProfit=afterProfit;
         const delta=afterProfit-currentProfitFor(s,batchView);
-        const outcome=afterProfit>0?' — Now profitable!':afterProfit===0?' — At break-even.':' — Still showing a loss.';
-        showAdvisorApplyToast('✓ '+cfg.title+' applied successfully. Profit: '+money(afterProfit)+(Math.abs(delta)>0.004?' ('+(delta>=0?'↑ ':'↓ ')+money(Math.abs(delta))+')':'')+outcome,delta>=0?'good':'neutral');
+        const outcome=afterProfit>0?' - Now profitable!':afterProfit===0?' - At break-even.':' - Still showing a loss.';
+        showAdvisorApplyToast('V '+cfg.title+' applied successfully. Profit: '+money(afterProfit)+(Math.abs(delta)>0.004?' ('+(delta>=0?' ':' ')+money(Math.abs(delta))+')':'')+outcome,delta>=0?'good':'neutral');
         render();
       },120);
     },40);
@@ -1515,7 +1522,7 @@ function applySingleAdvisorSuggestion(key){
   setTimeout(()=>{
     $('calc')?.click();
     setTimeout(()=>{
-      showAdvisorApplyToast('↩ '+cfg.title+' undone. The previous calculator value has been restored.','neutral');
+      showAdvisorApplyToast('? '+cfg.title+' undone. The previous calculator value has been restored.','neutral');
       render();
     },120);
   },40);
@@ -1587,3 +1594,5 @@ document.addEventListener('printprofit-settings-changed',()=>{setTimeout(render,
 boot();
 
 })();
+
+
