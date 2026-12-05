@@ -477,7 +477,7 @@ function snapshot(){
     :null;
 
   const activeMargin=batchViewForSnapshot?batchMargin:(sell?syncedProfit/sell:0);
-  return {qty,disc,hours,materialCost,materialPack:pack,materialPackCost:packPrice,materialUsed:used,elec,depreciation,labour,labourHours:num('labourHours'),labourRate:num('labourRate'),packagingOther,delivery,deliveryCharge,base,sell,feeRate,shippingFees,fixedFee:num('fixedFee'),fees,profit:syncedProfit,margin:activeMargin,batchProfit,batchMargin,batchBreakEven,batchTarget30};
+  return {qty,disc,hours,materialCost,materialPack:pack,materialPackCost:packPrice,materialUsed:used,elec,depreciation,labour,labourHours:num('labourHours'),labourRate:num('labourRate'),packagingOther,delivery,deliveryCharge,base,sell,feeRate,shippingFees,fixedFee:num('fixedFee'),fees,profit:syncedProfit,margin:activeMargin,breakEven,target30,batchProfit,batchMargin,batchBreakEven,batchTarget30};
 }
 
 function cheapestDelivery(){
@@ -1358,15 +1358,22 @@ function render(){
 
   const title=shownProfit<0?'Currently at a loss':shownProfit>0?'Currently profitable':'At break-even';
   const text=shownProfit<0
-    ?'You\'re losing '+money(Math.abs(shownProfit))+' per '+(batchView?'batch item':'print')+'. The suggestions below target the costs or price affecting that result.'
+    ?'You\'re losing '+money(Math.abs(shownProfit))+' per '+(batchView?'batch':'print')+'. The suggestions below target the costs or price affecting that result.'
     :shownProfit>0
-      ?'You\'re making '+money(shownProfit)+' per '+(batchView?'batch item':'print')+'. The suggestions below show ways to improve it further.'
+      ?'You\'re making '+money(shownProfit)+' per '+(batchView?'batch':'print')+'. The suggestions below show ways to improve it further.'
       :'Your current calculation is at break-even. The suggestions below show areas that can move it into profit.';
 
   const header=document.createElement('div');
   header.className='pp-advisor-header';
-  header.innerHTML='<div class="pp-advisor-heading"><div class="pp-profit-icon">💡</div><div><h3>'+t('title')+'</h3><p>'+text+'</p></div></div><div class="pp-advisor-alert '+(shownProfit>0?'good':'')+'"><strong>'+title+'</strong><span>Current profit: '+money(shownProfit)+' per '+(batchView?'batch item':'print')+'.</span></div>';
+  header.innerHTML='<div class="pp-advisor-heading"><div class="pp-profit-icon">💡</div><div><h3>'+t('title')+'</h3><p>'+text+'</p></div></div><div class="pp-advisor-alert '+(shownProfit>0?'good':'')+'"><strong>'+title+'</strong><span>Current profit: '+money(shownProfit)+' per '+(batchView?'batch':'print')+'.</span></div>';
   box.appendChild(header);
+
+  if(!s.materialUsed || !s.materialPackCost || !s.hours){
+    const warning=document.createElement('p');
+    warning.setAttribute('role','status');
+    warning.textContent='Heads up — material usage, material cost or print time is missing. Add the figures that apply to get a more reliable estimate.';
+    box.appendChild(warning);
+  }
 
   if(!hasData)return true;
 

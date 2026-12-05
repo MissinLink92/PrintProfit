@@ -52,6 +52,38 @@
   ],
   "categories": [
     {
+      "id": "empty-resin-cartridges",
+      "label": "Empty resin cartridges",
+      "group": "accessory",
+      "material": false,
+      "rules": [
+        {
+          "all": [
+            {
+              "field": "nameBase",
+              "pattern": "\\bempty\\b.*\\bresin\\b.*\\bcartridge\\b|\\bresin\\b.*\\bempty\\b.*\\bcartridge\\b"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "printer-bundles",
+      "label": "3D printer bundles",
+      "group": "printer",
+      "material": false,
+      "rules": [
+        {
+          "all": [
+            {
+              "field": "nameBase",
+              "pattern": "\\b(?:neptune|centauri|ender|kobra|prusa|voron|adventurer|orangestorm)\\b.*\\bbundle\\b"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "id": "dtf-equipment",
       "label": "DTF printers, ovens & heat presses",
       "group": "equipment",

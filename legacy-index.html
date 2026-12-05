@@ -231,7 +231,7 @@ input,select{font-size:14px!important;line-height:1.3!important}
         ['Sales after discount',itemSales],
         ['Platform/payment fees',batchFees],
         ['Delivery charged',batchDelivery]
-      ].map(([k,v])=>'<div class="line"><span>'+k+'</span><b>'+((v<0?'-':'')+money(Math.abs(v)))+'</b></div>').join('')+'<div class="line total"><span>Batch profit</span><b>'+money(batchProfit)+'</b></div>';
+      ].map(([k,v])=>'<div class="line"><span>'+k+'</span><b>'+(k==='Quantity'?String(v):((v<0?'-':'')+money(Math.abs(v))))+'</b></div>').join('')+'<div class="line total"><span>Batch profit</span><b>'+money(batchProfit)+'</b></div>';
     }
     return{listSales,discountSaved,itemSales,batchCost,batchDelivery,batchFees,batchProfit,batchMargin,effectiveUnit};
   }
