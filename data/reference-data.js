@@ -1144,14 +1144,14 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "url": "https://www.ebay.co.uk/help/selling/fees-credits-invoices/store-selling-fees?id=4809",
       "lastAttempt": "2026-12-05",
       "status": "verified",
-      "contentHash": "8bd148385f9566e25cf64fc86955230bf12daa19dbbc801944d04e589e8d0bf3",
+      "contentHash": "b904c9a2e075369aeffefbc262aebbe9e2af74209abd90af49d4ce0a7ac054e9",
       "lastVerified": "2026-12-05"
     },
     "amazon": {
       "url": "https://sell.amazon.co.uk/programmes/handmade",
       "lastAttempt": "2026-12-05",
       "status": "verified",
-      "contentHash": "b22d373d08c2e9f05ed94d56902393b4ff80cc1d3252068463d5937a653c110b",
+      "contentHash": "a84acc8b7a0acd9349b2e65135a91e1bb394b6dac57c5dd441189c8934d4c884",
       "lastVerified": "2026-12-05"
     },
     "depop": {
@@ -1185,7 +1185,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "url": "https://seller-uk.tiktok.com/university/essay?knowledge_id=10010004&lang=en-GB",
       "lastAttempt": "2026-12-05",
       "status": "review-required",
-      "contentHash": "d01d1f1fe46215cfa2eb45000cc25bccaf64f065664f10ed906fb64bc8bba670",
+      "contentHash": "0b0673ce1ea71acc03ee754b8186a9e8e9ce13247ce9c5c69e891eec973f6bff",
       "error": "Expected one unambiguous rate; found 0",
       "automaticStatus": "review-required",
       "lastVerified": "2026-10-29",
@@ -1230,7 +1230,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "lastVerified": "2026-12-05"
     }
   },
-  "lastAttempt": "2026-12-05T20:25:26+00:00",
+  "lastAttempt": "2026-12-05T21:16:30+00:00",
   "exchangeRates": {
     "base": "GBP",
     "date": "2026-12-04",
@@ -1257,7 +1257,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "ZAR": 22.64515124
     },
     "note": "ECB reference rates, not a bank or payment-provider quote.",
-    "lastAttempt": "2026-12-05T20:25:26+00:00",
+    "lastAttempt": "2026-12-05T21:16:30+00:00",
     "status": "verified"
   }
 };

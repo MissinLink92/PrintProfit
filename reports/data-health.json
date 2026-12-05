@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T20:51:36.404795+00:00",
+  "checkedAt": "2026-12-05T21:44:26.846863+00:00",
   "warnings": [
     "inpost: failed; last verified 2026-10-29",
     "royalmail-first: failed; last verified 2026-10-29",
@@ -99,11 +99,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 2922,
-      "verified": 2812,
+      "listed": 2961,
+      "verified": 2851,
       "categories": {
-        "printer": 1552,
-        "filament": 986,
+        "printer": 1578,
+        "filament": 999,
         "resin-material": 345,
         "accessory": 35,
         "equipment": 4
@@ -163,10 +163,10 @@
     },
     {
       "name": "Anycubic UK",
-      "listed": 817,
-      "verified": 768,
+      "listed": 818,
+      "verified": 769,
       "categories": {
-        "filament": 481,
+        "filament": 482,
         "printer": 152,
         "resin-material": 145,
         "accessory": 39

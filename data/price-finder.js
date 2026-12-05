@@ -123,8 +123,8 @@ window.PRINTPROFIT_PRICE_DATA={
       "refreshPolicy": "nightly; verified exact offers only",
       "lastDiscoveryStatus": "discovered",
       "lastPriceCheck": {
-        "listed": 2922,
-        "verified": 2812,
+        "listed": 2961,
+        "verified": 2851,
         "retained": 110
       },
       "checkMessage": ""
@@ -243,8 +243,8 @@ window.PRINTPROFIT_PRICE_DATA={
       "refreshPolicy": "nightly; verified exact offers only",
       "lastDiscoveryStatus": "discovered",
       "lastPriceCheck": {
-        "listed": 817,
-        "verified": 768,
+        "listed": 818,
+        "verified": 769,
         "retained": 49
       },
       "checkMessage": ""
@@ -1763177,7 +1763177,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "pla-filament"
+      "productCategory": "pla-filament",
+      "priceSourceUrl": "https://uk.store.sunlu.com/products/moq-3-rolls-sunlu-pla-transparent-color-collection-transparent-rainbow-transparent-series-1-75mm-1kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-6ad95b2bc8c99bbeca0a",
@@ -1763217,7 +1763221,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-1a19d42c4c24be638ce2",
@@ -1763257,7 +1763265,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "accessory",
-      "productCategory": "filament-handling"
+      "productCategory": "filament-handling",
+      "priceSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-2c9e8a58046491293a27",
@@ -1763297,7 +1763309,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "pla-filament"
+      "productCategory": "pla-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/pla-cmyk-filament-10-kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-de256eea79006b0d16cf",
@@ -1763336,7 +1763352,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "pla-filament"
+      "productCategory": "pla-filament",
+      "priceSourceUrl": "https://uk.store.sunlu.com/products/moq-3-rolls-sunlu-pla-transparent-color-collection-transparent-rainbow-transparent-series-1-75mm-1kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-e5c830f89e23a933d002",
@@ -1763376,7 +1763396,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "accessory",
-      "productCategory": "filament-handling"
+      "productCategory": "filament-handling",
+      "priceSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-8868287d60460c06999c",
@@ -1763415,7 +1763439,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "pla-filament"
+      "productCategory": "pla-filament",
+      "priceSourceUrl": "https://uk.store.sunlu.com/products/moq-3-rolls-sunlu-pla-transparent-color-collection-transparent-rainbow-transparent-series-1-75mm-1kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-8264eeadfecc55df285f",
@@ -1763454,7 +1763482,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "pla-filament"
+      "productCategory": "pla-filament",
+      "priceSourceUrl": "https://uk.store.sunlu.com/products/moq-3-rolls-sunlu-pla-transparent-color-collection-transparent-rainbow-transparent-series-1-75mm-1kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-bec7ba657d6e9f63df86",
@@ -1763493,7 +1763525,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "pla-filament"
+      "productCategory": "pla-filament",
+      "priceSourceUrl": "https://uk.store.sunlu.com/products/moq-3-rolls-sunlu-pla-transparent-color-collection-transparent-rainbow-transparent-series-1-75mm-1kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-205ebee849f33311d80d",
@@ -1763532,7 +1763568,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "pla-filament"
+      "productCategory": "pla-filament",
+      "priceSourceUrl": "https://uk.store.sunlu.com/products/moq-3-rolls-sunlu-pla-transparent-color-collection-transparent-rainbow-transparent-series-1-75mm-1kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-b2f38fd8659fe22a2692",
@@ -1763571,7 +1763611,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "pla-filament"
+      "productCategory": "pla-filament",
+      "priceSourceUrl": "https://uk.store.sunlu.com/products/moq-3-rolls-sunlu-pla-transparent-color-collection-transparent-rainbow-transparent-series-1-75mm-1kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-24b1220b41271dd76827",
@@ -1763610,7 +1763654,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-e82646d1c5f5e91ab881",
@@ -1763650,7 +1763698,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "silk-pla"
+      "productCategory": "silk-pla",
+      "priceSourceUrl": "https://uk.elegoo.com/products/elegoo-silk-pla-filament-1-75mm-colored-1kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-de84213f4218362ed38d",
@@ -1763689,7 +1763741,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-77148c655e9177948c69",
@@ -1763728,7 +1763784,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "fdm-printers"
+      "productCategory": "fdm-printers",
+      "priceSourceUrl": "https://uk.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-f1d35614a7f8c969d91a",
@@ -1763767,7 +1763827,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "fdm-printers"
+      "productCategory": "fdm-printers",
+      "priceSourceUrl": "https://uk.anycubic3d.com/products/kobra-s1-max",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-68b5b13227daeb1c6e17",
@@ -1763806,7 +1763870,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "fdm-printers"
+      "productCategory": "fdm-printers",
+      "priceSourceUrl": "https://uk.anycubic3d.com/products/kobra-3-max-v2-combo-3d-printer",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-7b71d236782036319a3f",
@@ -1763846,7 +1763914,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-498da15f63787ec791b0",
@@ -1763886,7 +1763958,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "pla-filament"
+      "productCategory": "pla-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/pla-cmyk-filament-10-kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-e2f1a70e529a4028eb3a",
@@ -1763925,7 +1764001,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-d74a8c8f775c5a0e3c2e",
@@ -1763965,7 +1764045,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "silk-pla"
+      "productCategory": "silk-pla",
+      "priceSourceUrl": "https://uk.elegoo.com/products/elegoo-silk-pla-filament-1-75mm-colored-1kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-b1e9319706aafb0c9390",
@@ -1764004,7 +1764088,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-819480e8953060da2b24",
@@ -1764044,7 +1764132,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-5e2e9d81d2adb1316676",
@@ -1764084,7 +1764176,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "pla-filament"
+      "productCategory": "pla-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/pla-cmyk-filament-10-kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-65590188373dcb0fb729",
@@ -1764123,7 +1764219,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "fdm-printers"
+      "productCategory": "fdm-printers",
+      "priceSourceUrl": "https://uk.anycubic3d.com/products/kobra-3-max-v2-3d-printer",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-2df051c735fcb9e977c0",
@@ -1764162,7 +1764262,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "fdm-printers"
+      "productCategory": "fdm-printers",
+      "priceSourceUrl": "https://uk.anycubic3d.com/products/kobra-s1-max",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-a245688944416ad3dae9",
@@ -1764201,7 +1764305,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-09e813cf829f283096d0",
@@ -1764241,7 +1764349,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "silk-pla"
+      "productCategory": "silk-pla",
+      "priceSourceUrl": "https://uk.elegoo.com/products/elegoo-silk-pla-filament-1-75mm-colored-1kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-dd1dc6a3888e445d2a0e",
@@ -1764280,7 +1764392,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-baaf687430a06a5ee1ef",
@@ -1764320,7 +1764436,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-14aa37e1107cf7a6fb5f",
@@ -1764360,7 +1764480,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "pla-filament"
+      "productCategory": "pla-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/pla-cmyk-filament-10-kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-52dcc4210b038db6cefa",
@@ -1764399,7 +1764523,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-c3424501e460e68255e1",
@@ -1764439,7 +1764567,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "silk-pla"
+      "productCategory": "silk-pla",
+      "priceSourceUrl": "https://uk.elegoo.com/products/elegoo-silk-pla-filament-1-75mm-colored-1kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-26315185fe4a2529f427",
@@ -1764478,7 +1764610,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-d0228c2576aff0d65fd3",
@@ -1764518,7 +1764654,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-4b8519a55734644201ab",
@@ -1764557,7 +1764697,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-6de6b429cdaab7d6a76b",
@@ -1764596,7 +1764740,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-77ce99b86e1f6bbd1196",
@@ -1764636,7 +1764784,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-379dcd1a0923b7e9c13d",
@@ -1764675,7 +1764827,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-41c11f6987b43116721b",
@@ -1764714,7 +1764870,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-13fda6be03e316d8c488",
@@ -1764754,7 +1764914,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-deeba3dad8e9662f7e45",
@@ -1764793,7 +1764957,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-b50e5397da44324cfc87",
@@ -1764832,7 +1765000,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-e0b6f53a0cef3b5cf1ea",
@@ -1764872,7 +1765044,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-cc1d8b607499966a09fd",
@@ -1764911,7 +1765087,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-5a77600b66b0830e7917",
@@ -1764950,7 +1765130,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-fec24eaa2001e96e637d",
@@ -1764990,7 +1765174,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-0c1e3cdc6526d7adf7ea",
@@ -1765029,7 +1765217,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-1bde300e818deeb1da22",
@@ -1765068,7 +1765260,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-109704e0203f070162ca",
@@ -1765108,7 +1765304,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-1b69b3b643257f6d1c4b",
@@ -1765147,7 +1765347,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-42a798f6bbf29dbe5326",
@@ -1765186,7 +1765390,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-c83c26a0a8e9dac26904",
@@ -1765226,7 +1765434,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-a51a1d7d3edf8145cf56",
@@ -1765265,7 +1765477,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-fcfe446a1de09efe260f",
@@ -1765304,7 +1765520,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-5d6c59de7ccbbca01d8e",
@@ -1765344,7 +1765564,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
-      "productCategory": "other-filament"
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-58562576feae59668515",
@@ -1765383,7 +1765607,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "resin-printers"
+      "productCategory": "resin-printers",
+      "priceSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-7a54f4f8c1aa428e2318",
@@ -1765422,7 +1765650,11 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "printer",
-      "productCategory": "printer-bundles"
+      "productCategory": "printer-bundles",
+      "priceSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
     },
     {
       "id": "candidate-c09721c34d9d99dd48dd",
@@ -1765462,7 +1765694,1585 @@ window.PRINTPROFIT_PRICE_DATA={
       "imageStatus": "available",
       "imageAutoRefresh": false,
       "productGroup": "filament",
+      "productCategory": "other-filament",
+      "priceSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageChecked": "2026-12-05",
+      "imageSearchStatus": "matched",
+      "lastImageCheckStatus": "ok"
+    },
+    {
+      "id": "candidate-55ff2195f035299de38b",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Translucent / White",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842369745177,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-55ff2195f035299de38b-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
       "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-2521854bc5a6900e81b7",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Clear Red / #Grey",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841845195033,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Clear Blue",
+      "image": "assets/products/candidate-2521854bc5a6900e81b7-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Clear Blue / #Clear Red / #Grey",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-675a336ae0abd2ea304b",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — Brown / Carbon Fiber Purple",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579964125465,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "Brown",
+      "image": "assets/products/candidate-675a336ae0abd2ea304b-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "Brown / Carbon Fiber Purple",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-80335ff836acc0f787e6",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Translucent / Grey",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842369777945,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-80335ff836acc0f787e6-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-e9f324f6972a0f710401",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Clear Red / #Black",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841845227801,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Clear Blue",
+      "image": "assets/products/candidate-e9f324f6972a0f710401-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Clear Blue / #Clear Red / #Black",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-94941054ece3839eaec3",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — Brown / Carbon Fiber Brown",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579964158233,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "Brown",
+      "image": "assets/products/candidate-94941054ece3839eaec3-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "Brown / Carbon Fiber Brown",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-44f259330be1273e1f8e",
+      "sourceId": "anycubic-uk",
+      "name": "PLA Basic 10-100KG Deals — Green (#009639) / 10KG",
+      "brand": "ANYCUBIC",
+      "retailer": "Anycubic UK",
+      "url": "https://uk.anycubic3d.com/products/1-75mm-pla-sale-for-filament-3d-printer",
+      "variantId": 54472762818873,
+      "category": "filament",
+      "type": "PLA",
+      "colour": "Green (#009639)",
+      "image": "assets/products/candidate-44f259330be1273e1f8e-4d26662c0215.webp",
+      "catalogPrice": "99.99",
+      "currency": "GBP",
+      "shippingWeightGrams": 20000,
+      "weightGrams": 10000.0,
+      "pack": "10 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 85.49,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 85.49
+        }
+      ],
+      "unit": 8.55,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/8c15d41b9b829464843b5aa4449a28f3.jpg?v=1788772767",
+      "imageSourceUrl": "https://uk.anycubic3d.com/products/1-75mm-pla-sale-for-filament-3d-printer",
+      "imageSha256": "4d26662c0215e83294585afb9100e73ff7ef2ae5a7d6c70db851aec5fed3f2f1",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "pla-filament"
+    },
+    {
+      "id": "candidate-a2c7bd700f9f387b5a28",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Translucent / Blue",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842369810713,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-a2c7bd700f9f387b5a28-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "Out of stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-51bbd9a4a9896522c211",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Clear Red / #Translucent",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841845260569,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Clear Blue",
+      "image": "assets/products/candidate-51bbd9a4a9896522c211-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Clear Blue / #Clear Red / #Translucent",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-c9da57f6f6d1e6207c81",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — Grey / Carbon Fiber Purple",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961176345,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "Grey",
+      "image": "assets/products/candidate-c9da57f6f6d1e6207c81-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "Grey / Carbon Fiber Purple",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-c97a15bdc50766b32deb",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Translucent / Red",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842369843481,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-c97a15bdc50766b32deb-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-a8fc899fd0b86b42d031",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Clear Red / #Maroon",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841845391641,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Clear Blue",
+      "image": "assets/products/candidate-a8fc899fd0b86b42d031-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Clear Blue / #Clear Red / #Maroon",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-1e59ab5aa8c406089b58",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — Grey / Carbon Fiber Brown",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961209113,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "Grey",
+      "image": "assets/products/candidate-1e59ab5aa8c406089b58-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "Grey / Carbon Fiber Brown",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-29c1bc6b25d926240bc2",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Translucent / Space Grey",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842369876249,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-29c1bc6b25d926240bc2-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-c4f55f470edae51e84ad",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Mint Green / #Grey",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841845784857,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Clear Blue",
+      "image": "assets/products/candidate-c4f55f470edae51e84ad-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Clear Blue / #Mint Green / #Grey",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-9de5dcd88bf8aa1d67b7",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — White / Carbon Fiber Black",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52480478511385,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "White",
+      "image": "assets/products/candidate-9de5dcd88bf8aa1d67b7-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "White / Carbon Fiber Black",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-c50468d6862243fecee8",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Translucent / Wood",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842369909017,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-c50468d6862243fecee8-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-60e22996dd5f6d47254e",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Mint Green / #Black",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841845817625,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Clear Blue",
+      "image": "assets/products/candidate-60e22996dd5f6d47254e-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Clear Blue / #Mint Green / #Black",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-07ea27a7c82593f7571d",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — White / Carbon Fiber Grey",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961241881,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "White",
+      "image": "assets/products/candidate-07ea27a7c82593f7571d-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "White / Carbon Fiber Grey",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-14bf812d4d2d75b19634",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Sky Blue / Black",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842369974553,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-14bf812d4d2d75b19634-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-11ad5d7a13a98a396981",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Mint Green / #Translucent",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841845850393,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Clear Blue",
+      "image": "assets/products/candidate-11ad5d7a13a98a396981-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Clear Blue / #Mint Green / #Translucent",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-344fcb7f051450281f99",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — White / Carbon Fiber Red",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961274649,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "White",
+      "image": "assets/products/candidate-344fcb7f051450281f99-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "White / Carbon Fiber Red",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-11ffa0911111a4d29b7a",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Sky Blue / White",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842370007321,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-11ffa0911111a4d29b7a-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-884ae60b97e7dd29bfe6",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Mint Green / #Maroon",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841845981465,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Clear Blue",
+      "image": "assets/products/candidate-884ae60b97e7dd29bfe6-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Clear Blue / #Mint Green / #Maroon",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-79c13d809f54f4b42c66",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — White / Carbon Fiber Blue",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961307417,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "White",
+      "image": "assets/products/candidate-79c13d809f54f4b42c66-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "White / Carbon Fiber Blue",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-8d1bf9ff91cb3721ae0e",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Sky Blue / Grey",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842370040089,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-8d1bf9ff91cb3721ae0e-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-253d229420012c0bf6aa",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Blue / #Black / #Grey",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841846079769,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Blue",
+      "image": "assets/products/candidate-253d229420012c0bf6aa-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Blue / #Black / #Grey",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "Out of stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-95b993636fbf3d539567",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — White / Carbon Fiber Green",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961340185,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "White",
+      "image": "assets/products/candidate-95b993636fbf3d539567-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "White / Carbon Fiber Green",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-dd8cf6b72eedd980a159",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Sky Blue / Blue",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842370072857,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-dd8cf6b72eedd980a159-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "Out of stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-0a1b7f2847efd78acd4d",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Blue / #Black / #Black",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841846112537,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Blue",
+      "image": "assets/products/candidate-0a1b7f2847efd78acd4d-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Blue / #Black / #Black",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "Out of stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-f7844815866349680548",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — Beige / Carbon Fiber Black",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52480479002905,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "Beige",
+      "image": "assets/products/candidate-f7844815866349680548-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "Beige / Carbon Fiber Black",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "Out of stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-175d83d9c63699d54fee",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Sky Blue / Red",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842370105625,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-175d83d9c63699d54fee-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-b18e80f52ea7b60d9bdd",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Blue / #Black / #Translucent",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841846145305,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Blue",
+      "image": "assets/products/candidate-b18e80f52ea7b60d9bdd-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Blue / #Black / #Translucent",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "Out of stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-090ae23dbbe7523ef217",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — Beige / Carbon Fiber Grey",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579964191001,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "Beige",
+      "image": "assets/products/candidate-090ae23dbbe7523ef217-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "Beige / Carbon Fiber Grey",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "Out of stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-65e96bd122fc3ae5a9fb",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Sky Blue / Space Grey",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842370138393,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-65e96bd122fc3ae5a9fb-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-852668960a0199b47021",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Blue / #Black / #Maroon",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841846276377,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Blue",
+      "image": "assets/products/candidate-852668960a0199b47021-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Blue / #Black / #Maroon",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "Out of stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-971f8b4d993598685515",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — Beige / Carbon Fiber Red",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579964223769,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "Beige",
+      "image": "assets/products/candidate-971f8b4d993598685515-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "Beige / Carbon Fiber Red",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "Out of stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
+    },
+    {
+      "id": "candidate-424a4561fc1598c07fd5",
+      "sourceId": "elegoo-uk",
+      "name": "Christmas Custom Filament Bundle 5 kg — Black / Sky Blue / Wood",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842370171161,
+      "category": "filament",
+      "type": "FILAMENT",
+      "colour": "Black",
+      "image": "assets/products/candidate-424a4561fc1598c07fd5-74ef6a362aee.webp",
+      "catalogPrice": "59.95",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": 5000.0,
+      "pack": "5 kg",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 59.95,
+      "availability": "In stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 59.95
+        }
+      ],
+      "unit": 11.99,
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "imageSha256": "74ef6a362aeec18ca3f80e13f535a0b728abf31a891a1713d505ac276fd547e3",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "filament",
+      "productCategory": "other-filament"
+    },
+    {
+      "id": "candidate-e7b9c4394677e7ec487a",
+      "sourceId": "elegoo-uk",
+      "name": "Saturn 4 Ultra 16K Christmas Bundle — #Blue / #Clear Red / #Grey",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841846374681,
+      "category": "printer",
+      "type": "LCD 3D Printers",
+      "colour": "#Blue",
+      "image": "assets/products/candidate-e7b9c4394677e7ec487a-f3e43f415f37.webp",
+      "catalogPrice": "444.96",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "#Blue / #Clear Red / #Grey",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 444.96,
+      "availability": "Out of stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 444.96
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "imageSha256": "f3e43f415f379feb7b63597cf6c14320fc8a1364288841aeddcebea037e846c4",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "resin-printers"
+    },
+    {
+      "id": "candidate-5560efad9404cb815eba",
+      "sourceId": "elegoo-uk",
+      "name": "Centauri Carbon 2 All-in-One Bundle — Beige / Carbon Fiber Blue",
+      "brand": "ELEGOO UK",
+      "retailer": "ELEGOO UK",
+      "url": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579964256537,
+      "category": "printer",
+      "type": "FDM 3D Printers",
+      "colour": "Beige",
+      "image": "assets/products/candidate-5560efad9404cb815eba-d3b41aa6d509.webp",
+      "catalogPrice": "419.92",
+      "currency": "GBP",
+      "shippingWeightGrams": 0,
+      "weightGrams": null,
+      "pack": "Beige / Carbon Fiber Blue",
+      "note": "Review model, pack size, colour and relevance. Price must be confirmed in GBP before publication.",
+      "price": 397.92,
+      "availability": "Out of stock",
+      "lastVerified": "2026-12-05",
+      "updated": "2026-12-05",
+      "autoRefresh": true,
+      "lastCheckStatus": "ok",
+      "lastAttempt": "2026-12-05",
+      "priceHistory": [
+        {
+          "date": "2026-12-05",
+          "price": 397.92
+        }
+      ],
+      "imageOriginalUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "imageSha256": "d3b41aa6d509597fcbe0df693cc6d494b9f17c1cfdfca1a6cde470783651422f",
+      "imageStatus": "available",
+      "imageAutoRefresh": false,
+      "productGroup": "printer",
+      "productCategory": "printer-bundles"
     }
   ],
   "sourceCoverage": [
@@ -1765572,12 +1767382,12 @@ window.PRINTPROFIT_PRICE_DATA={
     "maxPoints": 90
   },
   "lastRefreshSummary": {
-    "checkedAt": "2026-12-05T20:25:26+00:00",
-    "changedProducts": 52,
-    "changedImages": 5,
-    "warnings": 7559,
-    "verifiedProducts": 7158,
-    "pendingReview": 452
+    "checkedAt": "2026-12-05T21:16:30+00:00",
+    "changedProducts": 0,
+    "changedImages": 0,
+    "warnings": 7578,
+    "verifiedProducts": 7198,
+    "pendingReview": 426
   },
   "imageCoverage": {
     "checkedAt": "2026-10-03",
