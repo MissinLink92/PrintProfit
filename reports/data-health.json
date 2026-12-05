@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-05T06:20:59.345445+00:00",
+  "checkedAt": "2026-12-05T20:51:36.404795+00:00",
   "warnings": [
     "inpost: failed; last verified 2026-10-29",
     "royalmail-first: failed; last verified 2026-10-29",
@@ -52,9 +52,9 @@
       "verified": 1650,
       "categories": {
         "filament": 1551,
-        "accessory": 4,
+        "accessory": 5,
         "printer": 70,
-        "resin-material": 92,
+        "resin-material": 91,
         "raw-material": 15,
         "equipment": 7
       }
@@ -99,11 +99,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 2877,
-      "verified": 2767,
+      "listed": 2922,
+      "verified": 2812,
       "categories": {
-        "printer": 1512,
-        "filament": 981,
+        "printer": 1552,
+        "filament": 986,
         "resin-material": 345,
         "accessory": 35,
         "equipment": 4
@@ -163,11 +163,11 @@
     },
     {
       "name": "Anycubic UK",
-      "listed": 812,
-      "verified": 763,
+      "listed": 817,
+      "verified": 768,
       "categories": {
         "filament": 481,
-        "printer": 147,
+        "printer": 152,
         "resin-material": 145,
         "accessory": 39
       }
@@ -209,12 +209,12 @@
     },
     {
       "name": "SUNLU UK",
-      "listed": 1778,
-      "verified": 386,
+      "listed": 1777,
+      "verified": 395,
       "categories": {
-        "filament": 1542,
+        "filament": 1539,
         "resin-material": 162,
-        "accessory": 63,
+        "accessory": 65,
         "equipment": 11
       }
     },

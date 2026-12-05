@@ -1144,7 +1144,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "url": "https://www.ebay.co.uk/help/selling/fees-credits-invoices/store-selling-fees?id=4809",
       "lastAttempt": "2026-12-05",
       "status": "verified",
-      "contentHash": "49aa71d1f672c7a9d76fd073da83801b73eddcc76b548697ebc250860eb0124f",
+      "contentHash": "8bd148385f9566e25cf64fc86955230bf12daa19dbbc801944d04e589e8d0bf3",
       "lastVerified": "2026-12-05"
     },
     "amazon": {
@@ -1171,7 +1171,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "url": "https://www.vinted.co.uk/pricelist",
       "lastAttempt": "2026-12-05",
       "status": "review-required",
-      "contentHash": "e719367f16127dc2c7d34d9f73d360740acd1e76a7a1f1a900146b609914894a",
+      "contentHash": "c633f181f1ed31f190025910f2593800b096e9b0c035f7b7b26bea94a8694987",
       "error": "Zero seller fee guidance changed; keep the previous value for review",
       "automaticStatus": "review-required",
       "lastVerified": "2026-10-29",
@@ -1185,7 +1185,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "url": "https://seller-uk.tiktok.com/university/essay?knowledge_id=10010004&lang=en-GB",
       "lastAttempt": "2026-12-05",
       "status": "review-required",
-      "contentHash": "067933022a574a26e5b99028b707d43f57eff005bc86cd93f0b7e3b8079a0d64",
+      "contentHash": "d01d1f1fe46215cfa2eb45000cc25bccaf64f065664f10ed906fb64bc8bba670",
       "error": "Expected one unambiguous rate; found 0",
       "automaticStatus": "review-required",
       "lastVerified": "2026-10-29",
@@ -1230,7 +1230,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "lastVerified": "2026-12-05"
     }
   },
-  "lastAttempt": "2026-12-05T05:40:48+00:00",
+  "lastAttempt": "2026-12-05T20:25:26+00:00",
   "exchangeRates": {
     "base": "GBP",
     "date": "2026-12-04",
@@ -1257,7 +1257,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "ZAR": 22.64515124
     },
     "note": "ECB reference rates, not a bank or payment-provider quote.",
-    "lastAttempt": "2026-12-05T05:40:48+00:00",
+    "lastAttempt": "2026-12-05T20:25:26+00:00",
     "status": "verified"
   }
 };
