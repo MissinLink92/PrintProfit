@@ -64,4 +64,15 @@ function listTrialAccounts(items, prices, livemode, grants = new Map(), nowSecon
   })).sort((a, b) => (a.trialEnd ?? Infinity) - (b.trialEnd ?? Infinity) || (a.email || '').localeCompare(b.email || ''));
 }
 
-module.exports = {requireOwnerMfa, summarizeSubscriptions, listTrialAccounts, ownerAccess};
+function parseDailyTraffic(rows) {
+  if (!Array.isArray(rows)) return [];
+  return rows.map(row => {
+    const date = row.dimensionValues?.[0]?.value;
+    if (!/^\d{8}$/.test(date || '')) return null;
+    const values = row.metricValues || [];
+    const count = n => { const v = Number(values[n]?.value); return Number.isFinite(v) && v >= 0 ? v : 0; };
+    return {date: date.slice(0,4)+'-'+date.slice(4,6)+'-'+date.slice(6,8), visitors:count(0), sessions:count(1), pageViews:count(2)};
+  }).filter(Boolean).sort((a,b) => b.date.localeCompare(a.date));
+}
+
+module.exports = {requireOwnerMfa, summarizeSubscriptions, listTrialAccounts, parseDailyTraffic, ownerAccess};

@@ -46,6 +46,20 @@ async function loadDashboard(){
  $('visitors').textContent=t.available?t.visitors.toLocaleString('en-GB'):'—';$('sessions').textContent=t.available?t.sessions.toLocaleString('en-GB'):'—';$('views').textContent=t.available?t.pageViews.toLocaleString('en-GB'):'—';
  for(const id of ['visitors-period','sessions-period','views-period'])$(id).textContent=period;
  $('traffic-note').textContent=t.available?'Consent-based GA4 reporting; excludes visitors who declined analytics.':t.reason;
+ const daily=$('traffic-daily');daily.replaceChildren();
+ const rows=Array.isArray(t.daily)?t.daily:[];
+ if(!t.available||!t.dailyAvailable||!rows.length){
+  const row=document.createElement('tr'),cell=document.createElement('td');cell.colSpan=4;
+  cell.textContent=!t.available?'Daily traffic is unavailable.':!t.dailyAvailable?'Daily breakdown is temporarily unavailable.':'No daily traffic recorded for this period.';
+  row.append(cell);daily.append(row);
+ }else for(const item of rows){
+  const row=document.createElement('tr');
+  const date=new Date(item.date+'T12:00:00Z');
+  const dateLabel=Number.isNaN(date.getTime())?item.date:new Intl.DateTimeFormat('en-GB',{dateStyle:'medium',timeZone:'UTC'}).format(date);
+  for(const value of [dateLabel,item.visitors,item.sessions,item.pageViews]){const cell=document.createElement('td');cell.textContent=typeof value==='number'?value.toLocaleString('en-GB'):value;row.append(cell);}
+  daily.append(row);
+ }
+ $('traffic-daily-note').textContent=t.available&&t.dailyAvailable?'Only dates with recorded analytics are shown. Daily visitor counts do not add up to unique visitors for the whole period.':'';
  health('health-ga4',t.available?'Connected':'Needs setup',t.available?'ok':'warn');
  health('health-affiliate','Not connected','unavailable');
  $('dashboard-message').textContent='Affiliate earnings will appear after a trustworthy partner report is connected.';

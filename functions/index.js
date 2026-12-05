@@ -210,13 +210,18 @@ exports.getOwnerDashboard=onCall({...callable,cors:adminCors},async request=>{
   try{
    const {GoogleAuth}=require('google-auth-library');
    const access=await new GoogleAuth({scopes:['https://www.googleapis.com/auth/analytics.readonly']}).getAccessToken();
-   const response=await fetch('https://analyticsdata.googleapis.com/v1beta/properties/'+property+':runReport',{
-    method:'POST',signal:AbortSignal.timeout(7000),headers:{Authorization:'Bearer '+access,'Content-Type':'application/json'},
-    body:JSON.stringify({dateRanges:[{startDate:days+'daysAgo',endDate:'yesterday'}],metrics:[{name:'activeUsers'},{name:'sessions'},{name:'screenPageViews'}]})
-   });
-   if(!response.ok)throw Error('GA4 API status '+response.status);
-   const values=(await response.json()).rows?.[0]?.metricValues||[];
-   traffic={available:true,days,period:'Last '+days+' complete days',visitors:Number(values[0]?.value||0),sessions:Number(values[1]?.value||0),pageViews:Number(values[2]?.value||0)};
+   const report=async dimensions=>{
+    const response=await fetch('https://analyticsdata.googleapis.com/v1beta/properties/'+property+':runReport',{
+     method:'POST',signal:AbortSignal.timeout(7000),headers:{Authorization:'Bearer '+access,'Content-Type':'application/json'},
+     body:JSON.stringify({dateRanges:[{startDate:days+'daysAgo',endDate:'yesterday'}],metrics:[{name:'activeUsers'},{name:'sessions'},{name:'screenPageViews'}],...(dimensions?{dimensions:[{name:'date'}]}:{})})
+    });
+    if(!response.ok)throw Error('GA4 API status '+response.status);
+    return response.json();
+   };
+   const [totalResult,dailyResult]=await Promise.allSettled([report(false),report(true)]);
+   if(totalResult.status!=='fulfilled')throw totalResult.reason;
+   const values=totalResult.value.rows?.[0]?.metricValues||[];
+   traffic={available:true,days,period:'Last '+days+' complete days',visitors:Number(values[0]?.value||0),sessions:Number(values[1]?.value||0),pageViews:Number(values[2]?.value||0),dailyAvailable:dailyResult.status==='fulfilled',daily:dailyResult.status==='fulfilled'?dashboard.parseDailyTraffic(dailyResult.value.rows):[]};
   }catch(error){console.error('Owner dashboard GA4 report unavailable',{message:error?.message});}
  }
  return {asOf:new Date().toISOString(),billing,traffic,affiliate:{available:false,reason:'Affiliate partner reports are not connected yet.'}};
