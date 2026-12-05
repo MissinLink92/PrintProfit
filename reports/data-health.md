@@ -1,6 +1,6 @@
 # PrintProfit data health
 
-2026-12-04T13:10:55.921945+00:00
+2026-12-05T06:20:59.345445+00:00
 
 ## Attention needed
 - inpost: failed; last verified 2026-10-29
