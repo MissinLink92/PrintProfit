@@ -7,6 +7,12 @@ on:
       - 'firestore.rules'
       - 'forum.js'
       - '.github/workflows/forum-emulator-test.yml'
+  pull_request:
+    paths:
+      - 'work-in-progress/**'
+      - 'firestore.rules'
+      - 'forum.js'
+      - '.github/workflows/forum-emulator-test.yml'
   workflow_dispatch:
 permissions:
   contents: read

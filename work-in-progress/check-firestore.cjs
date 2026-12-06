@@ -12,6 +12,7 @@ async function main(){
  const guest=env.unauthenticatedContext().firestore();
  const alice=env.authenticatedContext('alice',{email_verified:true}).firestore();
  const bob=env.authenticatedContext('bob',{email_verified:true}).firestore();
+ const charlie=env.authenticatedContext('charlie',{email_verified:true}).firestore();
  const unverified=env.authenticatedContext('unverified',{email_verified:false}).firestore();
  function post(db,uid,id,values={}){let batch=writeBatch(db),topic=doc(db,'forumTopics',id);batch.set(topic,{title:'Print troubleshooting',category:'Help & troubleshooting',body:'My print has a problem',authorId:uid,authorName:'Maker',createdAt:serverTimestamp(),updatedAt:serverTimestamp(),removed:false,...values});batch.set(doc(db,'forumPosting',uid),{lastAt:serverTimestamp(),target:'forumTopics/'+id});return batch.commit()}
  await assertFails(post(unverified,'unverified','bad'));
@@ -25,8 +26,11 @@ async function main(){
  await assertFails(updateDoc(doc(bob,'forumTopics','topic1'),{title:'[Removed topic]',body:'',removed:true,updatedAt:serverTimestamp()}));
  let reply=writeBatch(bob);reply.set(doc(bob,'forumTopics','topic1','replies','reply1'),{body:'Try a lower temperature',authorId:'bob',authorName:'Helper',createdAt:serverTimestamp(),updatedAt:serverTimestamp(),removed:false});reply.set(doc(bob,'forumPosting','bob'),{lastAt:serverTimestamp(),target:'forumTopics/topic1/replies/reply1'});await assertSucceeds(reply.commit());
  await assertSucceeds(getDocs(query(collection(guest,'forumTopics','topic1','replies'),limit(30))));
- await assertFails(updateDoc(doc(alice,'forumTopics','topic1','replies','reply1'),{body:'',removed:true,updatedAt:serverTimestamp()}));
- await assertSucceeds(updateDoc(doc(bob,'forumTopics','topic1','replies','reply1'),{body:'',removed:true,updatedAt:serverTimestamp()}));
+ await assertFails(updateDoc(doc(charlie,'forumTopics','topic1','replies','reply1'),{body:'',removed:true,updatedAt:serverTimestamp()}));
+ await assertFails(updateDoc(doc(alice,'forumTopics','topic1','replies','reply1'),{body:'edited by owner',updatedAt:serverTimestamp()}));
+ await assertSucceeds(updateDoc(doc(alice,'forumTopics','topic1','replies','reply1'),{body:'',removed:true,updatedAt:serverTimestamp()}));
+ await env.withSecurityRulesDisabled(async context=>{await setDoc(doc(context.firestore(),'forumTopics','topic1','replies','reply2'),{body:'Another reply',authorId:'bob',authorName:'Helper',createdAt:new Date(),updatedAt:new Date(),removed:false})});
+ await assertSucceeds(updateDoc(doc(bob,'forumTopics','topic1','replies','reply2'),{body:'',removed:true,updatedAt:serverTimestamp()}));
  await assertFails(getDoc(doc(guest,'forumReports','report1')));
  await env.withSecurityRulesDisabled(async context=>{await setDoc(doc(context.firestore(),'forumPosting','bob'),{lastAt:new Date(0),target:'old'})});
  let report=writeBatch(bob);report.set(doc(bob,'forumReports','r2'),{topicId:'topic1',replyId:'reply1',reason:'Inappropriate content',reporterId:'bob',createdAt:serverTimestamp()});report.set(doc(bob,'forumPosting','bob'),{lastAt:serverTimestamp(),target:'forumReports/r2'});await assertSucceeds(report.commit());
