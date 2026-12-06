@@ -7,6 +7,7 @@ on:
       - '.github/workflows/update-price-finder.yml'
       - 'scripts/nightly_*.py'
       - 'config/nightly-sources.json'
+      - 'config/reference-verifications.json'
       - 'config/catalogue-expansion.json'
   schedule:
     - cron: '0 0 * * *'
