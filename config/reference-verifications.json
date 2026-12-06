@@ -44,8 +44,8 @@
     {
       "group": "platformProfiles",
       "id": "vinted",
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "sourceIds": [
         "vinted"
       ],
@@ -235,8 +235,8 @@
     {
       "group": "deliveryProfiles",
       "id": "dpd",
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "sourceIds": [
         "dpd"
       ],
@@ -250,7 +250,7 @@
           {
             "label": "UK advertised starting price — quote required",
             "price": 2.99,
-            "note": "Advertised UK starting price including VAT. Enter a quote for the actual weight, dimensions, destination, surcharges and service."
+            "note": "DPD advertises a lowest-price guarantee from £2.99 including VAT; its quote form may show a different starting price. Enter a quote for the actual weight, dimensions, destination, surcharges and service."
           }
         ]
       }
@@ -258,13 +258,14 @@
     {
       "group": "deliveryProfiles",
       "id": "dhl",
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "sourceIds": [
         "dhl"
       ],
       "sourceUrls": [
-        "https://send.dhlparcel.co.uk/parcel-services/small-parcel-delivery"
+        "https://send.dhlparcel.co.uk/parcel-services/small-parcel-delivery",
+        "https://send.dhlparcel.co.uk/resources/how-to-weigh-and-measure-a-parcel"
       ],
       "value": {
         "source": "DHL advertised starting price — quote required",
