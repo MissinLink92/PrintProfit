@@ -1,7 +1,6 @@
 {
-  "checkedAt": "2026-12-06T06:03:18.079548+00:00",
+  "checkedAt": "2026-12-06T17:06:19.655274+00:00",
   "warnings": [
-    "inpost: failed; last verified 2026-10-29",
     "royalmail-first: failed; last verified 2026-10-29",
     "royalmail-second: failed; last verified 2026-10-29",
     "parcelforce: failed; last verified never",
@@ -9,16 +8,13 @@
     "dhl: failed; last verified 2026-10-29",
     "ups: failed; last verified never",
     "fedex: failed; last verified never",
-    "depop: failed; last verified 2026-10-29",
     "vinted: review-required; last verified 2026-10-29",
     "tiktok: failed; last verified 2026-10-29",
     "facebook: failed; last verified never",
-    "inpost: verification is older than seven days",
     "royalmail-first: verification is older than seven days",
     "royalmail-second: verification is older than seven days",
     "dpd: verification is older than seven days",
     "dhl: verification is older than seven days",
-    "depop: verification is older than seven days",
     "vinted: verification is older than seven days",
     "tiktok: verification is older than seven days",
     "Amazon UK: no active listings",
@@ -99,11 +95,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 2971,
-      "verified": 2861,
+      "listed": 3008,
+      "verified": 2898,
       "categories": {
-        "printer": 1584,
-        "filament": 1003,
+        "printer": 1608,
+        "filament": 1016,
         "resin-material": 345,
         "accessory": 35,
         "equipment": 4
@@ -209,12 +205,12 @@
     },
     {
       "name": "SUNLU UK",
-      "listed": 1777,
-      "verified": 395,
+      "listed": 1805,
+      "verified": 423,
       "categories": {
-        "filament": 1539,
+        "filament": 1554,
         "resin-material": 162,
-        "accessory": 65,
+        "accessory": 78,
         "equipment": 11
       }
     },
@@ -246,7 +242,22 @@
       }
     }
   ],
-  "manualVerifications": [],
+  "manualVerifications": [
+    {
+      "source": "inpost",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
+      "automaticStatus": "failed",
+      "automaticError": "Cannot read robots.txt: HTTP 403"
+    },
+    {
+      "source": "depop",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
+      "automaticStatus": "failed",
+      "automaticError": "HTTP Error 403: Forbidden"
+    }
+  ],
   "exchangeRates": {
     "date": "2026-12-04",
     "status": "verified",

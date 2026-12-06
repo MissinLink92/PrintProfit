@@ -1,9 +1,8 @@
 # PrintProfit data health
 
-2026-12-06T06:03:18.079548+00:00
+2026-12-06T17:06:19.655274+00:00
 
 ## Attention needed
-- inpost: failed; last verified 2026-10-29
 - royalmail-first: failed; last verified 2026-10-29
 - royalmail-second: failed; last verified 2026-10-29
 - parcelforce: failed; last verified never
@@ -11,16 +10,13 @@
 - dhl: failed; last verified 2026-10-29
 - ups: failed; last verified never
 - fedex: failed; last verified never
-- depop: failed; last verified 2026-10-29
 - vinted: review-required; last verified 2026-10-29
 - tiktok: failed; last verified 2026-10-29
 - facebook: failed; last verified never
-- inpost: verification is older than seven days
 - royalmail-first: verification is older than seven days
 - royalmail-second: verification is older than seven days
 - dpd: verification is older than seven days
 - dhl: verification is older than seven days
-- depop: verification is older than seven days
 - vinted: verification is older than seven days
 - tiktok: verification is older than seven days
 - Amazon UK: no active listings
@@ -42,7 +38,7 @@
 | 3DGBIRE | 630 | 627 |
 | Bambu Lab UK | 234 | 234 |
 | Creality UK | 12 | 5 |
-| ELEGOO UK | 2971 | 2861 |
+| ELEGOO UK | 3008 | 2898 |
 | Amazon UK | 0 | 0 |
 | Prusa Research | 0 | 0 |
 | Subliblanks | 6 | 6 |
@@ -55,7 +51,7 @@
 | Flashforge UK | 27 | 21 |
 | Sovol UK | 20 | 20 |
 | Snapmaker UK | 1 | 0 |
-| SUNLU UK | 1777 | 395 |
+| SUNLU UK | 1805 | 423 |
 | Polymaker UK | 0 | 0 |
 | eSUN UK | 0 | 0 |
 | 3DQF UK | 0 | 0 |
