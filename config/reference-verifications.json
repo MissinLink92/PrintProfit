@@ -44,8 +44,8 @@
     {
       "group": "platformProfiles",
       "id": "vinted",
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "sourceIds": [
         "vinted"
       ],
@@ -127,17 +127,18 @@
     {
       "group": "deliveryProfiles",
       "id": "royalmail",
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "sourceIds": [
         "royalmail-first",
         "royalmail-second"
       ],
       "sourceUrls": [
-        "https://www.royalmail.com/sites/royalmail.com/files/2026-09/online-price-guide-october-2026-v1-ta.pdf"
+        "https://www.royalmail.com/sending/uk/1st-class",
+        "https://www.royalmail.com/sending/uk/2nd-class"
       ],
       "value": {
-        "source": "Royal Mail online UK price guide effective 5 October 2026 — manually checked 2026-10-29",
+        "source": "Royal Mail online UK price guide effective 5 October 2026 — manually checked 2026-12-06",
         "rates": [
           {
             "label": "1st Class — Letter up to 100g",
@@ -235,8 +236,8 @@
     {
       "group": "deliveryProfiles",
       "id": "dpd",
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "sourceIds": [
         "dpd"
       ],
@@ -250,7 +251,7 @@
           {
             "label": "UK advertised starting price — quote required",
             "price": 2.99,
-            "note": "Advertised UK starting price including VAT. Enter a quote for the actual weight, dimensions, destination, surcharges and service."
+            "note": "DPD advertises a lowest-price guarantee from £2.99 including VAT; its quote form may show a different starting price. Enter a quote for the actual weight, dimensions, destination, surcharges and service."
           }
         ]
       }
@@ -258,13 +259,14 @@
     {
       "group": "deliveryProfiles",
       "id": "dhl",
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "sourceIds": [
         "dhl"
       ],
       "sourceUrls": [
-        "https://send.dhlparcel.co.uk/parcel-services/small-parcel-delivery"
+        "https://send.dhlparcel.co.uk/parcel-services/small-parcel-delivery",
+        "https://send.dhlparcel.co.uk/resources/how-to-weigh-and-measure-a-parcel"
       ],
       "value": {
         "source": "DHL advertised starting price — quote required",
