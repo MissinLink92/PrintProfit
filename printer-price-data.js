@@ -1760,5 +1760,11 @@ window.PRINTPROFIT_PRINTER_PRICES={
   "Saturn 4 Ultra 16K Christmas Bundle — #Blue / #Black / #Maroon": 444.96,
   "Centauri Carbon 2 All-in-One Bundle — Beige / Carbon Fiber Red": 397.92,
   "Saturn 4 Ultra 16K Christmas Bundle — #Blue / #Clear Red / #Grey": 444.96,
-  "Centauri Carbon 2 All-in-One Bundle — Beige / Carbon Fiber Blue": 397.92
+  "Centauri Carbon 2 All-in-One Bundle — Beige / Carbon Fiber Blue": 397.92,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Blue / #Clear Red / #Black": 444.96,
+  "Centauri Carbon 2 All-in-One Bundle — Beige / Carbon Fiber Green": 397.92,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Blue / #Clear Red / #Translucent": 444.96,
+  "Centauri Carbon 2 All-in-One Bundle — Beige / Carbon Fiber Purple": 397.92,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Blue / #Clear Red / #Maroon": 444.96,
+  "Centauri Carbon 2 All-in-One Bundle — Beige / Carbon Fiber Brown": 397.92
 };
