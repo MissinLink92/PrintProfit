@@ -59,9 +59,9 @@
       "platform": 0,
       "pay": 0,
       "fixed": 0,
-      "note": "Standard Vinted UK selling has zero selling fees. Buyer charges and optional paid promotions excluded; check product eligibility and business seller rules. Manually checked 2026-10-29; review by 2026-11-05.",
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "note": "Standard Vinted UK selling has zero selling fees. Buyer charges and optional paid promotions excluded; check product eligibility and business seller rules. Manually checked 2026-12-06; review by 2026-12-13.",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "verificationMethod": "manual",
       "sourceUrls": [
         "https://www.vinted.co.uk/how_it_works"
@@ -125,7 +125,7 @@
   },
   "deliveryProfiles": {
     "royalmail": {
-      "source": "Royal Mail online UK price guide effective 5 October 2026 — manually checked 2026-10-29",
+      "source": "Royal Mail online UK price guide effective 5 October 2026 — manually checked 2026-12-06",
       "rates": [
         {
           "label": "1st Class — Letter up to 100g",
@@ -218,11 +218,12 @@
           "note": "Online price; VAT exempt. Maximum: letter 24×16.5×0.5cm; large letter 35.3×25×2.5cm; small parcel 45×35×16cm; medium parcel 61×46×46cm. Compensation conditions apply."
         }
       ],
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "verificationMethod": "manual",
       "sourceUrls": [
-        "https://www.royalmail.com/sites/royalmail.com/files/2026-09/online-price-guide-october-2026-v1-ta.pdf"
+        "https://www.royalmail.com/sending/uk/1st-class",
+        "https://www.royalmail.com/sending/uk/2nd-class"
       ]
     },
     "evri": {
@@ -477,12 +478,12 @@
         {
           "label": "UK advertised starting price — quote required",
           "price": 2.99,
-          "note": "Advertised UK starting price including VAT. Enter a quote for the actual weight, dimensions, destination, surcharges and service."
+          "note": "DPD advertises a lowest-price guarantee from £2.99 including VAT; its quote form may show a different starting price. Enter a quote for the actual weight, dimensions, destination, surcharges and service."
         }
       ],
       "quoteRequired": true,
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "verificationMethod": "manual",
       "sourceUrls": [
         "https://send.dpd.co.uk/products-and-services/"
@@ -498,11 +499,12 @@
         }
       ],
       "quoteRequired": true,
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "verificationMethod": "manual",
       "sourceUrls": [
-        "https://send.dhlparcel.co.uk/parcel-services/small-parcel-delivery"
+        "https://send.dhlparcel.co.uk/parcel-services/small-parcel-delivery",
+        "https://send.dhlparcel.co.uk/resources/how-to-weigh-and-measure-a-parcel"
       ]
     },
     "parcelforce": {
@@ -1028,27 +1030,29 @@
     "royalmail-first": {
       "url": "https://www.royalmail.com/sending/uk/1st-class",
       "lastAttempt": "2026-12-06",
-      "status": "failed",
+      "status": "manual-verified",
       "error": "Cannot read robots.txt: HTTP 403",
       "automaticStatus": "failed",
-      "lastVerified": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "lastVerified": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "verificationMethod": "manual",
       "sourceUrls": [
-        "https://www.royalmail.com/sites/royalmail.com/files/2026-09/online-price-guide-october-2026-v1-ta.pdf"
+        "https://www.royalmail.com/sending/uk/1st-class",
+        "https://www.royalmail.com/sending/uk/2nd-class"
       ]
     },
     "royalmail-second": {
       "url": "https://www.royalmail.com/sending/uk/2nd-class",
       "lastAttempt": "2026-12-06",
-      "status": "failed",
+      "status": "manual-verified",
       "error": "Cannot read robots.txt: HTTP 403",
       "automaticStatus": "failed",
-      "lastVerified": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "lastVerified": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "verificationMethod": "manual",
       "sourceUrls": [
-        "https://www.royalmail.com/sites/royalmail.com/files/2026-09/online-price-guide-october-2026-v1-ta.pdf"
+        "https://www.royalmail.com/sending/uk/1st-class",
+        "https://www.royalmail.com/sending/uk/2nd-class"
       ]
     },
     "parcelforce": {
@@ -1060,11 +1064,11 @@
     "dpd": {
       "url": "https://send.dpd.co.uk/",
       "lastAttempt": "2026-12-06",
-      "status": "failed",
+      "status": "manual-verified",
       "error": "Source did not provide readable pricing guidance",
       "automaticStatus": "failed",
-      "lastVerified": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "lastVerified": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "verificationMethod": "manual",
       "sourceUrls": [
         "https://send.dpd.co.uk/products-and-services/"
@@ -1073,14 +1077,15 @@
     "dhl": {
       "url": "https://send.dhlparcel.co.uk/parcel-delivery",
       "lastAttempt": "2026-12-06",
-      "status": "failed",
+      "status": "manual-verified",
       "error": "Source did not provide readable pricing guidance",
       "automaticStatus": "failed",
-      "lastVerified": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "lastVerified": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "verificationMethod": "manual",
       "sourceUrls": [
-        "https://send.dhlparcel.co.uk/parcel-services/small-parcel-delivery"
+        "https://send.dhlparcel.co.uk/parcel-services/small-parcel-delivery",
+        "https://send.dhlparcel.co.uk/resources/how-to-weigh-and-measure-a-parcel"
       ]
     },
     "ups": {
@@ -1144,14 +1149,14 @@
       "url": "https://www.ebay.co.uk/help/selling/fees-credits-invoices/store-selling-fees?id=4809",
       "lastAttempt": "2026-12-06",
       "status": "verified",
-      "contentHash": "766dab9d0565a0bd20a37693ff483618c98726d7c842c215a3a80c54c91977ae",
+      "contentHash": "ca5402516c0340506a19e90152f7924889b8fb96e8c3ab924791ebde59cd2f4e",
       "lastVerified": "2026-12-06"
     },
     "amazon": {
       "url": "https://sell.amazon.co.uk/programmes/handmade",
       "lastAttempt": "2026-12-06",
       "status": "verified",
-      "contentHash": "2ebf9ccefcd8b69ba1d9e7c5501cabbe47d512259c4edd6c7ececb149833717a",
+      "contentHash": "8d33a7af2e6b294e4c849fb9e08dbd0c6e973672ec76ed058b66138ab1b85df1",
       "lastVerified": "2026-12-06"
     },
     "depop": {
@@ -1170,12 +1175,12 @@
     "vinted": {
       "url": "https://www.vinted.co.uk/pricelist",
       "lastAttempt": "2026-12-06",
-      "status": "review-required",
+      "status": "manual-verified",
       "contentHash": "c633f181f1ed31f190025910f2593800b096e9b0c035f7b7b26bea94a8694987",
       "error": "Zero seller fee guidance changed; keep the previous value for review",
       "automaticStatus": "review-required",
-      "lastVerified": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "lastVerified": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "verificationMethod": "manual",
       "sourceUrls": [
         "https://www.vinted.co.uk/how_it_works"
@@ -1184,9 +1189,9 @@
     "tiktok": {
       "url": "https://seller-uk.tiktok.com/university/essay?knowledge_id=10010004&lang=en-GB",
       "lastAttempt": "2026-12-06",
-      "status": "failed",
-      "contentHash": "0b0673ce1ea71acc03ee754b8186a9e8e9ce13247ce9c5c69e891eec973f6bff",
-      "error": "Source did not provide readable pricing guidance",
+      "status": "review-required",
+      "contentHash": "9393c17f7900896466dd8ee4b74ce3292445d5daed04f3ce38f64ed9be99a989",
+      "error": "Expected one unambiguous rate; found 0",
       "automaticStatus": "review-required",
       "lastVerified": "2026-10-29",
       "reviewAfter": "2026-11-05",
@@ -1230,7 +1235,7 @@
       "lastVerified": "2026-12-06"
     }
   },
-  "lastAttempt": "2026-12-06T16:44:00+00:00",
+  "lastAttempt": "2026-12-06T17:07:33+00:00",
   "exchangeRates": {
     "base": "GBP",
     "date": "2026-12-04",
@@ -1257,7 +1262,7 @@
       "ZAR": 22.64515124
     },
     "note": "ECB reference rates, not a bank or payment-provider quote.",
-    "lastAttempt": "2026-12-06T16:44:00+00:00",
+    "lastAttempt": "2026-12-06T17:07:33+00:00",
     "status": "verified"
   }
 }

@@ -86620,455 +86620,786 @@
       "variantId": 68368850846015,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/f076ded8cee495c42891bd46fa10bb8b.jpg?v=1796539409",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Mint Green"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Mint Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-c43dea1d9cccf6694b05": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371219737,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Black / Brown / Wood"
+      "expectedVariantTitle": "Black / Brown / Wood",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-8d60b09611406398e95d": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430282559,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/804ae600243b9bc071c3d0560f0f7e2c.jpg?v=1796539409",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Cherry Red"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Cherry Red",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-9eb8a67136ee1ddc802c": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68368851304767,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Olive_Green_d8d0cd54-b73d-44ca-85df-04ef1841ebd4.jpg?v=1793095527",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Olive Green"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Olive Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-c41851d9b41a7a799c46": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430315327,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/710c40d7e84e48165ace3ab59a04d7ce.jpg?v=1796539409",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Lemon Yellow"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Lemon Yellow",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-f0126e7a05d290c34e3c": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68368851599679,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_PLUS_Sakura_Pink.jpg?v=1778231371",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Sakura Pink"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Sakura Pink",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-8f1bb0418d0749d6e91f": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430348095,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/f076ded8cee495c42891bd46fa10bb8b.jpg?v=1796539409",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Mint Green"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Mint Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-33c26e23884229f9eebe": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68368852287807,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/sunny_orange_dfa25703-ecea-43d6-b996-c98b1bacd96c.jpg?v=1791445300",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Sunny Orange"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Sunny Orange",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-da057e372ea53d657bd8": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430380863,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Olive_Green_d8d0cd54-b73d-44ca-85df-04ef1841ebd4.jpg?v=1793095527",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Olive Green"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Olive Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-2c956f1bfdfd374eace9": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68368896459071,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Ceramic_White.jpg?v=1778232706",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Ceramic White"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Ceramic White",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-7fd71397a3b8a780ea7e": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430413631,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_PLUS_Sakura_Pink.jpg?v=1778231371",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Sakura Pink"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Sakura Pink",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-886bc15a5b21585f1b96": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68368957210943,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/green_6a29c035-fbf1-4f99-9a76-b29f2805614f.jpg?v=1791445300",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Green"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-1207e427f4406d5c4944": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430446399,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/sunny_orange_dfa25703-ecea-43d6-b996-c98b1bacd96c.jpg?v=1791445300",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Sunny Orange"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Sunny Orange",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-0c73057a99c1c6fe4312": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68369026056511,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/f649e05f1f497724d4dac24c7c5f634b.jpg?v=1796539409",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Midnight"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Midnight",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-f9b62bb053b301e51c48": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430479167,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Ceramic_White.jpg?v=1778232706",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Ceramic White"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Ceramic White",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-c199f6a18d81a48c2011": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68369049256255,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/chestnut.jpg?v=1796539409",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Roasted Chestnut"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Roasted Chestnut",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-f48768d4f5bf20cd18f0": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841856467225,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #White / #Translucent"
+      "expectedVariantTitle": "#Grey / #White / #Translucent",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-457515cf2335f8007f4d": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430511935,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/green_6a29c035-fbf1-4f99-9a76-b29f2805614f.jpg?v=1791445300",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Green"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-d81f5761b66c6d2f1f36": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962913049,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Purple / Carbon Fiber Green"
+      "expectedVariantTitle": "Purple / Carbon Fiber Green",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-7bc2bafb67198e092d09": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68369093886271,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/2babe3524957614eae002f965241b3ff_7cb47a74-281c-4757-a15e-44c04473acff.jpg?v=1796539409",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Cyan"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Cyan",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-6e8a35fe512eea862723": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430544703,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/f649e05f1f497724d4dac24c7c5f634b.jpg?v=1796539409",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Midnight Black"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Midnight Black",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-55aebdd7195b6ad11339": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68369146183999,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/8a55265b666393aae77881f14f4c2b16.jpg?v=1796539408",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Lavender Purple"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Lavender Purple",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-0c58a100b7c6337c7002": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430577471,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/chestnut.jpg?v=1796539409",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Roasted Chestnut"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Roasted Chestnut",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-a0de3ff1036355e794df": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68369228759359,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/2c1d99aa5bcc85d5d149b9bfb5f4f2df.jpg?v=1796539409",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Magenta"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Magenta",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-b80c8a6498d787fb21e6": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430610239,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/2babe3524957614eae002f965241b3ff_7cb47a74-281c-4757-a15e-44c04473acff.jpg?v=1796539409",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Cyan"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Cyan",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-771f593f8e4cc5159443": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68369283121471,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/edecf2425959668f85740753e7035494.jpg?v=1796539409",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Beige"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Beige",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-a60275330ad09220f72a": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430643007,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/8a55265b666393aae77881f14f4c2b16.jpg?v=1796539408",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Lavender Purple(Purple)"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Lavender Purple(Purple)",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-176c3d50f79fec2579c8": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool",
       "variantId": 68369331388735,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/df83fa379182a6042bcb53bc41b4e8c7_607514b3-1509-4795-9d46-a43c0e13e18c.jpg?v=1796539409",
       "expectedProductTitle": "SUNLU Refill Filament 1KG, Refill Freely, No Spool Waste, Compatible with 2026 SUNLU Third-Generation Reusable Spool & Bambu Lab Reusable Spool",
-      "expectedVariantTitle": "Refill Filament 1KG / PETG / Sky Blue"
+      "expectedVariantTitle": "Refill Filament 1KG / PETG / Sky Blue",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-pla-pla-2-0-refill-filament-compatible-with-sunlu-third-generation-reusable-spool-bambu-lab-reusable-spool"
     },
     "candidate-66c20dc5bf74347de0d2": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430675775,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/2c1d99aa5bcc85d5d149b9bfb5f4f2df.jpg?v=1796539409",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Magenta"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Magenta",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-a0db09a5e266192883e7": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430708543,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/edecf2425959668f85740753e7035494.jpg?v=1796539409",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Beige(Skin)"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Beige(Skin)",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-6a65247e6f61cd10732d": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg",
       "variantId": 68369430741311,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/df83fa379182a6042bcb53bc41b4e8c7_607514b3-1509-4795-9d46-a43c0e13e18c.jpg?v=1796539409",
       "expectedProductTitle": "PETG 3D Printer Filament 1KG",
-      "expectedVariantTitle": "PETG / PETG Refill 1KG / Sky Blue"
+      "expectedVariantTitle": "PETG / PETG Refill 1KG / Sky Blue",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-bundle-sale-petg-3d-printer-filament-1-75mm-1kg"
     },
     "candidate-10c70d464bf601a1b0f2": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371285273,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Purple / Black"
+      "expectedVariantTitle": "Neon Green / Purple / Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-ebb77f5c2f45e310aa5c": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841856598297,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #White / #Maroon"
+      "expectedVariantTitle": "#Grey / #White / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-e3898b026c2cdaca7c55": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962945817,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Purple / Carbon Fiber Purple"
+      "expectedVariantTitle": "Purple / Carbon Fiber Purple",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-2563bebdb9ec2e536ead": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371318041,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Purple / White"
+      "expectedVariantTitle": "Neon Green / Purple / White",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-c75da1fb4a7a1fd0f7c3": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841856991513,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Clear Blue / #Grey"
+      "expectedVariantTitle": "#Grey / #Clear Blue / #Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-cfd8d86a0af93f95c012": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962978585,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Purple / Carbon Fiber Brown"
+      "expectedVariantTitle": "Purple / Carbon Fiber Brown",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-d92db79fe47fd52ccf52": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371350809,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Purple / Grey"
+      "expectedVariantTitle": "Neon Green / Purple / Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-813dbabb25e01e7097a0": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841857024281,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Clear Blue / #Black"
+      "expectedVariantTitle": "#Grey / #Clear Blue / #Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-1838924060ed71f4c66f": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52480478806297,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Translucent / Carbon Fiber Black"
+      "expectedVariantTitle": "Translucent / Carbon Fiber Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-7ac6d05695e7a8bbd742": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371383577,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Purple / Blue"
+      "expectedVariantTitle": "Neon Green / Purple / Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-36c6db5b37b3c3040e04": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841857057049,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Clear Blue / #Translucent"
+      "expectedVariantTitle": "#Grey / #Clear Blue / #Translucent",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-f2a7c959f30cb3ca64e5": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579963011353,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Translucent / Carbon Fiber Grey"
+      "expectedVariantTitle": "Translucent / Carbon Fiber Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-4c4790bb5444eda2d2e3": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371416345,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Purple / Red"
+      "expectedVariantTitle": "Neon Green / Purple / Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-6233b2740f89dcec4b7a": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841857188121,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Clear Blue / #Maroon"
+      "expectedVariantTitle": "#Grey / #Clear Blue / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-e0c6127959814b5a5ed1": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579963044121,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Translucent / Carbon Fiber Red"
+      "expectedVariantTitle": "Translucent / Carbon Fiber Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-7617d9658acd8c29bef3": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371449113,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Purple / Space Grey"
+      "expectedVariantTitle": "Neon Green / Purple / Space Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-d0dc62eeb4a9795aa630": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841857581337,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Smoky Black / #Grey"
+      "expectedVariantTitle": "#Grey / #Smoky Black / #Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-2ac2b40c496dd0fcdcae": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579963076889,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Translucent / Carbon Fiber Blue"
+      "expectedVariantTitle": "Translucent / Carbon Fiber Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-af1fee56980ad9f3fd3f": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371481881,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Purple / Wood"
+      "expectedVariantTitle": "Neon Green / Purple / Wood",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-f58e924727199090fe89": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841857614105,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Smoky Black / #Black"
+      "expectedVariantTitle": "#Grey / #Smoky Black / #Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-f15ffca35c2f900bbc1a": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579963109657,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Translucent / Carbon Fiber Green"
+      "expectedVariantTitle": "Translucent / Carbon Fiber Green",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-e680ff34d81ef97097c1": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371547417,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Translucent / Black"
+      "expectedVariantTitle": "Neon Green / Translucent / Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-7502119066c83f37c399": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841857646873,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Smoky Black / #Translucent"
+      "expectedVariantTitle": "#Grey / #Smoky Black / #Translucent",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-2be1bd263622793dc27b": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579963142425,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Translucent / Carbon Fiber Purple"
+      "expectedVariantTitle": "Translucent / Carbon Fiber Purple",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-4d75749524992ea741bf": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371580185,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Translucent / White"
+      "expectedVariantTitle": "Neon Green / Translucent / White",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-63b0433abd492842760f": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841857777945,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Grey / #Smoky Black / #Maroon"
+      "expectedVariantTitle": "#Grey / #Smoky Black / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-8b2762dee3e6770a41f0": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579963175193,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Translucent / Carbon Fiber Brown"
+      "expectedVariantTitle": "Translucent / Carbon Fiber Brown",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-a75a8c0ea476dbece4da": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371612953,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Translucent / Grey"
+      "expectedVariantTitle": "Neon Green / Translucent / Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-15ef7e96dbbc2bf3e6c1": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841857876249,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Black / #Grey / #Grey"
+      "expectedVariantTitle": "#Black / #Grey / #Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-7480f8a3078f7a71c3f8": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52480478478617,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Grey / Carbon Fiber Black"
+      "expectedVariantTitle": "Grey / Carbon Fiber Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-0f9a96b31b7db8fd214e": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371645721,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Translucent / Blue"
+      "expectedVariantTitle": "Neon Green / Translucent / Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-a9679e4cc85dc4efbe7b": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841857909017,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Black / #Grey / #Black"
+      "expectedVariantTitle": "#Black / #Grey / #Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-df9b486445089a3665b5": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52480478839065,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Sky Blue / Carbon Fiber Black"
+      "expectedVariantTitle": "Sky Blue / Carbon Fiber Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-a5f7797ec5481c0ace17": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371678489,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Neon Green / Translucent / Red"
+      "expectedVariantTitle": "Neon Green / Translucent / Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
+    },
+    "candidate-bc3f118eb1b79a1bf996": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842371711257,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Translucent / Space Grey"
+    },
+    "candidate-c2ef5382518aa06dc4d9": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841857941785,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Grey / #Translucent"
+    },
+    "candidate-938da14a1b4427457602": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579963207961,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Sky Blue / Carbon Fiber Grey"
+    },
+    "candidate-98c783e4a2b1f21c7b7d": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842371744025,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Translucent / Wood"
+    },
+    "candidate-81bf6c18d4b545688338": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841858072857,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Grey / #Maroon"
+    },
+    "candidate-c04ed93a13f6b59c88ff": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579963240729,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Sky Blue / Carbon Fiber Red"
+    },
+    "candidate-b4eb86b7c889023dd279": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842371809561,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Sky Blue / Black"
+    },
+    "candidate-5782350bfd01f517796c": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841858760985,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #White / #Grey"
+    },
+    "candidate-1c1f626b52399c5d6d07": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579963273497,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Sky Blue / Carbon Fiber Blue"
+    },
+    "candidate-a4518fcd2242e615a9a0": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842371842329,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Sky Blue / White"
+    },
+    "candidate-a6fd30798996d5bce568": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841858793753,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #White / #Black"
+    },
+    "candidate-ce1ff9a00b66dc7921fa": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579963306265,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Sky Blue / Carbon Fiber Green"
+    },
+    "candidate-20b497f6b49c2f72b6c1": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842371875097,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Sky Blue / Grey"
+    },
+    "candidate-b446e964601cd69f25a4": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841858826521,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #White / #Translucent"
+    },
+    "candidate-ab4f66e14f0ab9f28466": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579963339033,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Sky Blue / Carbon Fiber Purple"
+    },
+    "candidate-fbfeb46f23e778b0c8f5": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842371907865,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Sky Blue / Blue"
+    },
+    "candidate-a7cad032052f175859ed": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841858957593,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #White / #Maroon"
+    },
+    "candidate-67c5070042ebc58e6a29": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579963371801,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Sky Blue / Carbon Fiber Brown"
+    },
+    "candidate-10e413507d72579e4bbe": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842371940633,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Sky Blue / Red"
+    },
+    "candidate-8b9765d8f79090d180ea": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841859350809,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Clear Blue / #Grey"
+    },
+    "candidate-71c56ecefee6665b4ca1": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52480478871833,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Sea Green / Carbon Fiber Black"
+    },
+    "candidate-a3e9542e33cf764a592a": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842371973401,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Sky Blue / Space Grey"
+    },
+    "candidate-b821186cdbeef22427eb": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841859383577,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Clear Blue / #Black"
+    },
+    "candidate-23471692ba1272b1a9b8": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579963404569,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Sea Green / Carbon Fiber Grey"
+    },
+    "candidate-1cd431c7ef01123cdd92": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842372006169,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Sky Blue / Wood"
+    },
+    "candidate-a739808a6e119fced733": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841859416345,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Clear Blue / #Translucent"
+    },
+    "candidate-35bec1de56a91f82f934": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579963437337,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Sea Green / Carbon Fiber Red"
+    },
+    "candidate-2e3d3e986f67411e47f9": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842372071705,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Sea Green / Black"
+    },
+    "candidate-ff8d837f745480989e4b": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841859547417,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Clear Blue / #Maroon"
+    },
+    "candidate-6ea537d388667c947e5d": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579963470105,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Sea Green / Carbon Fiber Blue"
+    },
+    "candidate-7c24f225be202e19f4df": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842372104473,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Sea Green / White"
+    },
+    "candidate-10fd87f946acf1061ad5": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841859940633,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Smoky Black / #Grey"
+    },
+    "candidate-a9ea0cb268a305362471": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579963502873,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Sea Green / Carbon Fiber Green"
+    },
+    "candidate-30b2ca7312db5b16a6ea": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842372137241,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Sea Green / Grey"
+    },
+    "candidate-73c069dad61e43d97ebb": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841859973401,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Smoky Black / #Black"
+    },
+    "candidate-de6439f9342fe0b6f0be": {
+      "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
+      "variantId": 52579961045273,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
+      "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
+      "expectedVariantTitle": "Grey / Carbon Fiber Grey"
+    },
+    "candidate-716facfbb81c30e25310": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842372170009,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Neon Green / Sea Green / Blue"
+    },
+    "candidate-5caeb7f39f0224b3b680": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841860006169,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Black / #Smoky Black / #Translucent"
     }
   },
   "approvedProductDetails": {},

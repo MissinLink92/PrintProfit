@@ -1,23 +1,13 @@
 # PrintProfit data health
 
-2026-12-06T17:06:19.655274+00:00
+2026-12-06T17:29:09.708719+00:00
 
 ## Attention needed
-- royalmail-first: failed; last verified 2026-10-29
-- royalmail-second: failed; last verified 2026-10-29
 - parcelforce: failed; last verified never
-- dpd: failed; last verified 2026-10-29
-- dhl: failed; last verified 2026-10-29
 - ups: failed; last verified never
 - fedex: failed; last verified never
-- vinted: review-required; last verified 2026-10-29
-- tiktok: failed; last verified 2026-10-29
+- tiktok: review-required; last verified 2026-10-29
 - facebook: failed; last verified never
-- royalmail-first: verification is older than seven days
-- royalmail-second: verification is older than seven days
-- dpd: verification is older than seven days
-- dhl: verification is older than seven days
-- vinted: verification is older than seven days
 - tiktok: verification is older than seven days
 - Amazon UK: no active listings
 - Prusa Research: no active listings
@@ -38,7 +28,7 @@
 | 3DGBIRE | 630 | 627 |
 | Bambu Lab UK | 234 | 234 |
 | Creality UK | 12 | 5 |
-| ELEGOO UK | 3008 | 2898 |
+| ELEGOO UK | 3046 | 2936 |
 | Amazon UK | 0 | 0 |
 | Prusa Research | 0 | 0 |
 | Subliblanks | 6 | 6 |

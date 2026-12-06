@@ -1,21 +1,11 @@
 {
-  "checkedAt": "2026-12-06T17:06:19.655274+00:00",
+  "checkedAt": "2026-12-06T17:29:09.708719+00:00",
   "warnings": [
-    "royalmail-first: failed; last verified 2026-10-29",
-    "royalmail-second: failed; last verified 2026-10-29",
     "parcelforce: failed; last verified never",
-    "dpd: failed; last verified 2026-10-29",
-    "dhl: failed; last verified 2026-10-29",
     "ups: failed; last verified never",
     "fedex: failed; last verified never",
-    "vinted: review-required; last verified 2026-10-29",
-    "tiktok: failed; last verified 2026-10-29",
+    "tiktok: review-required; last verified 2026-10-29",
     "facebook: failed; last verified never",
-    "royalmail-first: verification is older than seven days",
-    "royalmail-second: verification is older than seven days",
-    "dpd: verification is older than seven days",
-    "dhl: verification is older than seven days",
-    "vinted: verification is older than seven days",
     "tiktok: verification is older than seven days",
     "Amazon UK: no active listings",
     "Prusa Research: no active listings",
@@ -95,11 +85,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 3008,
-      "verified": 2898,
+      "listed": 3046,
+      "verified": 2936,
       "categories": {
-        "printer": 1608,
-        "filament": 1016,
+        "printer": 1633,
+        "filament": 1029,
         "resin-material": 345,
         "accessory": 35,
         "equipment": 4
@@ -251,11 +241,46 @@
       "automaticError": "Cannot read robots.txt: HTTP 403"
     },
     {
+      "source": "royalmail-first",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
+      "automaticStatus": "failed",
+      "automaticError": "Cannot read robots.txt: HTTP 403"
+    },
+    {
+      "source": "royalmail-second",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
+      "automaticStatus": "failed",
+      "automaticError": "Cannot read robots.txt: HTTP 403"
+    },
+    {
+      "source": "dpd",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
+      "automaticStatus": "failed",
+      "automaticError": "Source did not provide readable pricing guidance"
+    },
+    {
+      "source": "dhl",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
+      "automaticStatus": "failed",
+      "automaticError": "Source did not provide readable pricing guidance"
+    },
+    {
       "source": "depop",
       "checkedAt": "2026-12-06",
       "reviewAfter": "2026-12-13",
       "automaticStatus": "failed",
       "automaticError": "HTTP Error 403: Forbidden"
+    },
+    {
+      "source": "vinted",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
+      "automaticStatus": "review-required",
+      "automaticError": "Zero seller fee guidance changed; keep the previous value for review"
     }
   ],
   "exchangeRates": {
