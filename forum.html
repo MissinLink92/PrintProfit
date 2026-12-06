@@ -9,4 +9,4 @@ window.__forumAuthReady=false;window.__forumDataReady=false;
 window.__forumConnectionOK=function(){if(window.__forumAuthReady&&window.__forumDataReady)document.getElementById('retryConnection').hidden=true};
 document.getElementById('retryConnection').addEventListener('click',()=>location.reload());
 setTimeout(()=>{const retry=document.getElementById('retryConnection');if(!window.__forumAuthReady){document.getElementById('account').textContent='Account check is taking longer than expected.';retry.hidden=false}if(!window.__forumDataReady){document.getElementById('status').textContent='Discussions are taking longer than expected. Check your connection and try again.';retry.hidden=false}},12000);
-</script><script src="./config/firebase-config.js?v=4"></script><script type="module" src="./forum.js?v=20261201-modremove1"></script></body></html>
+</script><script src="./config/firebase-config.js?v=4"></script><script type="module" src="./forum.js?v=20261202-hostmod1"></script></body></html>

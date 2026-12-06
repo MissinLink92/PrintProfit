@@ -27,6 +27,12 @@ async function main(){
  await assertSucceeds(getDocs(query(collection(guest,'forumTopics','topic1','replies'),limit(30))));
  await assertFails(updateDoc(doc(alice,'forumTopics','topic1','replies','reply1'),{body:'',removed:true,updatedAt:serverTimestamp()}));
  await assertSucceeds(updateDoc(doc(bob,'forumTopics','topic1','replies','reply1'),{body:'',removed:true,updatedAt:serverTimestamp()}));
+ await env.withSecurityRulesDisabled(async context=>{const db=context.firestore();await setDoc(doc(db,'forumTopics','topic1','replies','host-test'),{body:'reply',authorId:'bob',removed:false});await setDoc(doc(db,'forumTopics','other-topic'),{authorId:'bob',removed:false});await setDoc(doc(db,'forumTopics','other-topic','replies','other-reply'),{body:'reply',authorId:'bob',removed:false})});
+ await assertFails(deleteDoc(doc(bob,'forumTopics','topic1','replies','host-test')));
+ await assertFails(deleteDoc(doc(unverified,'forumTopics','topic1','replies','host-test')));
+ await assertFails(deleteDoc(doc(alice,'forumTopics','other-topic','replies','other-reply')));
+ await assertFails(deleteDoc(doc(alice,'forumTopics','topic1')));
+ await assertSucceeds(deleteDoc(doc(alice,'forumTopics','topic1','replies','host-test')));
  await assertFails(getDoc(doc(guest,'forumReports','report1')));
  await env.withSecurityRulesDisabled(async context=>{await setDoc(doc(context.firestore(),'forumPosting','bob'),{lastAt:new Date(0),target:'old'})});
  let report=writeBatch(bob);report.set(doc(bob,'forumReports','r2'),{topicId:'topic1',replyId:'reply1',reason:'Inappropriate content',reporterId:'bob',createdAt:serverTimestamp()});report.set(doc(bob,'forumPosting','bob'),{lastAt:serverTimestamp(),target:'forumReports/r2'});await assertSucceeds(report.commit());
@@ -41,7 +47,7 @@ async function main(){
  await assertFails(getDoc(doc(guest,'users','alice','projects','one')));
  await env.withSecurityRulesDisabled(async context=>{await setDoc(doc(context.firestore(),'forumTopics','delete-test'),{title:'Test',body:'Test discussion',removed:false,authorId:'bob'});await setDoc(doc(context.firestore(),'forumTopics','delete-test','replies','r1'),{body:'reply',authorId:'bob',removed:false})});
  await assertFails(deleteDoc(doc(bob,'forumTopics','delete-test')));
- await assertFails(deleteDoc(doc(bob,'forumTopics','delete-test','replies','r1')));
+ await assertFails(deleteDoc(doc(unverified,'forumTopics','delete-test','replies','r1')));
  await assertSucceeds(deleteDoc(doc(alice,'forumTopics','delete-test','replies','r1')));
  await assertSucceeds(deleteDoc(doc(alice,'forumTopics','delete-test')));
  await assertFails(getDocs(query(collection(guest,'forumTopics','delete-test','replies'),limit(30))));
