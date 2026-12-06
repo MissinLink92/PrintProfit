@@ -127,17 +127,18 @@
     {
       "group": "deliveryProfiles",
       "id": "royalmail",
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "sourceIds": [
         "royalmail-first",
         "royalmail-second"
       ],
       "sourceUrls": [
-        "https://www.royalmail.com/sites/royalmail.com/files/2026-09/online-price-guide-october-2026-v1-ta.pdf"
+        "https://www.royalmail.com/sending/uk/1st-class",
+        "https://www.royalmail.com/sending/uk/2nd-class"
       ],
       "value": {
-        "source": "Royal Mail online UK price guide effective 5 October 2026 — manually checked 2026-10-29",
+        "source": "Royal Mail online UK price guide effective 5 October 2026 — manually checked 2026-12-06",
         "rates": [
           {
             "label": "1st Class — Letter up to 100g",
