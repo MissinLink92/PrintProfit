@@ -980,7 +980,7 @@
         "checkedAt": "2026-12-06"
       }
     ],
-    "note": "Great Britain average direct debit reference, including VAT. Supplier tariffs need a postcode, meter and payment method. Northern Ireland is outside the Ofgem price cap.",
+    "note": "Great Britain average direct debit reference. Electricity VAT is 0% from 1 October 2026 to 30 June 2027; tax treatment may differ in other periods. Supplier tariffs need a postcode, meter and payment method. Northern Ireland is outside the Ofgem price cap.",
     "supplierAudit": {
       "sourceUrl": "https://www.ofgem.gov.uk/sites/default/files/2026-06/List%20of%20all%20electricity%20licensees%20including%20suppliers.pdf",
       "checkedAt": "2026-12-06",
