@@ -267,7 +267,8 @@ match /forumTopics/{topicId} {
       && replyValid(request.resource.data) && request.resource.data.authorId == request.auth.uid
       && request.resource.data.createdAt == request.time && request.resource.data.updatedAt == request.time
       && request.resource.data.removed == false && posted('forumTopics/' + topicId + '/replies/' + replyId);
-    allow update: if forumVerified() && (resource.data.authorId == request.auth.uid || forumModerator()) && !resource.data.removed
+    allow update: if forumVerified() && (resource.data.authorId == request.auth.uid || forumModerator()
+      || (exists(parent()) && get(parent()).data.authorId == request.auth.uid)) && !resource.data.removed
       && replyValid(request.resource.data) && stable() && request.resource.data.updatedAt == request.time && request.resource.data.removed == true;
     allow delete: if forumModerator();
   }
