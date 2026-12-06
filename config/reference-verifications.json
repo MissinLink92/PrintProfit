@@ -26,8 +26,8 @@
     {
       "group": "platformProfiles",
       "id": "depop",
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "sourceIds": [
         "depop"
       ],
@@ -80,8 +80,8 @@
     {
       "group": "deliveryProfiles",
       "id": "inpost",
-      "checkedAt": "2026-10-29",
-      "reviewAfter": "2026-11-05",
+      "checkedAt": "2026-12-06",
+      "reviewAfter": "2026-12-13",
       "sourceIds": [
         "inpost"
       ],
@@ -89,7 +89,7 @@
         "https://inpost.co.uk/send/parcel-prices"
       ],
       "value": {
-        "source": "InPost official UK reference — manually checked 2026-10-29",
+        "source": "InPost official UK reference — manually checked 2026-12-06",
         "rates": [
           {
             "label": "Locker / Shop — Small",
