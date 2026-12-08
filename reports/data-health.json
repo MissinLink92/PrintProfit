@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-07T06:08:10.658713+00:00",
+  "checkedAt": "2026-12-08T09:50:53.375707+00:00",
   "warnings": [
     "parcelforce: failed; last verified never",
     "ups: failed; last verified never",
@@ -85,11 +85,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 3083,
-      "verified": 2973,
+      "listed": 3119,
+      "verified": 3009,
       "categories": {
-        "printer": 1657,
-        "filament": 1042,
+        "printer": 1680,
+        "filament": 1055,
         "resin-material": 345,
         "accessory": 35,
         "equipment": 4
@@ -149,11 +149,11 @@
     },
     {
       "name": "Anycubic UK",
-      "listed": 818,
-      "verified": 769,
+      "listed": 816,
+      "verified": 767,
       "categories": {
         "filament": 482,
-        "printer": 152,
+        "printer": 150,
         "resin-material": 145,
         "accessory": 39
       }
@@ -169,11 +169,11 @@
     },
     {
       "name": "Flashforge UK",
-      "listed": 27,
-      "verified": 21,
+      "listed": 16,
+      "verified": 10,
       "categories": {
         "printer": 6,
-        "filament": 21
+        "filament": 10
       }
     },
     {
@@ -195,10 +195,10 @@
     },
     {
       "name": "SUNLU UK",
-      "listed": 1808,
-      "verified": 426,
+      "listed": 1809,
+      "verified": 427,
       "categories": {
-        "filament": 1557,
+        "filament": 1558,
         "resin-material": 162,
         "accessory": 78,
         "equipment": 11
@@ -284,7 +284,7 @@
     }
   ],
   "exchangeRates": {
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "status": "verified",
     "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },

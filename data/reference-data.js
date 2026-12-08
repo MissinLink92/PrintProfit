@@ -13,8 +13,8 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "platform": 6.98,
       "pay": 4.0,
       "fixed": 0.2,
-      "note": "Etsy UK. Optional ads, listing fees, VAT on seller fees and currency conversion are not included. Platform 6.98%; payments 4.0% + £0.20. Checked 2026-12-07.",
-      "checkedAt": "2026-12-07",
+      "note": "Etsy UK. Optional ads, listing fees, VAT on seller fees and currency conversion are not included. Platform 6.98%; payments 4.0% + £0.20. Checked 2026-12-08.",
+      "checkedAt": "2026-12-08",
       "reviewAfter": "2026-10-26",
       "verificationMethod": "manual",
       "sourceUrls": [
@@ -27,8 +27,8 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "platform": 12.25,
       "pay": 0,
       "fixed": 0.4,
-      "note": "eBay UK business Home/Furniture & DIY, up to £500; order fee shown for orders over £10. Other categories, tiers, VAT and listing fees may differ. Platform 12.25%; payments 0% + £0.40. Checked 2026-12-07.",
-      "checkedAt": "2026-12-07",
+      "note": "eBay UK business Home/Furniture & DIY, up to £500; order fee shown for orders over £10. Other categories, tiers, VAT and listing fees may differ. Platform 12.25%; payments 0% + £0.40. Checked 2026-12-08.",
+      "checkedAt": "2026-12-08",
       "sourceUrls": [
         "https://www.ebay.co.uk/help/selling/fees-credits-invoices/store-selling-fees?id=4809"
       ]
@@ -37,8 +37,8 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "platform": 12.24,
       "pay": 0,
       "fixed": 0,
-      "note": "Amazon Handmade UK. Monthly plan costs are not allocated per sale. Platform 12.24%; payments 0% + £0.00. Checked 2026-12-07.",
-      "checkedAt": "2026-12-07",
+      "note": "Amazon Handmade UK. Monthly plan costs are not allocated per sale. Platform 12.24%; payments 0% + £0.00. Checked 2026-12-08.",
+      "checkedAt": "2026-12-08",
       "sourceUrls": [
         "https://sell.amazon.co.uk/programmes/handmade"
       ]
@@ -89,8 +89,8 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "platform": 0,
       "pay": 0,
       "fixed": 0,
-      "note": "Gumtree UK seller payment fees; paid business listings and promotions excluded. Platform 0%; payments 0% + £0.00. Checked 2026-12-07.",
-      "checkedAt": "2026-12-07",
+      "note": "Gumtree UK seller payment fees; paid business listings and promotions excluded. Platform 0%; payments 0% + £0.00. Checked 2026-12-08.",
+      "checkedAt": "2026-12-08",
       "sourceUrls": [
         "https://www.gumtree.com/info/safety/p/payments/how-fees-and-selling-costs-are-charged/"
       ]
@@ -99,8 +99,8 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "platform": 7.2,
       "pay": 1.5,
       "fixed": 0.2,
-      "note": "Folksy Basic including commission VAT; Stripe standard UK cards. Listing fees excluded. Platform 7.2%; payments 1.5% + £0.20. Checked 2026-12-07.",
-      "checkedAt": "2026-12-07",
+      "note": "Folksy Basic including commission VAT; Stripe standard UK cards. Listing fees excluded. Platform 7.2%; payments 1.5% + £0.20. Checked 2026-12-08.",
+      "checkedAt": "2026-12-08",
       "sourceUrls": [
         "https://folksy.uservoice.com/knowledgebase/articles/58077-how-much-does-it-cost-to-sell-on-folksy",
         "https://stripe.com/gb/pricing"
@@ -110,8 +110,8 @@ window.PRINTPROFIT_REFERENCE_DATA={
       "platform": 0,
       "pay": 2.0,
       "fixed": 0.25,
-      "note": "Shopify Payments Basic standard online UK cards. Monthly plan costs are not allocated per sale. Platform 0%; payments 2.0% + £0.25. Checked 2026-12-07.",
-      "checkedAt": "2026-12-07",
+      "note": "Shopify Payments Basic standard online UK cards. Monthly plan costs are not allocated per sale. Platform 0%; payments 2.0% + £0.25. Checked 2026-12-08.",
+      "checkedAt": "2026-12-08",
       "sourceUrls": [
         "https://www.shopify.com/uk/pricing"
       ]
@@ -227,7 +227,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
       ]
     },
     "evri": {
-      "source": "Evri official UK reference — checked 2026-12-07",
+      "source": "Evri official UK reference — checked 2026-12-08",
       "rates": [
         {
           "label": "Home/work — Postable (Under 1kg) — Standard drop off",
@@ -426,7 +426,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
         }
       ],
       "quoteRequired": false,
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "sourceUrls": [
         "https://www.evri.com/our-services/our-prices"
       ]
@@ -969,7 +969,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
         "rate": 0.2632,
         "standing": 0.5483,
         "sourceUrl": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-08"
       },
       {
         "id": "ofgem-2027-01-01",
@@ -979,13 +979,13 @@ window.PRINTPROFIT_REFERENCE_DATA={
         "rate": 0.32689999999999997,
         "standing": 0.5477000000000001,
         "sourceUrl": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
-        "checkedAt": "2026-12-07"
+        "checkedAt": "2026-12-08"
       }
     ],
     "note": "Great Britain average direct debit reference. Electricity VAT is 0% from 1 October 2026 to 30 June 2027; tax treatment may differ in other periods. Supplier tariffs need a postcode, meter and payment method. Northern Ireland is outside the Ofgem price cap.",
     "supplierAudit": {
       "sourceUrl": "https://www.ofgem.gov.uk/sites/default/files/2026-06/List%20of%20all%20electricity%20licensees%20including%20suppliers.pdf",
-      "checkedAt": "2026-12-07",
+      "checkedAt": "2026-12-08",
       "legalNamesNeedingReview": [
         "Jellyfish Energy Ltd"
       ],
@@ -995,21 +995,21 @@ window.PRINTPROFIT_REFERENCE_DATA={
   "sourceStatus": {
     "ofgem": {
       "url": "https://www.ofgem.gov.uk/your-energy-supply/your-energy-bill/energy-price-cap-unit-rates-and-standing-charges",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
       "contentHash": "4bbe546c0351d53cb202fb62892ccee66523e14370644398e1caac1eeef06d1f",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     "ofgem-suppliers": {
       "url": "https://www.ofgem.gov.uk/data/list-all-electricity-licensees-including-suppliers",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
       "contentHash": "0856ffef624e91d2946e16555ac51550fc8306c68d2978883e79d5a6e20c250b",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     "inpost": {
       "url": "https://inpost.co.uk/send/parcel-prices",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "manual-verified",
       "error": "Cannot read robots.txt: HTTP 403",
       "automaticStatus": "failed",
@@ -1022,14 +1022,14 @@ window.PRINTPROFIT_REFERENCE_DATA={
     },
     "evri": {
       "url": "https://www.evri.com/our-services/our-prices",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
       "contentHash": "ce3a5cd50dab91e8a57aa00e77949c0848362e7c2b76a1f0c1da230a4b82d761",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     "royalmail-first": {
       "url": "https://www.royalmail.com/sending/uk/1st-class",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "manual-verified",
       "error": "Cannot read robots.txt: HTTP 403",
       "automaticStatus": "failed",
@@ -1043,7 +1043,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
     },
     "royalmail-second": {
       "url": "https://www.royalmail.com/sending/uk/2nd-class",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "manual-verified",
       "error": "Cannot read robots.txt: HTTP 403",
       "automaticStatus": "failed",
@@ -1057,13 +1057,13 @@ window.PRINTPROFIT_REFERENCE_DATA={
     },
     "parcelforce": {
       "url": "https://www.parcelforce.com/sending-parcel/uk-parcel-delivery",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "failed",
       "error": "Cannot read robots.txt: HTTP 403"
     },
     "dpd": {
       "url": "https://send.dpd.co.uk/",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "manual-verified",
       "error": "Source did not provide readable pricing guidance",
       "automaticStatus": "failed",
@@ -1076,7 +1076,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
     },
     "dhl": {
       "url": "https://send.dhlparcel.co.uk/parcel-delivery",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "manual-verified",
       "error": "Source did not provide readable pricing guidance",
       "automaticStatus": "failed",
@@ -1090,22 +1090,22 @@ window.PRINTPROFIT_REFERENCE_DATA={
     },
     "ups": {
       "url": "https://www.ups.com/gb/en/support/shipping-support/shipping-costs-rates",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "failed",
       "error": "Source did not provide readable pricing guidance"
     },
     "fedex": {
       "url": "https://www.fedex.com/en-gb/shipping/rates.html",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "failed",
       "error": "Source did not provide readable pricing guidance"
     },
     "etsy-transaction": {
       "url": "https://help.etsy.com/hc/en-us/articles/115014483627-What-are-the-Fees-and-Taxes-for-Selling-on-Etsy",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
       "automaticStatus": "failed",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "reviewAfter": "2026-10-26",
       "verificationMethod": "manual",
       "sourceUrls": [
@@ -1117,10 +1117,10 @@ window.PRINTPROFIT_REFERENCE_DATA={
     },
     "etsy-regulatory": {
       "url": "https://help.etsy.com/hc/en-us/articles/1500011073202-What-is-a-Regulatory-Operating-Fee",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
       "automaticStatus": "failed",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "reviewAfter": "2026-10-26",
       "verificationMethod": "manual",
       "sourceUrls": [
@@ -1132,10 +1132,10 @@ window.PRINTPROFIT_REFERENCE_DATA={
     },
     "etsy-payments": {
       "url": "https://help.etsy.com/hc/en-us/articles/115015628847-What-are-Payment-Processing-Fees-for-Selling-on-Etsy",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
       "automaticStatus": "failed",
-      "lastVerified": "2026-12-07",
+      "lastVerified": "2026-12-08",
       "reviewAfter": "2026-10-26",
       "verificationMethod": "manual",
       "sourceUrls": [
@@ -1147,21 +1147,21 @@ window.PRINTPROFIT_REFERENCE_DATA={
     },
     "ebay": {
       "url": "https://www.ebay.co.uk/help/selling/fees-credits-invoices/store-selling-fees?id=4809",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
-      "contentHash": "be4774f81e129ec7425d54a3aec53034d4bce7fbf783d8d12de22be459ef3f63",
-      "lastVerified": "2026-12-07"
+      "contentHash": "11ca3d2c0d215ca854ff85d33f20bf276c713a8b5ed87cd6a7022edd172cf309",
+      "lastVerified": "2026-12-08"
     },
     "amazon": {
       "url": "https://sell.amazon.co.uk/programmes/handmade",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
-      "contentHash": "2ebf9ccefcd8b69ba1d9e7c5501cabbe47d512259c4edd6c7ececb149833717a",
-      "lastVerified": "2026-12-07"
+      "contentHash": "8d33a7af2e6b294e4c849fb9e08dbd0c6e973672ec76ed058b66138ab1b85df1",
+      "lastVerified": "2026-12-08"
     },
     "depop": {
       "url": "https://depophelp.zendesk.com/hc/en-gb/articles/360001791127-Seller-fees-and-charges",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "manual-verified",
       "error": "HTTP Error 403: Forbidden",
       "automaticStatus": "failed",
@@ -1174,7 +1174,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
     },
     "vinted": {
       "url": "https://www.vinted.co.uk/pricelist",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "manual-verified",
       "contentHash": "c633f181f1ed31f190025910f2593800b096e9b0c035f7b7b26bea94a8694987",
       "error": "Zero seller fee guidance changed; keep the previous value for review",
@@ -1188,7 +1188,7 @@ window.PRINTPROFIT_REFERENCE_DATA={
     },
     "tiktok": {
       "url": "https://seller-uk.tiktok.com/university/essay?knowledge_id=10010004&lang=en-GB",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "review-required",
       "contentHash": "6a8728a74e2e740ae2ab4997064c722470fc3c61e4e0b4367696553009c2c92f",
       "error": "Expected one unambiguous rate; found 0",
@@ -1202,67 +1202,67 @@ window.PRINTPROFIT_REFERENCE_DATA={
     },
     "facebook": {
       "url": "https://www.facebook.com/help/1159837417996719",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "failed",
       "error": "Source robots.txt disallows this URL"
     },
     "gumtree": {
       "url": "https://www.gumtree.com/info/safety/p/payments/how-fees-and-selling-costs-are-charged/",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
       "contentHash": "d25ab1f09edf6691723f043ae83661ab617069d6e3381835350f81a7c9da77b5",
-      "lastVerified": "2026-12-07"
+      "lastVerified": "2026-12-08"
     },
     "folksy": {
       "url": "https://folksy.uservoice.com/knowledgebase/articles/58077-how-much-does-it-cost-to-sell-on-folksy",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
-      "contentHash": "e55cd334a277eb176719e0df7843273a3b31fda6990ca3601eb9107b3c133625",
-      "lastVerified": "2026-12-07"
+      "contentHash": "8f03dccbcf6537711a444e47a8ef6735b1360c2eb5db489ac910cd8f1d0a1d00",
+      "lastVerified": "2026-12-08"
     },
     "stripe": {
       "url": "https://stripe.com/gb/pricing",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
-      "contentHash": "dd95e95b49ea9a9e665f2cd869574e58cc6c92aac0d99c60e0141d82ecace232",
-      "lastVerified": "2026-12-07"
+      "contentHash": "3ab0a389dd31da1ddf4a49d77fb43b55c7b689439881400bb735dc968dba21ca",
+      "lastVerified": "2026-12-08"
     },
     "shopify": {
       "url": "https://www.shopify.com/uk/pricing",
-      "lastAttempt": "2026-12-07",
+      "lastAttempt": "2026-12-08",
       "status": "verified",
-      "contentHash": "d05a3dc5f9772b8bcd03c5f72789b46d75b31a75301683abddbf9394d232696a",
-      "lastVerified": "2026-12-07"
+      "contentHash": "a7511ae26c2993d2ebfc3a4b4bd32cb477d8dc3eb73b8b9d94e647e48bcbeb51",
+      "lastVerified": "2026-12-08"
     }
   },
-  "lastAttempt": "2026-12-07T05:45:35+00:00",
+  "lastAttempt": "2026-12-08T09:26:43+00:00",
   "exchangeRates": {
     "base": "GBP",
-    "date": "2026-12-04",
+    "date": "2026-12-07",
     "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml",
     "rates": {
       "GBP": 1.0,
-      "EUR": 1.1988539,
-      "USD": 1.29488209,
-      "PLN": 5.33370098,
-      "CAD": 1.84767362,
-      "AUD": 1.97139535,
-      "CHF": 1.10570295,
-      "SEK": 13.47032237,
-      "NOK": 12.8858811,
-      "DKK": 8.95915505,
-      "CZK": 29.24963735,
-      "JPY": 208.54063515,
-      "CNY": 8.63762243,
-      "INR": 120.39730018,
-      "NZD": 2.41173438,
-      "SGD": 1.67863522,
-      "BRL": 7.38541954,
-      "MXN": 25.6437246,
-      "ZAR": 22.64515124
+      "EUR": 1.19517151,
+      "USD": 1.29855384,
+      "PLN": 5.29460978,
+      "CAD": 1.84618143,
+      "AUD": 1.96988168,
+      "CHF": 1.1066093,
+      "SEK": 13.40265328,
+      "NOK": 12.84092267,
+      "DKK": 8.93199474,
+      "CZK": 29.14664754,
+      "JPY": 208.3303454,
+      "CNY": 8.65579061,
+      "INR": 120.41472451,
+      "NZD": 2.40456556,
+      "SGD": 1.67933548,
+      "BRL": 7.38592088,
+      "MXN": 25.71698339,
+      "ZAR": 22.5895781
     },
     "note": "ECB reference rates, not a bank or payment-provider quote.",
-    "lastAttempt": "2026-12-07T05:45:35+00:00",
+    "lastAttempt": "2026-12-08T09:26:43+00:00",
     "status": "verified"
   }
 };
