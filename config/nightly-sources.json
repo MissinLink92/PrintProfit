@@ -28636,7 +28636,7 @@
     "candidate-5ad3bc559cebea6dacfb": {
       "priceUrl": "https://3dgbire.com/products/kimya-hips-r-light-grey-2-85mm-500g",
       "variantId": 54915653697918,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0765/4369/files/d19a1dbb-fc21-434d-8b49-7e31b7c9aa1e.jpg?v=1791454225",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0765/4369/files/d19a1dbb-fc21-434d-8b49-7e31b7c9aa1e.jpg?v=1796740895",
       "expectedProductTitle": "Kimya HIPS-R Light Grey 2.85mm 500g",
       "expectedVariantTitle": "Default Title",
       "imageSourceUrl": "https://3dgbire.com/products/kimya-hips-r-light-grey-2-85mm-500g"
@@ -87764,259 +87764,618 @@
       "variantId": 68842373218585,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Purple / Blue"
+      "expectedVariantTitle": "Red / Purple / Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-3958e4abdd94ef66940d": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle",
       "variantId": 68392820572479,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/2_1_afc5b31d-0ea2-4082-a027-c0cc7206db63.jpg?v=1796691167",
       "expectedProductTitle": "Personalized Christmas Gift for 3D Printing Lovers – Filament Gift Set with Exclusive STL File",
-      "expectedVariantTitle": "Christmas Tree Stand"
+      "expectedVariantTitle": "Christmas Tree Stand",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle"
     },
     "candidate-8d181d799efc1337afd7": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841861906713,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Red / #Clear Blue / #Maroon"
+      "expectedVariantTitle": "#Clear Red / #Clear Blue / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-1565eaefa3fe12d5a40c": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579961536793,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Black / Carbon Fiber Green"
+      "expectedVariantTitle": "Black / Carbon Fiber Green",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-9978b2d46f4a33f53761": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373251353,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Purple / Red"
+      "expectedVariantTitle": "Red / Purple / Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-2ea60313aef8c6628648": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841862299929,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Red / #Smoky Black / #Grey"
+      "expectedVariantTitle": "#Clear Red / #Smoky Black / #Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-72ddb44c9a8b9d98ed03": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579961569561,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Black / Carbon Fiber Purple"
+      "expectedVariantTitle": "Black / Carbon Fiber Purple",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-d030dd0600c73535cf7a": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373284121,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Purple / Space Grey"
+      "expectedVariantTitle": "Red / Purple / Space Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-76862279ef3f1c20330d": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841862332697,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Red / #Smoky Black / #Black"
+      "expectedVariantTitle": "#Clear Red / #Smoky Black / #Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-5850c51b9a4ae1d1cb59": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579961602329,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Black / Carbon Fiber Brown"
+      "expectedVariantTitle": "Black / Carbon Fiber Brown",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-726d626aaea4dc1f9525": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373316889,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Purple / Wood"
+      "expectedVariantTitle": "Red / Purple / Wood",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-4347622d99fd0b9caa6c": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841862365465,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Red / #Smoky Black / #Translucent"
+      "expectedVariantTitle": "#Clear Red / #Smoky Black / #Translucent",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-59a490e1779d09d254c0": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52480478576921,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Neon Green / Carbon Fiber Black"
+      "expectedVariantTitle": "Neon Green / Carbon Fiber Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-4ac953fa8302e2599ea6": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373382425,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Translucent / Black"
+      "expectedVariantTitle": "Red / Translucent / Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-887b16e78251c64e5507": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841862496537,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Red / #Smoky Black / #Maroon"
+      "expectedVariantTitle": "#Clear Red / #Smoky Black / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-e871724469b50bccba4a": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579961635097,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Neon Green / Carbon Fiber Grey"
+      "expectedVariantTitle": "Neon Green / Carbon Fiber Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-1d0006bc9fd0289c16aa": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373415193,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Translucent / White"
+      "expectedVariantTitle": "Red / Translucent / White",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-49a60cd8e097f641f471": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841862594841,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Green / #Grey / #Grey"
+      "expectedVariantTitle": "#Clear Green / #Grey / #Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-d36ce8652509033358b6": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579961667865,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Neon Green / Carbon Fiber Red"
+      "expectedVariantTitle": "Neon Green / Carbon Fiber Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-c4ce1ba86c79aade9fa0": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373447961,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Translucent / Grey"
+      "expectedVariantTitle": "Red / Translucent / Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-140f361d2bc8c2e496ce": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841862627609,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Green / #Grey / #Black"
+      "expectedVariantTitle": "#Clear Green / #Grey / #Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-700b06dc5d6fc35ddc29": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579961700633,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Neon Green / Carbon Fiber Blue"
+      "expectedVariantTitle": "Neon Green / Carbon Fiber Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-90d78a4f6923fa107789": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373480729,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Translucent / Blue"
+      "expectedVariantTitle": "Red / Translucent / Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-6b517bab5d249e01609c": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841862660377,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Green / #Grey / #Translucent"
+      "expectedVariantTitle": "#Clear Green / #Grey / #Translucent",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-08e2a8913562f82a81d3": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962814745,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Purple / Carbon Fiber Grey"
+      "expectedVariantTitle": "Purple / Carbon Fiber Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-c50223de4a8e095cd6c8": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373513497,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Translucent / Red"
+      "expectedVariantTitle": "Red / Translucent / Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-5e929b837a6d964bb940": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841862791449,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Green / #Grey / #Maroon"
+      "expectedVariantTitle": "#Clear Green / #Grey / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-b137ed8e344fa82c8241": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962847513,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Purple / Carbon Fiber Red"
+      "expectedVariantTitle": "Purple / Carbon Fiber Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-3c4c656d93df22d7f6be": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373546265,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Translucent / Space Grey"
+      "expectedVariantTitle": "Red / Translucent / Space Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-936c2ead5db0f42c65e2": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841863479577,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Green / #White / #Grey"
+      "expectedVariantTitle": "#Clear Green / #White / #Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-39224bf55b353bf99c99": {
       "priceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle",
       "variantId": 52579962880281,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/CC2-ALLINONEBUNDLE.jpg?v=1795799787",
       "expectedProductTitle": "Centauri Carbon 2 All-in-One Bundle",
-      "expectedVariantTitle": "Purple / Carbon Fiber Blue"
+      "expectedVariantTitle": "Purple / Carbon Fiber Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/centauri-carbon-2-all-in-one-bundle"
     },
     "candidate-4a3675dac9f7183d79c2": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373579033,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Translucent / Wood"
+      "expectedVariantTitle": "Red / Translucent / Wood",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-5cfd06e5e90161d21f59": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841863512345,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Green / #White / #Black"
+      "expectedVariantTitle": "#Clear Green / #White / #Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-aba1b90bbcfd13595431": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373644569,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Sky Blue / Black"
+      "expectedVariantTitle": "Red / Sky Blue / Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-4c7bde4fd45cc9c3b80c": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841863545113,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Green / #White / #Translucent"
+      "expectedVariantTitle": "#Clear Green / #White / #Translucent",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-2618ba0921c6c5d613aa": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842373677337,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Sky Blue / White"
+      "expectedVariantTitle": "Red / Sky Blue / White",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-42422ce3ea1e1fc6584a": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841863676185,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Green / #White / #Maroon"
+      "expectedVariantTitle": "#Clear Green / #White / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
+    },
+    "candidate-a6c7e64ba0c8f91b6bbc": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842373710105,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sky Blue / Grey"
+    },
+    "candidate-b0152dbcaab98ab22bf8": {
+      "priceUrl": "https://uk.elegoo.com/products/petg-glitter-filament-10-kg",
+      "variantId": 69084723609881,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1157PETGGlitter1KG_1.75mm_ac7d8084-e4b7-4b87-9de5-cd67392246cf.jpg?v=1796804364",
+      "expectedProductTitle": "PETG Glitter Filament 10 kg",
+      "expectedVariantTitle": "Glitter Black"
+    },
+    "candidate-b02f1f21285b8f01ef83": {
+      "priceUrl": "https://www.123-3d.co.uk/products/refurbished-grade-a-prusa-core-one-l",
+      "variantId": 58386785501448,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1031/6939/2904/files/Prusa_CORE_One_L__assembled_CORE-ONE-L-PLUS-COM_DKI00629_m1_big_685ed286-c681-4925-8307-d9899d60e96a.jpg?v=1796731564",
+      "expectedProductTitle": "Refurbished Grade A: Prusa Core One L+",
+      "expectedVariantTitle": "Default Title"
+    },
+    "candidate-7043fade5e7efb5005a6": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841864069401,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Green / #Clear Blue / #Grey"
+    },
+    "candidate-71d27ebdfeb8f09f9275": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455037721,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1013PLAMATTE1KG_1.75mm.jpg?v=1796806481",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Matte Black"
+    },
+    "candidate-a26fde9740ff4cc6095e": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842373742873,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sky Blue / Blue"
+    },
+    "candidate-c5ad9ea70b9988a8b30d": {
+      "priceUrl": "https://uk.elegoo.com/products/petg-glitter-filament-10-kg",
+      "variantId": 69084723642649,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1158PETGGlitter1KG_1.75mm_1f696ca4-e270-4ddf-bc70-0e28ae43efbe.jpg?v=1796804364",
+      "expectedProductTitle": "PETG Glitter Filament 10 kg",
+      "expectedVariantTitle": "Glitter Blue"
+    },
+    "candidate-3018c95580df819ce81b": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841864102169,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Green / #Clear Blue / #Black"
+    },
+    "candidate-3fe8d798b6d13eb0986c": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455070489,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1014PLAMATTE1KG_1.75mm.jpg?v=1796806482",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Matte White"
+    },
+    "candidate-e5ea7674675d4699e791": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842373775641,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sky Blue / Red"
+    },
+    "candidate-7d805978da94017e324e": {
+      "priceUrl": "https://uk.elegoo.com/products/petg-glitter-filament-10-kg",
+      "variantId": 69084723675417,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1159PETGGlitter1KG_1.75mm_93f22c52-4e38-40bd-958c-b9e95962bff2.jpg?v=1796804364",
+      "expectedProductTitle": "PETG Glitter Filament 10 kg",
+      "expectedVariantTitle": "Glitter Orange"
+    },
+    "candidate-95a9e00c3babf0bdeb90": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841864134937,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Green / #Clear Blue / #Translucent"
+    },
+    "candidate-ab4eb9154ca12effcb63": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455103257,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1019PLAMATTE1KG_1.75mm.jpg?v=1796806481",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Slate Grey"
+    },
+    "candidate-cbfbaa3b08df135cd4f9": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842373808409,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sky Blue / Space Grey"
+    },
+    "candidate-4501b3d3712668659b3f": {
+      "priceUrl": "https://uk.elegoo.com/products/petg-glitter-filament-10-kg",
+      "variantId": 69084723708185,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1160PETGGlitter1KG_1.75mm_791ce9a5-42cc-4a96-ae97-f6ee10ac4042.jpg?v=1796804364",
+      "expectedProductTitle": "PETG Glitter Filament 10 kg",
+      "expectedVariantTitle": "Glitter Light Grey"
+    },
+    "candidate-1b5c9231c761a33ff149": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841864266009,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Green / #Clear Blue / #Maroon"
+    },
+    "candidate-986059d80fbe82cb9637": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455136025,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1015PLAMATTE1KG_1.75mm.jpg?v=1796806482",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Ruby Red"
+    },
+    "candidate-79b1362055827ed1cd4c": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842373841177,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sky Blue / Wood"
+    },
+    "candidate-eff20a623dd48907e84c": {
+      "priceUrl": "https://uk.elegoo.com/products/petg-glitter-filament-10-kg",
+      "variantId": 69084723740953,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1161PETGGlitter1KG_1.75mm_d3046ffd-2d09-402d-aef3-1c736eb0ff5c.jpg?v=1796804364",
+      "expectedProductTitle": "PETG Glitter Filament 10 kg",
+      "expectedVariantTitle": "Glitter Light Pink"
+    },
+    "candidate-03cd709b7a19abd279a1": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841864659225,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Green / #Smoky Black / #Grey"
+    },
+    "candidate-2a13b9c2add05c812bf2": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455168793,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1016PLAMATTE1KG_1.75mm.jpg?v=1796806481",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Navy Blue"
+    },
+    "candidate-44ddd27b15715e3d6171": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842373906713,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sea Green / Black"
+    },
+    "candidate-1d6d86598fdeaa92696a": {
+      "priceUrl": "https://uk.elegoo.com/products/petg-glitter-filament-10-kg",
+      "variantId": 69084723773721,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1162PETGGlitter1KG_1.75mm_f3226903-9fec-4322-8c93-ad701c424064.jpg?v=1796804364",
+      "expectedProductTitle": "PETG Glitter Filament 10 kg",
+      "expectedVariantTitle": "Glitter Light Purple"
+    },
+    "candidate-8af2284265d825d7732f": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841864691993,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Green / #Smoky Black / #Black"
+    },
+    "candidate-1bc7397689fa564fc03a": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455201561,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1017PLAMATTE1KG_1.75mm.jpg?v=1796806482",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Teal Green"
+    },
+    "candidate-1096587cb2898422c320": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842373939481,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sea Green / White"
+    },
+    "candidate-6a54f6a4561dab89fc1c": {
+      "priceUrl": "https://uk.elegoo.com/products/petg-glitter-filament-10-kg",
+      "variantId": 69084723806489,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1163PETGGlitter1KG_1.75mm_6062904b-70ff-4930-851d-95bca09c258b.jpg?v=1796804364",
+      "expectedProductTitle": "PETG Glitter Filament 10 kg",
+      "expectedVariantTitle": "Glitter Light Brown"
+    },
+    "candidate-835b1f16ebb93608fd91": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841864724761,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Green / #Smoky Black / #Translucent"
+    },
+    "candidate-a5660875a90e162baea9": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455234329,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1018PLAMATTE1KG_1.75mm.jpg?v=1796806482",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Sunshine Yellow"
+    },
+    "candidate-9e04ec2607ecbed7bd0b": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842373972249,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sea Green / Grey"
+    },
+    "candidate-c9ff8bb5734db4738ee8": {
+      "priceUrl": "https://uk.elegoo.com/products/petg-glitter-filament-10-kg",
+      "variantId": 69084723839257,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1164PETGGlitter1KG_1.75mm_16c4580c-1fdd-4a27-a570-8bbd766d7b55.jpg?v=1796804364",
+      "expectedProductTitle": "PETG Glitter Filament 10 kg",
+      "expectedVariantTitle": "Glitter Teal Green"
+    },
+    "candidate-042071c8bbdc7162b308": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841864855833,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Green / #Smoky Black / #Maroon"
+    },
+    "candidate-12a5f510f3a419fe880a": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455267097,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1020PLAMATTE1KG_1.75mm.jpg?v=1796806482",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Lavender Purple"
+    },
+    "candidate-1a4c141e5c4b9367e10c": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842374005017,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sea Green / Blue"
+    },
+    "candidate-407ea142abc4f77482ba": {
+      "priceUrl": "https://uk.elegoo.com/products/petg-glitter-filament-10-kg",
+      "variantId": 69084723872025,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1165PETGGlitter1KG_1.75mm_f555f56c-f0a5-4647-b2c2-fa3b15254c34.jpg?v=1796804364",
+      "expectedProductTitle": "PETG Glitter Filament 10 kg",
+      "expectedVariantTitle": "Glitter Purple Pink"
+    },
+    "candidate-31c0e6ea261020c2f7c3": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841864954137,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Translucent / #Grey / #Grey"
+    },
+    "candidate-4d9c6cc1772a430e5f45": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455299865,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1021PLAMATTE1KG_1.75mm.jpg?v=1796806481",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Sakura Pink"
+    },
+    "candidate-3c3585c1926f3905684e": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842374037785,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sea Green / Red"
+    },
+    "candidate-d03456ba098f4fe82a7b": {
+      "priceUrl": "https://uk.elegoo.com/products/petg-glitter-filament-10-kg",
+      "variantId": 69084723904793,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1166PETGGlitter1KG_1.75mm_f77f5f9d-0c03-4450-8cc8-0777f9d493ad.jpg?v=1796804364",
+      "expectedProductTitle": "PETG Glitter Filament 10 kg",
+      "expectedVariantTitle": "Glitter Olive Green"
+    },
+    "candidate-f9d4cb6c34936b32d9ef": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841864986905,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Translucent / #Grey / #Black"
+    },
+    "candidate-4e0e603bfd9a37ba818f": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455332633,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1022PLAMATTE1KG_1.75mm.jpg?v=1796806482",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Ice Blue"
+    },
+    "candidate-98d8fc75cb5c89d19944": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842374070553,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sea Green / Space Grey"
+    },
+    "candidate-7fe7f6f2405ee6186ce1": {
+      "priceUrl": "https://uk.elegoo.com/products/petg-glitter-filament-10-kg",
+      "variantId": 69084723937561,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1167PETGGlitter1KG_1.75mm_409b0148-321c-4d6b-821a-6b245edb5af3.jpg?v=1796804364",
+      "expectedProductTitle": "PETG Glitter Filament 10 kg",
+      "expectedVariantTitle": "Glitter Olive Yellow"
+    },
+    "candidate-e166d4dbd89bc0ea1a70": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841865019673,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Translucent / #Grey / #Translucent"
+    },
+    "candidate-57d040565040dc7f4b9c": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455365401,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1023PLAMATTE1KG_1.75mm.jpg?v=1796806482",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Beige"
+    },
+    "candidate-48e74f2e3bf7fee4aafa": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842374103321,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Sea Green / Wood"
     }
   },
   "approvedProductDetails": {},

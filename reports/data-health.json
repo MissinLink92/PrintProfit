@@ -1,11 +1,13 @@
 {
-  "checkedAt": "2026-12-08T09:50:53.375707+00:00",
+  "checkedAt": "2026-12-09T09:33:30.433089+00:00",
   "warnings": [
     "parcelforce: failed; last verified never",
     "ups: failed; last verified never",
     "fedex: failed; last verified never",
     "tiktok: review-required; last verified 2026-10-29",
     "facebook: failed; last verified never",
+    "folksy: review-required; last verified 2026-12-08",
+    "stripe: review-required; last verified 2026-12-08",
     "tiktok: verification is older than seven days",
     "Amazon UK: no active listings",
     "Prusa Research: no active listings",
@@ -13,7 +15,16 @@
     "3D FilaPrint: no active listings",
     "Polymaker UK: no active listings",
     "eSUN UK: no active listings",
-    "3DQF UK: no active listings"
+    "3DQF UK: no active listings",
+    "Offer 0: last checked over seven days ago; retailer confirmation needed",
+    "Offer 1: last checked over seven days ago; retailer confirmation needed",
+    "Offer 2: last checked over seven days ago; retailer confirmation needed",
+    "Offer 3: last checked over seven days ago; retailer confirmation needed",
+    "Offer 4: last checked over seven days ago; retailer confirmation needed",
+    "Offer 5: last checked over seven days ago; retailer confirmation needed",
+    "Offer 6: last checked over seven days ago; retailer confirmation needed",
+    "Offer 7: last checked over seven days ago; retailer confirmation needed",
+    "Offer 8: last checked over seven days ago; retailer confirmation needed"
   ],
   "retailers": [
     {
@@ -34,12 +45,12 @@
     },
     {
       "name": "123-3D UK",
-      "listed": 1739,
-      "verified": 1650,
+      "listed": 1740,
+      "verified": 1651,
       "categories": {
         "filament": 1551,
         "accessory": 5,
-        "printer": 70,
+        "printer": 71,
         "resin-material": 91,
         "raw-material": 15,
         "equipment": 7
@@ -55,11 +66,11 @@
     },
     {
       "name": "3DGBIRE",
-      "listed": 630,
-      "verified": 627,
+      "listed": 628,
+      "verified": 625,
       "categories": {
         "filament": 535,
-        "printer": 44,
+        "printer": 42,
         "resin-material": 46,
         "equipment": 3,
         "accessory": 2
@@ -85,13 +96,13 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 3119,
-      "verified": 3009,
+      "listed": 3164,
+      "verified": 3054,
       "categories": {
-        "printer": 1680,
-        "filament": 1055,
+        "printer": 1691,
+        "filament": 1078,
         "resin-material": 345,
-        "accessory": 35,
+        "accessory": 46,
         "equipment": 4
       }
     },
@@ -152,8 +163,8 @@
       "listed": 816,
       "verified": 767,
       "categories": {
-        "filament": 482,
-        "printer": 150,
+        "filament": 484,
+        "printer": 148,
         "resin-material": 145,
         "accessory": 39
       }
@@ -284,13 +295,13 @@
     }
   ],
   "exchangeRates": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "status": "verified",
     "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
   "offers": {
     "configured": 9,
-    "activeApproved": 5,
+    "activeApproved": 0,
     "checkoutVerified": false
   }
 }

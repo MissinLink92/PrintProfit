@@ -1,6 +1,6 @@
 # PrintProfit data health
 
-2026-12-08T09:50:53.375707+00:00
+2026-12-09T09:33:30.433089+00:00
 
 ## Attention needed
 - parcelforce: failed; last verified never
@@ -8,6 +8,8 @@
 - fedex: failed; last verified never
 - tiktok: review-required; last verified 2026-10-29
 - facebook: failed; last verified never
+- folksy: review-required; last verified 2026-12-08
+- stripe: review-required; last verified 2026-12-08
 - tiktok: verification is older than seven days
 - Amazon UK: no active listings
 - Prusa Research: no active listings
@@ -16,6 +18,15 @@
 - Polymaker UK: no active listings
 - eSUN UK: no active listings
 - 3DQF UK: no active listings
+- Offer 0: last checked over seven days ago; retailer confirmation needed
+- Offer 1: last checked over seven days ago; retailer confirmation needed
+- Offer 2: last checked over seven days ago; retailer confirmation needed
+- Offer 3: last checked over seven days ago; retailer confirmation needed
+- Offer 4: last checked over seven days ago; retailer confirmation needed
+- Offer 5: last checked over seven days ago; retailer confirmation needed
+- Offer 6: last checked over seven days ago; retailer confirmation needed
+- Offer 7: last checked over seven days ago; retailer confirmation needed
+- Offer 8: last checked over seven days ago; retailer confirmation needed
 
 ## Retailer coverage
 
@@ -23,12 +34,12 @@
 |---|---:|---:|
 | 3DJake UK | 7 | 3 |
 | 3D Prima UK | 17 | 11 |
-| 123-3D UK | 1739 | 1650 |
+| 123-3D UK | 1740 | 1651 |
 | iDig3Dprinting | 4 | 1 |
-| 3DGBIRE | 630 | 627 |
+| 3DGBIRE | 628 | 625 |
 | Bambu Lab UK | 234 | 234 |
 | Creality UK | 12 | 5 |
-| ELEGOO UK | 3119 | 3009 |
+| ELEGOO UK | 3164 | 3054 |
 | Amazon UK | 0 | 0 |
 | Prusa Research | 0 | 0 |
 | Subliblanks | 6 | 6 |
