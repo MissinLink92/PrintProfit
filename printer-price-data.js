@@ -116,7 +116,7 @@ window.PRINTPROFIT_PRINTER_PRICES={
   "Jupiter 2 with Mercury Plus V3.0 Bundle": 874.0,
   "NANO Fully Assembled 3D Printer 90*110*110mm Print Size — White / + 250g Filament": 206.95,
   "Jupiter 2 with Mercury XS Bundle": 884.0,
-  "NANO Fully Assembled 3D Printer 90*110*110mm Print Size — White / + 500g Filament": 215.95,
+  "NANO Fully Assembled 3D Printer 90*110*110mm Print Size — White / + 500g Filament": 214.95,
   "Anycubic Photon P1 with Dual-Color/-Material Printing Platform — None / 4KG Standard Resin": 446.0,
   "Anycubic Photon Mono 4 — Single Unit / 2KG Resin": 209.0,
   "Anycubic Photon P1 Max — Single Unit / 1KG Random Resin": 865.0,
@@ -1704,9 +1704,6 @@ window.PRINTPROFIT_PRINTER_PRICES={
   "Centauri Carbon 2 All-in-One Bundle — Purple / Carbon Fiber Black": 397.92,
   "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #Clear Red / #Grey": 444.96,
   "Centauri Carbon 2 All-in-One Bundle — Grey / Carbon Fiber Red": 397.92,
-  "Anycubic Kobra 3 Max V2 — Kobra 3 Max V2 (without ACE 2 Pro) / 🎄 Christmas Filament Pack": 423.3,
-  "Anycubic Kobra S1 Max — Kobra S1 Max / 🎄 Christmas Filament Pack": 623.3,
-  "Anycubic Kobra 3 Max V2 Combo — Kobra 3 Max V2 Combo (4 colors) / 🎄 Christmas Filament Pack": 519.0,
   "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #Clear Red / #Black": 444.96,
   "Centauri Carbon 2 All-in-One Bundle — Grey / Carbon Fiber Blue": 397.92,
   "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #Clear Red / #Translucent": 444.96,
@@ -1868,5 +1865,6 @@ window.PRINTPROFIT_PRINTER_PRICES={
   "Saturn 4 Ultra 16K Christmas Bundle — #Clear Green / #Smoky Black / #Maroon": 444.96,
   "Saturn 4 Ultra 16K Christmas Bundle — #Translucent / #Grey / #Grey": 444.96,
   "Saturn 4 Ultra 16K Christmas Bundle — #Translucent / #Grey / #Black": 444.96,
-  "Saturn 4 Ultra 16K Christmas Bundle — #Translucent / #Grey / #Translucent": 444.96
+  "Saturn 4 Ultra 16K Christmas Bundle — #Translucent / #Grey / #Translucent": 444.96,
+  "Anycubic Kobra X — Kobra X (4 Colors) / 4KG PETG": 318.0
 };
