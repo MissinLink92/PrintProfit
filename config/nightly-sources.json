@@ -19396,7 +19396,7 @@
     "candidate-39c1ca75252c064e4a75": {
       "priceUrl": "https://sovol.uk/products/10kg-bundle-sale-sovol-1-75mm-petg-3d-printing-filaments-1kg-rolls",
       "variantId": 44379909521453,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0721/4645/2525/files/PETG_10kg.jpg?v=1794193159",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0721/4645/2525/files/Sovol10KGWhiteBlackPETGFilament.jpg?v=1784602582",
       "expectedProductTitle": "Sovol PETG 3D Filaments 10KG",
       "expectedVariantTitle": "UK / Black+White",
       "imageSourceUrl": "https://sovol.uk/products/10kg-bundle-sale-sovol-1-75mm-petg-3d-printing-filaments-1kg-rolls"
@@ -88428,28 +88428,32 @@
       "variantId": 54472805155129,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_4KG_PETG_ea995122-957e-4578-a52c-0273f28d9432.webp?v=1788772774",
       "expectedProductTitle": "Anycubic Kobra X",
-      "expectedVariantTitle": "Kobra X (4 Colors) / 4KG PETG"
+      "expectedVariantTitle": "Kobra X (4 Colors) / 4KG PETG",
+      "imageSourceUrl": "https://uk.anycubic3d.com/products/kobra-x"
     },
     "candidate-82c7cbaeb0810f3f30b1": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842374693145,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Red / Brown / Black"
+      "expectedVariantTitle": "Red / Brown / Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-47e71d9e832df3c60504": {
       "priceUrl": "https://uk.elegoo.com/products/pa6-cf-filament-10-kg",
       "variantId": 69085450928409,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1269PA6-CF10KG_1.75mm.png?v=1796807813",
       "expectedProductTitle": "PA6-CF Filament 10 kg",
-      "expectedVariantTitle": "Default Title"
+      "expectedVariantTitle": "Default Title",
+      "imageSourceUrl": "https://uk.elegoo.com/products/pa6-cf-filament-10-kg"
     },
     "candidate-02dcd05e200ffe336958": {
       "priceUrl": "https://uk.elegoo.com/products/pa612-cf-filament-10-kg",
       "variantId": 69085388112153,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1270PA612-CF10KG_1.75mm.jpg?v=1796807613",
       "expectedProductTitle": "PA612-CF Filament 10 kg",
-      "expectedVariantTitle": "Default Title"
+      "expectedVariantTitle": "Default Title",
+      "imageSourceUrl": "https://uk.elegoo.com/products/pa612-cf-filament-10-kg"
     }
   },
   "approvedProductDetails": {},

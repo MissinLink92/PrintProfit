@@ -1,10 +1,10 @@
 {
-  "checkedAt": "2026-12-10T13:13:53.246023+00:00",
+  "checkedAt": "2026-12-11T13:55:03.771504+00:00",
   "warnings": [
     "parcelforce: failed; last verified never",
     "ups: failed; last verified never",
     "fedex: failed; last verified never",
-    "tiktok: review-required; last verified 2026-10-29",
+    "tiktok: failed; last verified 2026-10-29",
     "facebook: failed; last verified never",
     "folksy: review-required; last verified 2026-12-08",
     "stripe: review-required; last verified 2026-12-08",
@@ -96,11 +96,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 3167,
-      "verified": 3055,
+      "listed": 3166,
+      "verified": 3054,
       "categories": {
         "printer": 1691,
-        "filament": 1081,
+        "filament": 1080,
         "resin-material": 345,
         "accessory": 46,
         "equipment": 4
@@ -295,7 +295,7 @@
     }
   ],
   "exchangeRates": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "status": "verified",
     "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
