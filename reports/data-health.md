@@ -1,12 +1,12 @@
 # PrintProfit data health
 
-2026-12-11T13:55:03.771504+00:00
+2026-12-12T14:01:09.515094+00:00
 
 ## Attention needed
 - parcelforce: failed; last verified never
 - ups: failed; last verified never
 - fedex: failed; last verified never
-- tiktok: failed; last verified 2026-10-29
+- tiktok: review-required; last verified 2026-10-29
 - facebook: failed; last verified never
 - folksy: review-required; last verified 2026-12-08
 - stripe: review-required; last verified 2026-12-08
