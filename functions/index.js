@@ -218,10 +218,19 @@ exports.getOwnerDashboard=onCall({...callable,cors:adminCors},async request=>{
     if(!response.ok)throw Error('GA4 API status '+response.status);
     return response.json();
    };
-   const [totalResult,dailyResult]=await Promise.allSettled([report(false),report(true)]);
+   const insights=async()=>{
+    const definitions=[['newVsReturning','activeUsers'],['deviceCategory','activeUsers'],['sessionDefaultChannelGroup','sessions'],['pagePath','screenPageViews'],['eventName','eventCount']];
+    const requests=definitions.map(([dimension,metric])=>({dateRanges:[{startDate:days+'daysAgo',endDate:'yesterday'}],dimensions:[{name:dimension}],metrics:[{name:metric}],limit:'12',orderBys:[{metric:{metricName:metric},desc:true}],...(dimension==='eventName'?{dimensionFilter:{filter:{fieldName:'eventName',inListFilter:{values:['calculate_results','calculator_stage_view','project_save','navigation_click','file_selected']}}}}:{})}));
+    const response=await fetch('https://analyticsdata.googleapis.com/v1beta/properties/'+property+':batchRunReports',{method:'POST',signal:AbortSignal.timeout(10000),headers:{Authorization:'Bearer '+access,'Content-Type':'application/json'},body:JSON.stringify({requests})});
+    if(!response.ok)throw Error('GA4 insights status '+response.status);
+    const data=await response.json();
+    const lists=(data.reports||[]).map(r=>(r.rows||[]).map(row=>({label:String(row.dimensionValues?.[0]?.value||''),count:Number(row.metricValues?.[0]?.value||0)})).filter(row=>row.label&&Number.isFinite(row.count)));
+    return {visitorTypes:lists[0]||[],devices:lists[1]||[],channels:lists[2]||[],pages:lists[3]||[],events:(lists[4]||[]).filter(row=>['calculate_results','calculator_stage_view','project_save','navigation_click','file_selected'].includes(row.label))};
+   };
+   const [totalResult,dailyResult,insightResult]=await Promise.allSettled([report(false),report(true),insights()]);
    if(totalResult.status!=='fulfilled')throw totalResult.reason;
    const values=totalResult.value.rows?.[0]?.metricValues||[];
-   traffic={available:true,days,period:'Last '+days+' complete days',visitors:Number(values[0]?.value||0),sessions:Number(values[1]?.value||0),pageViews:Number(values[2]?.value||0),dailyAvailable:dailyResult.status==='fulfilled',daily:dailyResult.status==='fulfilled'?dashboard.parseDailyTraffic(dailyResult.value.rows):[]};
+   traffic={available:true,days,period:'Last '+days+' complete days',visitors:Number(values[0]?.value||0),sessions:Number(values[1]?.value||0),pageViews:Number(values[2]?.value||0),dailyAvailable:dailyResult.status==='fulfilled',daily:dailyResult.status==='fulfilled'?dashboard.parseDailyTraffic(dailyResult.value.rows):[],insightsAvailable:insightResult.status==='fulfilled',insights:insightResult.status==='fulfilled'?insightResult.value:null};
   }catch(error){console.error('Owner dashboard GA4 report unavailable',{message:error?.message});}
  }
  return {asOf:new Date().toISOString(),billing,traffic,affiliate:{available:false,reason:'Affiliate partner reports are not connected yet.'}};
