@@ -88454,6 +88454,146 @@
       "expectedProductTitle": "PA612-CF Filament 10 kg",
       "expectedVariantTitle": "Default Title",
       "imageSourceUrl": "https://uk.elegoo.com/products/pa612-cf-filament-10-kg"
+    },
+    "candidate-07d5cf4fcd59052d8124": {
+      "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
+      "variantId": 54472805810489,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE_2_Pro_2_11_4KGPETG-CF.jpg?v=1789714483",
+      "expectedProductTitle": "Anycubic Kobra X",
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PETG-CF"
+    },
+    "candidate-2c43cdbcf92145a3f8b2": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842376560921,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Brown / White"
+    },
+    "candidate-aad4f539d9a00d3d4f0f": {
+      "priceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle",
+      "variantId": 68454632259903,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/733f3530e122b97668f54f5bae8ab474_ab64fd90-f53d-4d05-a3ae-cc7cc9a3ae35.webp?v=1796968364",
+      "expectedProductTitle": "Personalized Christmas Gift for 3D Printing Lovers – Filament Gift Set with Exclusive STL File",
+      "expectedVariantTitle": "Creative Bundle with STL / Christmas Tree Snow Scene"
+    },
+    "candidate-2dbb6b7c902d9b77ea68": {
+      "priceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle",
+      "variantId": 68454644810047,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/15bb1b8b76e2b82016a6ec91c050006b.png?v=1796968424",
+      "expectedProductTitle": "Personalized Christmas Gift for 3D Printing Lovers – Filament Gift Set with Exclusive STL File",
+      "expectedVariantTitle": "Creative Bundle with STL / Christmas Ball Display Stand"
+    },
+    "candidate-73df83edd5e0c6e02f87": {
+      "priceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle",
+      "variantId": 68454654705983,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/733f3530e122b97668f54f5bae8ab474.webp?v=1796968199",
+      "expectedProductTitle": "Personalized Christmas Gift for 3D Printing Lovers – Filament Gift Set with Exclusive STL File",
+      "expectedVariantTitle": "Creative Bundle with STL / Christmas Snow Cabin Bell"
+    },
+    "candidate-2e73acbead5fcf8453be": {
+      "priceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle",
+      "variantId": 68454690619711,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/733f3530e122b97668f54f5bae8ab474_bdd54ab6-fee8-48eb-a49b-0a434cd29212.webp?v=1796968651",
+      "expectedProductTitle": "Personalized Christmas Gift for 3D Printing Lovers – Filament Gift Set with Exclusive STL File",
+      "expectedVariantTitle": "Creative Bundle with STL / Christmas Wreath Snack Tray"
+    },
+    "candidate-28331aacc818afcd67c2": {
+      "priceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle",
+      "variantId": 68454697042239,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/733f3530e122b97668f54f5bae8ab474_83a437f8-9de9-47f4-8c16-87a7e2e0d05e.webp?v=1796968838",
+      "expectedProductTitle": "Personalized Christmas Gift for 3D Printing Lovers – Filament Gift Set with Exclusive STL File",
+      "expectedVariantTitle": "Creative Bundle with STL / Christmas Reindeer Pavilion"
+    },
+    "candidate-f6126f83153f5d47f03c": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841870754073,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Blue / #White / #Maroon"
+    },
+    "candidate-b1e2ca3aecf102ef430e": {
+      "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
+      "variantId": 53067455398169,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1024PLAMATTE1KG_1.75mm.jpg?v=1796806481",
+      "expectedProductTitle": "PLA Matte - Reusable Spool",
+      "expectedVariantTitle": "Mint Green"
+    },
+    "candidate-1ff4d849a26e22eb95ff": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842376593689,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Brown / Grey"
+    },
+    "candidate-c87f7ff3b9a7d15427d0": {
+      "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
+      "variantId": 54472805843257,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE_2_Pro_2_11_4KGPLA-CF.jpg?v=1789714510",
+      "expectedProductTitle": "Anycubic Kobra X",
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PLA-CF"
+    },
+    "candidate-df357f8ce6d91f258939": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841871147289,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Grey"
+    },
+    "candidate-a08d5f3281b2cd9030d0": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842376626457,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Brown / Blue"
+    },
+    "candidate-19bc6b4aab8ffae8fbc9": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841871180057,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Black"
+    },
+    "candidate-f7bfe00fea91ca9870fd": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842376659225,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Brown / Red"
+    },
+    "candidate-1d92d33efa88a57902ab": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841871212825,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Translucent"
+    },
+    "candidate-d37c6ee0f6167b180f0a": {
+      "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
+      "variantId": 54472805941561,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE_2_Pro_2_11_4KGTPU_745371ec-74d4-4b4e-8d1d-92c7542a2b84.jpg?v=1789714582",
+      "expectedProductTitle": "Anycubic Kobra X",
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG TPU"
+    },
+    "candidate-ce7700629d18b9387585": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842376691993,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Brown / Space Grey"
+    },
+    "candidate-3a466e983c02496e0c88": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841871343897,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Maroon"
+    },
+    "candidate-5823b84d381679e1e409": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842376724761,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Brown / Wood"
     }
   },
   "approvedProductDetails": {},

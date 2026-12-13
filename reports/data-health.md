@@ -1,6 +1,6 @@
 # PrintProfit data health
 
-2026-12-12T14:01:09.515094+00:00
+2026-12-13T11:54:36.098691+00:00
 
 ## Attention needed
 - parcelforce: failed; last verified never
@@ -39,7 +39,7 @@
 | 3DGBIRE | 622 | 619 |
 | Bambu Lab UK | 234 | 234 |
 | Creality UK | 12 | 5 |
-| ELEGOO UK | 3166 | 3054 |
+| ELEGOO UK | 3178 | 3066 |
 | Amazon UK | 0 | 0 |
 | Prusa Research | 0 | 0 |
 | Subliblanks | 6 | 6 |
@@ -47,12 +47,12 @@
 | Additive-X | 13 | 10 |
 | Ooznest | 0 | 0 |
 | 3D FilaPrint | 0 | 0 |
-| Anycubic UK | 817 | 754 |
+| Anycubic UK | 820 | 757 |
 | QIDI UK Store | 123 | 106 |
 | Flashforge UK | 16 | 10 |
 | Sovol UK | 20 | 20 |
 | Snapmaker UK | 1 | 0 |
-| SUNLU UK | 1809 | 423 |
+| SUNLU UK | 1814 | 428 |
 | Polymaker UK | 0 | 0 |
 | eSUN UK | 0 | 0 |
 | 3DQF UK | 0 | 0 |

@@ -1866,5 +1866,13 @@ window.PRINTPROFIT_PRINTER_PRICES={
   "Saturn 4 Ultra 16K Christmas Bundle — #Translucent / #Grey / #Grey": 444.96,
   "Saturn 4 Ultra 16K Christmas Bundle — #Translucent / #Grey / #Black": 444.96,
   "Saturn 4 Ultra 16K Christmas Bundle — #Translucent / #Grey / #Translucent": 444.96,
-  "Anycubic Kobra X — Kobra X (4 Colors) / 4KG PETG": 318.0
+  "Anycubic Kobra X — Kobra X (4 Colors) / 4KG PETG": 318.0,
+  "Anycubic Kobra X — Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PETG-CF": 679.0,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #White / #Maroon": 444.96,
+  "Anycubic Kobra X — Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PLA-CF": 683.0,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Clear Blue / #Grey": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Clear Blue / #Black": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Clear Blue / #Translucent": 444.96,
+  "Anycubic Kobra X — Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG TPU": 679.0,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Clear Blue / #Clear Blue / #Maroon": 444.96
 };
