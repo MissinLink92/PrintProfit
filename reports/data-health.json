@@ -1,13 +1,27 @@
 {
-  "checkedAt": "2026-12-13T11:54:36.098691+00:00",
+  "checkedAt": "2026-12-14T12:23:34.624702+00:00",
   "warnings": [
+    "inpost: failed; last verified 2026-12-06",
+    "royalmail-first: failed; last verified 2026-12-06",
+    "royalmail-second: failed; last verified 2026-12-06",
     "parcelforce: failed; last verified never",
+    "dpd: failed; last verified 2026-12-06",
+    "dhl: failed; last verified 2026-12-06",
     "ups: failed; last verified never",
     "fedex: failed; last verified never",
+    "depop: failed; last verified 2026-12-06",
+    "vinted: review-required; last verified 2026-12-06",
     "tiktok: review-required; last verified 2026-10-29",
     "facebook: failed; last verified never",
     "folksy: review-required; last verified 2026-12-08",
     "stripe: review-required; last verified 2026-12-08",
+    "inpost: verification is older than seven days",
+    "royalmail-first: verification is older than seven days",
+    "royalmail-second: verification is older than seven days",
+    "dpd: verification is older than seven days",
+    "dhl: verification is older than seven days",
+    "depop: verification is older than seven days",
+    "vinted: verification is older than seven days",
     "tiktok: verification is older than seven days",
     "Amazon UK: no active listings",
     "Prusa Research: no active listings",
@@ -96,11 +110,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 3178,
-      "verified": 3066,
+      "listed": 3201,
+      "verified": 3089,
       "categories": {
-        "printer": 1696,
-        "filament": 1086,
+        "printer": 1707,
+        "filament": 1098,
         "resin-material": 345,
         "accessory": 47,
         "equipment": 4
@@ -128,10 +142,10 @@
     },
     {
       "name": "NSE Imports",
-      "listed": 455,
-      "verified": 443,
+      "listed": 487,
+      "verified": 475,
       "categories": {
-        "filament": 403,
+        "filament": 435,
         "printer": 12,
         "equipment": 2,
         "computer": 19,
@@ -160,11 +174,11 @@
     },
     {
       "name": "Anycubic UK",
-      "listed": 820,
-      "verified": 757,
+      "listed": 825,
+      "verified": 762,
       "categories": {
         "filament": 484,
-        "printer": 152,
+        "printer": 157,
         "resin-material": 145,
         "accessory": 39
       }
@@ -243,57 +257,7 @@
       }
     }
   ],
-  "manualVerifications": [
-    {
-      "source": "inpost",
-      "checkedAt": "2026-12-06",
-      "reviewAfter": "2026-12-13",
-      "automaticStatus": "failed",
-      "automaticError": "Cannot read robots.txt: HTTP 403"
-    },
-    {
-      "source": "royalmail-first",
-      "checkedAt": "2026-12-06",
-      "reviewAfter": "2026-12-13",
-      "automaticStatus": "failed",
-      "automaticError": "Cannot read robots.txt: HTTP 403"
-    },
-    {
-      "source": "royalmail-second",
-      "checkedAt": "2026-12-06",
-      "reviewAfter": "2026-12-13",
-      "automaticStatus": "failed",
-      "automaticError": "Cannot read robots.txt: HTTP 403"
-    },
-    {
-      "source": "dpd",
-      "checkedAt": "2026-12-06",
-      "reviewAfter": "2026-12-13",
-      "automaticStatus": "failed",
-      "automaticError": "Source did not provide readable pricing guidance"
-    },
-    {
-      "source": "dhl",
-      "checkedAt": "2026-12-06",
-      "reviewAfter": "2026-12-13",
-      "automaticStatus": "failed",
-      "automaticError": "Source did not provide readable pricing guidance"
-    },
-    {
-      "source": "depop",
-      "checkedAt": "2026-12-06",
-      "reviewAfter": "2026-12-13",
-      "automaticStatus": "failed",
-      "automaticError": "HTTP Error 403: Forbidden"
-    },
-    {
-      "source": "vinted",
-      "checkedAt": "2026-12-06",
-      "reviewAfter": "2026-12-13",
-      "automaticStatus": "review-required",
-      "automaticError": "Zero seller fee guidance changed; keep the previous value for review"
-    }
-  ],
+  "manualVerifications": [],
   "exchangeRates": {
     "date": "2026-12-11",
     "status": "verified",

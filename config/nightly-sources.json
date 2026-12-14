@@ -82403,7 +82403,7 @@
     "candidate-ba750cb0f2588292134d": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-of-sunlu-silk-pla-3d-printer-filament-1-75mm-1kg-2-2lbs",
       "variantId": 68142425178431,
-      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Black_Jade.jpg?v=1794824157",
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/black_jade_da234e74-12d2-450c-b57a-14cbf3f29848.jpg?v=1797238949",
       "expectedProductTitle": "SILK PLA+ Filament 1KG",
       "expectedVariantTitle": "SILK PLA+ Filament 1KG / Silk Black Jade",
       "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-of-sunlu-silk-pla-3d-printer-filament-1-75mm-1kg-2-2lbs"
@@ -88460,140 +88460,580 @@
       "variantId": 54472805810489,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE_2_Pro_2_11_4KGPETG-CF.jpg?v=1789714483",
       "expectedProductTitle": "Anycubic Kobra X",
-      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PETG-CF"
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PETG-CF",
+      "imageSourceUrl": "https://uk.anycubic3d.com/products/kobra-x"
     },
     "candidate-2c43cdbcf92145a3f8b2": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842376560921,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Yellow / Brown / White"
+      "expectedVariantTitle": "Yellow / Brown / White",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-aad4f539d9a00d3d4f0f": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle",
       "variantId": 68454632259903,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/733f3530e122b97668f54f5bae8ab474_ab64fd90-f53d-4d05-a3ae-cc7cc9a3ae35.webp?v=1796968364",
       "expectedProductTitle": "Personalized Christmas Gift for 3D Printing Lovers – Filament Gift Set with Exclusive STL File",
-      "expectedVariantTitle": "Creative Bundle with STL / Christmas Tree Snow Scene"
+      "expectedVariantTitle": "Creative Bundle with STL / Christmas Tree Snow Scene",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle"
     },
     "candidate-2dbb6b7c902d9b77ea68": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle",
       "variantId": 68454644810047,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/15bb1b8b76e2b82016a6ec91c050006b.png?v=1796968424",
       "expectedProductTitle": "Personalized Christmas Gift for 3D Printing Lovers – Filament Gift Set with Exclusive STL File",
-      "expectedVariantTitle": "Creative Bundle with STL / Christmas Ball Display Stand"
+      "expectedVariantTitle": "Creative Bundle with STL / Christmas Ball Display Stand",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle"
     },
     "candidate-73df83edd5e0c6e02f87": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle",
       "variantId": 68454654705983,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/733f3530e122b97668f54f5bae8ab474.webp?v=1796968199",
       "expectedProductTitle": "Personalized Christmas Gift for 3D Printing Lovers – Filament Gift Set with Exclusive STL File",
-      "expectedVariantTitle": "Creative Bundle with STL / Christmas Snow Cabin Bell"
+      "expectedVariantTitle": "Creative Bundle with STL / Christmas Snow Cabin Bell",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle"
     },
     "candidate-2e73acbead5fcf8453be": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle",
       "variantId": 68454690619711,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/733f3530e122b97668f54f5bae8ab474_bdd54ab6-fee8-48eb-a49b-0a434cd29212.webp?v=1796968651",
       "expectedProductTitle": "Personalized Christmas Gift for 3D Printing Lovers – Filament Gift Set with Exclusive STL File",
-      "expectedVariantTitle": "Creative Bundle with STL / Christmas Wreath Snack Tray"
+      "expectedVariantTitle": "Creative Bundle with STL / Christmas Wreath Snack Tray",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle"
     },
     "candidate-28331aacc818afcd67c2": {
       "priceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle",
       "variantId": 68454697042239,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/733f3530e122b97668f54f5bae8ab474_83a437f8-9de9-47f4-8c16-87a7e2e0d05e.webp?v=1796968838",
       "expectedProductTitle": "Personalized Christmas Gift for 3D Printing Lovers – Filament Gift Set with Exclusive STL File",
-      "expectedVariantTitle": "Creative Bundle with STL / Christmas Reindeer Pavilion"
+      "expectedVariantTitle": "Creative Bundle with STL / Christmas Reindeer Pavilion",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/sunlu-creative-gift-filament-bundle"
     },
     "candidate-f6126f83153f5d47f03c": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841870754073,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Blue / #White / #Maroon"
+      "expectedVariantTitle": "#Clear Blue / #White / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-b1e2ca3aecf102ef430e": {
       "priceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool",
       "variantId": 53067455398169,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/50.203.1024PLAMATTE1KG_1.75mm.jpg?v=1796806481",
       "expectedProductTitle": "PLA Matte - Reusable Spool",
-      "expectedVariantTitle": "Mint Green"
+      "expectedVariantTitle": "Mint Green",
+      "imageSourceUrl": "https://uk.elegoo.com/products/pla-matte-reusable-spool"
     },
     "candidate-1ff4d849a26e22eb95ff": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842376593689,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Yellow / Brown / Grey"
+      "expectedVariantTitle": "Yellow / Brown / Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-c87f7ff3b9a7d15427d0": {
       "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
       "variantId": 54472805843257,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE_2_Pro_2_11_4KGPLA-CF.jpg?v=1789714510",
       "expectedProductTitle": "Anycubic Kobra X",
-      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PLA-CF"
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PLA-CF",
+      "imageSourceUrl": "https://uk.anycubic3d.com/products/kobra-x"
     },
     "candidate-df357f8ce6d91f258939": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841871147289,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Grey"
+      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-a08d5f3281b2cd9030d0": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842376626457,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Yellow / Brown / Blue"
+      "expectedVariantTitle": "Yellow / Brown / Blue",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-19bc6b4aab8ffae8fbc9": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841871180057,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Black"
+      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-f7bfe00fea91ca9870fd": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842376659225,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Yellow / Brown / Red"
+      "expectedVariantTitle": "Yellow / Brown / Red",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-1d92d33efa88a57902ab": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841871212825,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Translucent"
+      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Translucent",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-d37c6ee0f6167b180f0a": {
       "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
       "variantId": 54472805941561,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE_2_Pro_2_11_4KGTPU_745371ec-74d4-4b4e-8d1d-92c7542a2b84.jpg?v=1789714582",
       "expectedProductTitle": "Anycubic Kobra X",
-      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG TPU"
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG TPU",
+      "imageSourceUrl": "https://uk.anycubic3d.com/products/kobra-x"
     },
     "candidate-ce7700629d18b9387585": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842376691993,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Yellow / Brown / Space Grey"
+      "expectedVariantTitle": "Yellow / Brown / Space Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-3a466e983c02496e0c88": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841871343897,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Maroon"
+      "expectedVariantTitle": "#Clear Blue / #Clear Blue / #Maroon",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-5823b84d381679e1e409": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842376724761,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Yellow / Brown / Wood"
+      "expectedVariantTitle": "Yellow / Brown / Wood",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
+    },
+    "candidate-c05f14a6a431a2ffa0f9": {
+      "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
+      "variantId": 54472805777721,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE_2_Pro_2_11_4KG_PLA.jpg?v=1789714455",
+      "expectedProductTitle": "Anycubic Kobra X",
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PLA High Speed"
+    },
+    "candidate-f114611730000b8f77a0": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133758808450,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/24-S9ac6617b67464a529c7d19dc4bbd8c96B_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "Black"
+    },
+    "candidate-9ca3e6f5097b4bb8ad6e": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842376986905,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Purple / Wood"
+    },
+    "candidate-172426c64f3cd2335cd3": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-refill-5x1kg-spool-free-filament",
+      "variantId": 57133891649922,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/14-S586acf4fae2c44aa870c5e5a1cb67e89M_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA REFILL 5x1kg: High Quality 3D Printer PLA Spool Free Filament",
+      "expectedVariantTitle": "Black"
+    },
+    "candidate-26718567b48f7f9ff3b0": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-plus-refill-5x1kg-high-quality-3d-printer-pla-spool-free-filament",
+      "variantId": 57134246297986,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/12-S4970677e9fe24e58b48b78d9863985b2U_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA PLUS REFILL 5x1kg: High Quality 3D Printer PLA+ Spool Free Filament",
+      "expectedVariantTitle": "Black"
+    },
+    "candidate-42cc932cbebb7fdc72a3": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133760414082,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/13-S55b72fd26a824d4fb667be559223ea15B_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "Grey"
+    },
+    "candidate-7718500df8e7f83a29d3": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-refill-5x1kg-spool-free-filament",
+      "variantId": 57133891682690,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/20-S73f7697632854a75bfc4d26bc0a1f897e_1501_1501.webp?v=1797160541",
+      "expectedProductTitle": "SUNLU PLA REFILL 5x1kg: High Quality 3D Printer PLA Spool Free Filament",
+      "expectedVariantTitle": "Grey"
+    },
+    "candidate-364d18c5259ce22e2d7b": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-plus-refill-5x1kg-high-quality-3d-printer-pla-spool-free-filament",
+      "variantId": 57134246330754,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/06-S266aafe413a74628ba0c662512e721aeb_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA PLUS REFILL 5x1kg: High Quality 3D Printer PLA+ Spool Free Filament",
+      "expectedVariantTitle": "Grey"
+    },
+    "candidate-14fedd8eee5c0b376ecc": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841872228633,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Blue / #Grey / #Maroon"
+    },
+    "candidate-ef12cd928cf92d71f0a6": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133761036674,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/10-S44cb38fd06f04773bf36fa1c35052895Z_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "Green"
+    },
+    "candidate-9291990a58180d34eee2": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-refill-5x1kg-spool-free-filament",
+      "variantId": 57133891846530,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/07-S30ab775847274feca1915d97fa5a81dcy_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA REFILL 5x1kg: High Quality 3D Printer PLA Spool Free Filament",
+      "expectedVariantTitle": "White"
+    },
+    "candidate-333d69458e6a09d9650a": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-plus-refill-5x1kg-high-quality-3d-printer-pla-spool-free-filament",
+      "variantId": 57134246363522,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/16-S5d27cff42faf436c8b40a18c2b9ee08ft_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA PLUS REFILL 5x1kg: High Quality 3D Printer PLA+ Spool Free Filament",
+      "expectedVariantTitle": "White"
+    },
+    "candidate-7c7b07bc7e2832a20fd5": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133769359746,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/28-Se043eda050a94bbb9371124536ce85c8v_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "Klein Blue"
+    },
+    "candidate-fef67ff9c7f08e8920d9": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-refill-5x1kg-spool-free-filament",
+      "variantId": 57133891912066,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/15-S590b0d3278204fce8225ab9af15dbe70i_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA REFILL 5x1kg: High Quality 3D Printer PLA Spool Free Filament",
+      "expectedVariantTitle": "3x Black, 2x White"
+    },
+    "candidate-340e594a1773f9edec14": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-plus-refill-5x1kg-high-quality-3d-printer-pla-spool-free-filament",
+      "variantId": 57134246396290,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/26-Sbb8fbe249bec46b7a2caafc2754afcd1q_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA PLUS REFILL 5x1kg: High Quality 3D Printer PLA+ Spool Free Filament",
+      "expectedVariantTitle": "3x Black, 2x White"
+    },
+    "candidate-222206f60f09011ed678": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133772112258,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/25-Sa3913c2245684352a6fb39788cf41767K_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "Orange"
+    },
+    "candidate-bef1b73b8b8b38c3b382": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-refill-5x1kg-spool-free-filament",
+      "variantId": 57133891944834,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/32-Sfcb00a885bdf4851ad985184d4895c87P_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA REFILL 5x1kg: High Quality 3D Printer PLA Spool Free Filament",
+      "expectedVariantTitle": "2x Black, 2x White, 1x Grey"
+    },
+    "candidate-a5bc5672da00d5f457a2": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-plus-refill-5x1kg-high-quality-3d-printer-pla-spool-free-filament",
+      "variantId": 57134246461826,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/23-S8b2e74fa704d4a53a520e3bb28cc0440T_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA PLUS REFILL 5x1kg: High Quality 3D Printer PLA+ Spool Free Filament",
+      "expectedVariantTitle": "3x Grey, 2x White"
+    },
+    "candidate-65f035db38da15447a09": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133772145026,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/19-S678287aa8b0e4ae7918fa1482d02dcfci_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "Red"
+    },
+    "candidate-6b22640bac137e48051b": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-refill-5x1kg-spool-free-filament",
+      "variantId": 57133892010370,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/11-S492b607d7d14467284039e91c58fc431C_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA REFILL 5x1kg: High Quality 3D Printer PLA Spool Free Filament",
+      "expectedVariantTitle": "3x Grey, 2x White"
+    },
+    "candidate-d9cb13da0a74a46d08af": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-plus-refill-5x1kg-high-quality-3d-printer-pla-spool-free-filament",
+      "variantId": 57134248788354,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/05-S17b9d8d9abcc4cc19fb91f401f0857act_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA PLUS REFILL 5x1kg: High Quality 3D Printer PLA+ Spool Free Filament",
+      "expectedVariantTitle": "Klein Blue"
+    },
+    "candidate-d5023ea60825d0ebf351": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133773947266,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/09-S41ad8985de8d423d92d5ba550526c465Q_1501_1501.webp?v=1797160541",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "White"
+    },
+    "candidate-b9386c1673a7ed6a797b": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-refill-5x1kg-spool-free-filament",
+      "variantId": 57134231716226,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/21-S7b07b210cdb44043a3954883fb56daa3d_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA REFILL 5x1kg: High Quality 3D Printer PLA Spool Free Filament",
+      "expectedVariantTitle": "3x Grey, 2x Black"
+    },
+    "candidate-a45d9ac69b2f72d612a5": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-plus-refill-5x1kg-high-quality-3d-printer-pla-spool-free-filament",
+      "variantId": 57134249476482,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/08-S3ae6c8a9d8f14cce82328304a93c6c16a_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA PLUS REFILL 5x1kg: High Quality 3D Printer PLA+ Spool Free Filament",
+      "expectedVariantTitle": "Red"
+    },
+    "candidate-17fd702d4c9b88d338d0": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842377052441,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Translucent / Black"
+    },
+    "candidate-06726b18d13ef9d90367": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133774995842,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/22-S7f0e478f7e714b6f9a612c36bdb4c8bfG_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "Yellow"
+    },
+    "candidate-68822c6249ee903b2842": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-plus-refill-5x1kg-high-quality-3d-printer-pla-spool-free-filament",
+      "variantId": 57134252163458,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/03-S0f57573c954e46a1ae0919e6f624fa2dt_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA PLUS REFILL 5x1kg: High Quality 3D Printer PLA+ Spool Free Filament",
+      "expectedVariantTitle": "2x Grey, 2x Black, 1x White"
+    },
+    "candidate-72850ded6e992f205e2c": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133778829698,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/01-S0da584bbc7884b9cb4a1c42c2dfe6c71p_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "3x Black, 2x White"
+    },
+    "candidate-d9295bf4677b7e657d92": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-pla-plus-refill-5x1kg-high-quality-3d-printer-pla-spool-free-filament",
+      "variantId": 57134254162306,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/18-S62448322f8f74540bc55540f4bd19636p_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PLA PLUS REFILL 5x1kg: High Quality 3D Printer PLA+ Spool Free Filament",
+      "expectedVariantTitle": "1 each Klein Blue, Red, Grey, White, Black"
+    },
+    "candidate-17524819c273c949cac8": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133781549442,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/31-Sf4ff0f224f8342e09939233ecd23bd52r_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "2x Black, 2x White, 1x Grey"
+    },
+    "candidate-cf8b6ce9fa13462df32c": {
+      "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
+      "variantId": 54472806039865,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE2Pro_4_19_4KGPETG.jpg?v=1788773020",
+      "expectedProductTitle": "Anycubic Kobra X",
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*3 (19 Colors) / 4KG PETG"
+    },
+    "candidate-d534c1c49153ab847001": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841872916761,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Blue / #White / #Grey"
+    },
+    "candidate-307a7e62ba06fddb53f8": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133784400258,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/04-S1647fa143873419094479eac6fc43e4fI_1501_1501.webp?v=1797160541",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "3x Black, 2x Grey"
+    },
+    "candidate-1dd68080fd5d1b65f055": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133785842050,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/17-S6178d97a6b964041bef7816857b959b77_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "3x Grey, 2x White"
+    },
+    "candidate-c6765304dcb409827caf": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133789348226,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/02-S0e235795872a435fa53d3a08bc86a041O_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "1 each White, Klein Blue, Yellow, Orange, Red"
+    },
+    "candidate-a78d8d03be699dab00f2": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133789806978,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/29-Se3c5b5d4a0074b8c8672565a31bb5c85A_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "1 each White, Orange, Yellow, Klein Blue, Green"
+    },
+    "candidate-a961f693f0bcef1a5db3": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842377085209,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Translucent / White"
+    },
+    "candidate-4c933790b01bf11c64e1": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133790626178,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/30-Sf496e360113342f892eba0f53a6a29b7N_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "1 each Klein Blue, Red, Grey, White, Black"
+    },
+    "candidate-2343fec7e1c41bff3942": {
+      "priceUrl": "https://nseimports.co.uk/products/sunlu-petg-refill-5x1kg-spool-free-filament",
+      "variantId": 57133790724482,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0294/6803/3098/files/27-Scc5bbbd950d84231bfda2f78fc105142C_1501_1501.webp?v=1797160540",
+      "expectedProductTitle": "SUNLU PETG REFILL 5x1kg: High Quality 3D Printer PETG Spool Free Filament",
+      "expectedVariantTitle": "1 each Orange, Red, Yellow, Klein Blue, Green"
+    },
+    "candidate-2081a7f2fe469149c48e": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841872949529,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Blue / #White / #Black"
+    },
+    "candidate-870152c11bbb1ae2f5ae": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842377117977,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Translucent / Grey"
+    },
+    "candidate-6f91c704976b55a8d9fd": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841872982297,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Blue / #White / #Translucent"
+    },
+    "candidate-659da43fd69452cd7c2b": {
+      "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
+      "variantId": 54472806105401,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE2Pro_4_19_4KGPETG.jpg?v=1788773020",
+      "expectedProductTitle": "Anycubic Kobra X",
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*3 (19 Colors) / 4KG PETG-CF"
+    },
+    "candidate-fe500b854a3333e5cd70": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842377150745,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Translucent / Blue"
+    },
+    "candidate-264a50fd6abf0b70f96e": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841873113369,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Blue / #White / #Maroon"
+    },
+    "candidate-793a28e29a86772845f5": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842377183513,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Translucent / Red"
+    },
+    "candidate-5539811a90d837708f0e": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841873506585,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Blue / #Clear Blue / #Grey"
+    },
+    "candidate-81fd88c3e278c04b324e": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842377216281,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Translucent / Space Grey"
+    },
+    "candidate-51c4ce2fd799229f4a2e": {
+      "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
+      "variantId": 54472806138169,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE2Pro_4_19_4KGPETG-CF.jpg?v=1788773020",
+      "expectedProductTitle": "Anycubic Kobra X",
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*3 (19 Colors) / 4KG PLA-CF"
+    },
+    "candidate-da3bf3344a8083c4c357": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841873539353,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Blue / #Clear Blue / #Black"
+    },
+    "candidate-9e741497180bdb39105d": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842377249049,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Translucent / Wood"
+    },
+    "candidate-8a34eea10a19c9110fae": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841873572121,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Blue / #Clear Blue / #Translucent"
+    },
+    "candidate-f84e4a7f40285cc968b5": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842377314585,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Sky Blue / Black"
+    },
+    "candidate-e614010d4945bd81d9f5": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841873703193,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Blue / #Clear Blue / #Maroon"
+    },
+    "candidate-8c2f2bccc6ec70758dce": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842377347353,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Sky Blue / White"
+    },
+    "candidate-910c7f1231891d26677d": {
+      "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
+      "variantId": 54472806236473,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE_2_Pro_4_19_4KGTPU_f02823c9-4411-47ad-80be-f3bc25d56675.jpg?v=1789714790",
+      "expectedProductTitle": "Anycubic Kobra X",
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*3 (19 Colors) / 4KG TPU"
+    },
+    "candidate-324d7a55165d38d0849d": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841874096409,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Blue / #Smoky Black / #Grey"
+    },
+    "candidate-ac7c2256a53f15913260": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842377380121,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Sky Blue / Grey"
+    },
+    "candidate-ddff774abf66a7eb52fc": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841874129177,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Blue / #Smoky Black / #Black"
+    },
+    "candidate-f21ae73fff98b28e5ab9": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842377412889,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Orange / Sky Blue / Blue"
     }
   },
   "approvedProductDetails": {},
