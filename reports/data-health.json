@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-15T18:26:55.879899+00:00",
+  "checkedAt": "2026-12-16T11:17:46.509044+00:00",
   "warnings": [
     "inpost: failed; last verified 2026-12-06",
     "royalmail-first: failed; last verified 2026-12-06",
@@ -23,6 +23,8 @@
     "depop: verification is older than seven days",
     "vinted: verification is older than seven days",
     "tiktok: verification is older than seven days",
+    "folksy: verification is older than seven days",
+    "stripe: verification is older than seven days",
     "Amazon UK: no active listings",
     "Prusa Research: no active listings",
     "Ooznest: no active listings",
@@ -80,10 +82,10 @@
     },
     {
       "name": "3DGBIRE",
-      "listed": 622,
-      "verified": 619,
+      "listed": 621,
+      "verified": 618,
       "categories": {
-        "filament": 529,
+        "filament": 528,
         "printer": 42,
         "resin-material": 46,
         "equipment": 3,
@@ -110,11 +112,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 3225,
-      "verified": 3113,
+      "listed": 3248,
+      "verified": 3136,
       "categories": {
-        "printer": 1719,
-        "filament": 1110,
+        "printer": 1730,
+        "filament": 1122,
         "resin-material": 345,
         "accessory": 47,
         "equipment": 4
@@ -142,10 +144,10 @@
     },
     {
       "name": "NSE Imports",
-      "listed": 487,
-      "verified": 475,
+      "listed": 484,
+      "verified": 472,
       "categories": {
-        "filament": 435,
+        "filament": 432,
         "printer": 12,
         "equipment": 2,
         "computer": 19,
@@ -174,11 +176,11 @@
     },
     {
       "name": "Anycubic UK",
-      "listed": 830,
-      "verified": 767,
+      "listed": 835,
+      "verified": 772,
       "categories": {
-        "filament": 485,
-        "printer": 161,
+        "filament": 486,
+        "printer": 165,
         "resin-material": 145,
         "accessory": 39
       }
@@ -194,11 +196,11 @@
     },
     {
       "name": "Flashforge UK",
-      "listed": 16,
+      "listed": 21,
       "verified": 10,
       "categories": {
         "printer": 6,
-        "filament": 10
+        "filament": 15
       }
     },
     {

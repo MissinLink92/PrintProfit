@@ -1,6 +1,6 @@
 # PrintProfit data health
 
-2026-12-15T18:26:55.879899+00:00
+2026-12-16T11:17:46.509044+00:00
 
 ## Attention needed
 - inpost: failed; last verified 2026-12-06
@@ -25,6 +25,8 @@
 - depop: verification is older than seven days
 - vinted: verification is older than seven days
 - tiktok: verification is older than seven days
+- folksy: verification is older than seven days
+- stripe: verification is older than seven days
 - Amazon UK: no active listings
 - Prusa Research: no active listings
 - Ooznest: no active listings
@@ -50,20 +52,20 @@
 | 3D Prima UK | 17 | 11 |
 | 123-3D UK | 1744 | 1655 |
 | iDig3Dprinting | 4 | 1 |
-| 3DGBIRE | 622 | 619 |
+| 3DGBIRE | 621 | 618 |
 | Bambu Lab UK | 234 | 234 |
 | Creality UK | 12 | 5 |
-| ELEGOO UK | 3225 | 3113 |
+| ELEGOO UK | 3248 | 3136 |
 | Amazon UK | 0 | 0 |
 | Prusa Research | 0 | 0 |
 | Subliblanks | 6 | 6 |
-| NSE Imports | 487 | 475 |
+| NSE Imports | 484 | 472 |
 | Additive-X | 13 | 10 |
 | Ooznest | 0 | 0 |
 | 3D FilaPrint | 0 | 0 |
-| Anycubic UK | 830 | 767 |
+| Anycubic UK | 835 | 772 |
 | QIDI UK Store | 123 | 106 |
-| Flashforge UK | 16 | 10 |
+| Flashforge UK | 21 | 10 |
 | Sovol UK | 20 | 20 |
 | Snapmaker UK | 1 | 0 |
 | SUNLU UK | 1814 | 428 |
