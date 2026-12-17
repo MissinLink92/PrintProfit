@@ -1,6 +1,6 @@
 # PrintProfit data health
 
-2026-12-16T11:17:46.509044+00:00
+2026-12-17T04:58:47.645743+00:00
 
 ## Attention needed
 - inpost: failed; last verified 2026-12-06
@@ -52,10 +52,10 @@
 | 3D Prima UK | 17 | 11 |
 | 123-3D UK | 1744 | 1655 |
 | iDig3Dprinting | 4 | 1 |
-| 3DGBIRE | 621 | 618 |
+| 3DGBIRE | 620 | 617 |
 | Bambu Lab UK | 234 | 234 |
 | Creality UK | 12 | 5 |
-| ELEGOO UK | 3248 | 3136 |
+| ELEGOO UK | 3249 | 3137 |
 | Amazon UK | 0 | 0 |
 | Prusa Research | 0 | 0 |
 | Subliblanks | 6 | 6 |
@@ -63,12 +63,12 @@
 | Additive-X | 13 | 10 |
 | Ooznest | 0 | 0 |
 | 3D FilaPrint | 0 | 0 |
-| Anycubic UK | 835 | 772 |
+| Anycubic UK | 835 | 776 |
 | QIDI UK Store | 123 | 106 |
 | Flashforge UK | 21 | 10 |
 | Sovol UK | 20 | 20 |
 | Snapmaker UK | 1 | 0 |
-| SUNLU UK | 1814 | 428 |
+| SUNLU UK | 1816 | 430 |
 | Polymaker UK | 0 | 0 |
 | eSUN UK | 0 | 0 |
 | 3DQF UK | 0 | 0 |
