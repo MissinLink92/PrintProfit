@@ -89635,7 +89635,8 @@
       "variantId": 68842367516953,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Grey / Brown / Space Grey"
+      "expectedVariantTitle": "Grey / Brown / Space Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-f6e2ae74f651264f7859": {
       "priceUrl": "https://uk.store.sunlu.com/products/moq-3-rolls-sunlu-pla-transparent-color-collection-transparent-rainbow-transparent-series-1-75mm-1kg",
@@ -89643,6 +89644,34 @@
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_transparent_blue_0933d58d-d50d-493a-acfc-8e354bff9f2f.jpg?v=1782114203",
       "expectedProductTitle": "SUNLU PLA Transparent Color Collection, Transparent Rainbow & Transparent Series 1.75mm 1KG",
       "expectedVariantTitle": "PLA Transparent / PLA+(PLA Plus) Transparent Series / Transparent Blue"
+    },
+    "candidate-f5174a1d150fc525b551": {
+      "priceUrl": "https://uk.store.sunlu.com/products/moq-3-rolls-sunlu-pla-transparent-color-collection-transparent-rainbow-transparent-series-1-75mm-1kg",
+      "variantId": 68551014678847,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Transparent_Red.jpg?v=1778230981",
+      "expectedProductTitle": "SUNLU PLA Transparent Color Collection, Transparent Rainbow & Transparent Series 1.75mm 1KG",
+      "expectedVariantTitle": "Transparent Series / PLA+(PLA Plus) Transparent / Transparent Red"
+    },
+    "candidate-847c399b9b118a1703c1": {
+      "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
+      "variantId": 68551694287167,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Black.jpg?v=1778232706",
+      "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Black"
+    },
+    "candidate-f6d51c6c4788254f6cfc": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842367975705,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "White / Translucent / Blue"
+    },
+    "candidate-7d7515fdafec07e399f3": {
+      "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-of-pla-pla-plus-3d-filaments-1kg-2-2lbs-fit-most-of-fdm-printer",
+      "variantId": 68553884664127,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/magenta_d2971d6a-25cb-4063-ad18-18a607c2a632.jpg?v=1797500660",
+      "expectedProductTitle": "PLA Filament 1KG",
+      "expectedVariantTitle": "PLA / PLA / Magenta"
     }
   },
   "approvedProductDetails": {},

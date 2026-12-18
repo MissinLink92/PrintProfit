@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-17T04:58:47.645743+00:00",
+  "checkedAt": "2026-12-18T04:18:54.489634+00:00",
   "warnings": [
     "inpost: failed; last verified 2026-12-06",
     "royalmail-first: failed; last verified 2026-12-06",
@@ -112,11 +112,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 3249,
-      "verified": 3137,
+      "listed": 3250,
+      "verified": 3138,
       "categories": {
         "printer": 1730,
-        "filament": 1123,
+        "filament": 1124,
         "resin-material": 345,
         "accessory": 47,
         "equipment": 4
@@ -222,10 +222,10 @@
     },
     {
       "name": "SUNLU UK",
-      "listed": 1816,
-      "verified": 430,
+      "listed": 1815,
+      "verified": 424,
       "categories": {
-        "filament": 1565,
+        "filament": 1564,
         "resin-material": 162,
         "accessory": 78,
         "equipment": 11
@@ -261,7 +261,7 @@
   ],
   "manualVerifications": [],
   "exchangeRates": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "status": "verified",
     "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
