@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-18T04:18:54.489634+00:00",
+  "checkedAt": "2026-12-19T04:13:52.460058+00:00",
   "warnings": [
     "inpost: failed; last verified 2026-12-06",
     "royalmail-first: failed; last verified 2026-12-06",
@@ -261,7 +261,7 @@
   ],
   "manualVerifications": [],
   "exchangeRates": {
-    "date": "2026-12-17",
+    "date": "2026-12-18",
     "status": "verified",
     "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
