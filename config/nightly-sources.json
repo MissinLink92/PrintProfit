@@ -89682,462 +89682,703 @@
       "variantId": 54472805646649,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE_2_Pro_4KGTPU_129fe4c0-86fd-4c9e-b402-beb692485408.jpg?v=1789714389",
       "expectedProductTitle": "Anycubic Kobra X",
-      "expectedVariantTitle": "Kobra X Combo (7 Colors) / 4KG TPU"
+      "expectedVariantTitle": "Kobra X Combo (7 Colors) / 4KG TPU",
+      "imageSourceUrl": "https://uk.anycubic3d.com/products/kobra-x"
     },
     "candidate-882fe82d355268bba11c": {
       "priceUrl": "https://uk.elegoo.com/products/elegoo-abs-like-resin-v-3-0",
       "variantId": 69371882668313,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/1KG_39481b9a-b1a2-41b6-87f6-e5a395fe5f60.jpg?v=1797583184",
       "expectedProductTitle": "ABS-Like Resin V3.0",
-      "expectedVariantTitle": "1 kg / #Smoky Black"
+      "expectedVariantTitle": "1 kg / #Smoky Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/elegoo-abs-like-resin-v-3-0"
     },
     "candidate-cee806d6407cc7332ec5": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842370433305,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Black / Sea Green / Wood"
+      "expectedVariantTitle": "Black / Sea Green / Wood",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-65cd9a106fefb60c4a58": {
       "priceUrl": "https://uk.store.sunlu.com/products/moq-3-rolls-sunlu-pla-transparent-color-collection-transparent-rainbow-transparent-series-1-75mm-1kg",
       "variantId": 68551008747839,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Transparent_Green.webp?v=1791447132",
       "expectedProductTitle": "SUNLU PLA Transparent Color Collection, Transparent Rainbow & Transparent Series 1.75mm 1KG",
-      "expectedVariantTitle": "Transparent Series / PLA+(PLA Plus) Transparent / Transparent Green"
+      "expectedVariantTitle": "Transparent Series / PLA+(PLA Plus) Transparent / Transparent Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/moq-3-rolls-sunlu-pla-transparent-color-collection-transparent-rainbow-transparent-series-1-75mm-1kg"
     },
     "candidate-fc3fb21c92de1f2cadc4": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694319935,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Grey.jpg?v=1778232711",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Grey"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Grey",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-9543d346911f6dc82d96": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-of-pla-pla-plus-3d-filaments-1kg-2-2lbs-fit-most-of-fdm-printer",
       "variantId": 68553919234367,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/3285ddee617eb2e8bc998712da4ac8c4.jpg?v=1797500836",
       "expectedProductTitle": "PLA Filament 1KG",
-      "expectedVariantTitle": "PLA / PLA Pastel 1KG / Nude Pink"
+      "expectedVariantTitle": "PLA / PLA Pastel 1KG / Nude Pink",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-of-pla-pla-plus-3d-filaments-1kg-2-2lbs-fit-most-of-fdm-printer"
     },
     "candidate-052d16eacde93876c5dc": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694385471,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Cherry_Red.jpg?v=1778232701",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Red"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Red",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-f2520f9a1c8ccc52727f": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-of-pla-pla-plus-3d-filaments-1kg-2-2lbs-fit-most-of-fdm-printer",
       "variantId": 68553916318015,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/09adce0802d37688bd3d10fc500428c0.jpg?v=1797500836",
       "expectedProductTitle": "PLA Filament 1KG",
-      "expectedVariantTitle": "PLA / PLA Pastel 1KG / Cream Yellow"
+      "expectedVariantTitle": "PLA / PLA Pastel 1KG / Cream Yellow",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-of-pla-pla-plus-3d-filaments-1kg-2-2lbs-fit-most-of-fdm-printer"
     },
     "candidate-80341145ef629c967def": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694352703,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Green.jpg?v=1778232710",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Green"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-85bcf3cb24d6b18e405a": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-of-pla-pla-plus-3d-filaments-1kg-2-2lbs-fit-most-of-fdm-printer",
       "variantId": 68553950724415,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/bc1c912b64c066d06fd795fee51d877b.jpg?v=1797500836",
       "expectedProductTitle": "PLA Filament 1KG",
-      "expectedVariantTitle": "PLA / PLA Pastel 1KG / Lilac"
+      "expectedVariantTitle": "PLA / PLA Pastel 1KG / Lilac",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-of-pla-pla-plus-3d-filaments-1kg-2-2lbs-fit-most-of-fdm-printer"
     },
     "candidate-51c6468e9f917f3d10e2": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694745919,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Olive_Green_d8d0cd54-b73d-44ca-85df-04ef1841ebd4.jpg?v=1793095527",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Olive Green"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Olive Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-75c9c22b90ce6005d2fa": {
       "priceUrl": "https://uk.store.sunlu.com/products/over-3kg-of-pla-pla-plus-3d-filaments-1kg-2-2lbs-fit-most-of-fdm-printer",
       "variantId": 68553983885631,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/1a4e6117945a88eee653be8ba9507978.jpg?v=1797501292",
       "expectedProductTitle": "PLA Filament 1KG",
-      "expectedVariantTitle": "PLA / PLA Vibrant / Plum Purple"
+      "expectedVariantTitle": "PLA / PLA Vibrant / Plum Purple",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/over-3kg-of-pla-pla-plus-3d-filaments-1kg-2-2lbs-fit-most-of-fdm-printer"
     },
     "candidate-01d5587dcd016df3432c": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694451007,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/bone_white_27c8e9a3-ac73-4e84-9b25-ac31639ce670.jpg?v=1791445758",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Bone White"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Bone White",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-aa144b58a0315393fc8d": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694549311,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Coffee_Brown.jpg?v=1778232708",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Coffee Brown"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Coffee Brown",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-9d0830ed39822fc32a08": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841866428697,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Translucent / #Clear Blue / #Grey"
+      "expectedVariantTitle": "#Translucent / #Clear Blue / #Grey",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-8f69b562bb41486084e1": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694647615,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/sunny_orange_dfa25703-ecea-43d6-b996-c98b1bacd96c.jpg?v=1791445300",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Sunny Orange"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Sunny Orange",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-ed097376f3eaa448fc25": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694418239,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Klein_Blue.jpg?v=1778232711",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Klein Blue"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Klein Blue",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-aab1306e684b44870376": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694582079,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Chocolate.jpg?v=1778232700",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Chocolate"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Chocolate",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-20e4415d710f01d15703": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694909759,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Ceramic_White.jpg?v=1778232706",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Ceramic White"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Ceramic White",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-8b1d58da792ada1f2003": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694811455,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Cherry_Red.jpg?v=1778232701",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Cherry Red"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Cherry Red",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-9b631f51c75e51288e56": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694844223,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Lemon_Yellow.jpg?v=1778232699",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Lemon Yellow"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Lemon Yellow",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-4f6df3c246ec69ee5ba3": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694680383,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Mint_Green.jpg?v=1778232701",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Mint Green"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Mint Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-945456b594e02b8efe9c": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694876991,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_PLUS_Sakura_Pink.jpg?v=1778231371",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Sakura Pink"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Sakura Pink",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-5669b5fa0bca7faef57c": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551695040831,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/klein_blue.jpg?v=1791447777",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Sky Blue"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Sky Blue",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-9ad31861497103d2d72e": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694778687,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PETG_Transparent_White.jpg?v=1778232700",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Transparent"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Transparent",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-ed578c3b831540c46571": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694614847,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Lavender_Purple_983a1a3b-65ea-4b4f-bf10-b88865b19ab0.jpg?v=1793095242",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Lavender Purple"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Lavender Purple",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-a6ef2fb4967e467c6c21": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694975295,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_PLUS_V2_Cyan.jpg?v=1778232054",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Cyan"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Cyan",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-8072f32fa7e8650a7926": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694483775,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/oak_1353b441-b903-4116-9ccb-da3035a8e371.jpg?v=1791445758",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Oak"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Oak",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-26687016fba027a21227": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694942527,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_PLUS_V2_Roasted_Chestnut.jpg?v=1778232055",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Roasted Chestnut"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Roasted Chestnut",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-3d13b318da0ed9718735": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694516543,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/yellow_f00038d5-2a33-4e15-b7d2-445fb357106b.jpg?v=1791445479",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Yellow"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Yellow",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-0140131e1e82865ad6ed": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551694713151,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Magenta_cdad7f5e-6aa1-4220-8083-7435c2bcd900.jpg?v=1793095243",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Magenta"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Magenta",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-57f4cc6dc8e571de75ac": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551491846463,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_PLUS_V2_Midnight_Black.jpg?v=1778232055",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / DLZ-UK-SL-PETG-MN-RF-1KG"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / DLZ-UK-SL-PETG-MN-RF-1KG",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-af1023321b08c7580a90": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551695008063,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Skin.jpg?v=1778230639",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Beige"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PETG Refill 1KG / Beige",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-21498f0c8661683da680": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433847103,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/white_93745717-5df4-4937-89e8-b02476edb597.jpg?v=1791447613",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / White"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / White",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-bbab6886e692bd11a0c0": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433486655,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/grey_8828a2a3-33c2-413b-bda6-3e0d7c66fd42.jpg?v=1791447665",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Grey"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Grey",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-45ae3d915fdad4acd665": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433519423,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/red_a6b66278-022e-4a7c-8f98-84bf7b209736.jpg?v=1791447777",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Red"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Red",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-12544d2738a6023e8911": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433814335,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Olive_Green_d8d0cd54-b73d-44ca-85df-04ef1841ebd4.jpg?v=1793095527",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Olive Green"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Olive Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-dcb6d9d58497118f8955": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433584959,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/bone_white.jpg?v=1791445300",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Bone White"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Bone White",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-8ecea65b780dac53e73b": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433683263,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Coffee_Brown_b372abe6-782e-45ec-8f5f-a36d7487b7f1.jpg?v=1793095242",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Coffee Brown"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Coffee Brown",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-93f2f00da388a04a571c": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433748799,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/sunny_orange_dfa25703-ecea-43d6-b996-c98b1bacd96c.jpg?v=1791445300",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Sunny Orange"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Sunny Orange",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-eabee744b2fe85c59cd3": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433552191,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/klein_blue.jpg?v=1791447777",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Klein Blue"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Klein Blue",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-fb0bfc80b59a658e294b": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433912639,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Ceramic_White_07618488-c90d-4d54-87c4-7eab721d1d1b.jpg?v=1793095242",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Ceramic White"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Ceramic White",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-5bc9627f63fd97c708b9": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433421119,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/black_10f6ecda-301c-4518-9f66-c5154b6efdf2.jpg?v=1791447665",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / PLA Black"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / PLA Black",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-e928a4075cf2fd396c27": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433453887,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Roasted_Chestnut_be4b3551-4b3b-4746-9fee-44958b335c59.jpg?v=1793095242",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Roasted Chestnut Black"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Roasted Chestnut Black",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-dc9a5516c6b11ce2ee99": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551434010943,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Orange_Juice_New_Transparent_PLA.jpg?v=1779934962",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Orange Juice"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Orange Juice",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-07c577d96d8fdd9765b6": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433978175,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Strawberry_Jam_New_Transparent_PLA_2a3b6a54-b880-4c8a-bd27-256516c74a66.jpg?v=1793095639",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Strawberry Jam"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Strawberry Jam",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-fb8c45fe76df30a01066": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551434043711,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Grape_Jelly_New_Transparent_PLA.jpg?v=1779934962",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Grape Jelly"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Grape Jelly",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-66752528e44d5fbda91e": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551434109247,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Ocean_Haze_New_Transparent_PLA.jpg?v=1779934963",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Ocean Haze"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Ocean Haze",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-cba1fb674f76371a00d4": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433716031,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Lavender_Purple_983a1a3b-65ea-4b4f-bf10-b88865b19ab0.jpg?v=1793095242",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Lavender Purple"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Lavender Purple",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-8d60318920900b49df9b": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433617727,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/oak.jpg?v=1791445300",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Oak"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Oak",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-157e94dd9670d4f9e544": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551389282623,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_PLUS_V2_Midnight_Black.jpg?v=1778232055",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Midnight"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Midnight",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-fb72f0efc011c86b2a43": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433879871,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/grass_green_SUNLU_PLA_plus_refill_filament_1KG.jpg?v=1773214133",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Grass Green"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Grass Green",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-b2cf5a5f632121465343": {
       "priceUrl": "https://www.123-3d.co.uk/products/heygears-ultracraft-reflex-2-pro",
       "variantId": 60060132475144,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1031/6939/2904/files/Reflex2Pro-05.png?v=1797525825",
       "expectedProductTitle": "HeyGears UltraCraft Reflex 2 Pro",
-      "expectedVariantTitle": "Default Title"
+      "expectedVariantTitle": "Default Title",
+      "imageSourceUrl": "https://www.123-3d.co.uk/products/heygears-ultracraft-reflex-2-pro"
     },
     "candidate-5640101fff42d39c4a86": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433650495,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/yellow_f00038d5-2a33-4e15-b7d2-445fb357106b.jpg?v=1791445479",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Yellow"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Yellow",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-7be89659ffc0847d7350": {
       "priceUrl": "https://www.123-3d.co.uk/products/heygears-ultracraft-reflex-turbo",
       "variantId": 60052823277832,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1031/6939/2904/files/ReflexTurbo-03.jpg?v=1797513241",
       "expectedProductTitle": "HeyGears UltraCraft Reflex Turbo",
-      "expectedVariantTitle": "Default Title"
+      "expectedVariantTitle": "Default Title",
+      "imageSourceUrl": "https://www.123-3d.co.uk/products/heygears-ultracraft-reflex-turbo"
     },
     "candidate-c041bb4bf46446ee596a": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433781567,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Magenta_cdad7f5e-6aa1-4220-8083-7435c2bcd900.jpg?v=1793095243",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Magenta"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Magenta",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-119e7dcd6b781492560f": {
       "priceUrl": "https://www.123-3d.co.uk/products/heygears-ultracraft-reflex-rs-turbo",
       "variantId": 60051355369736,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1031/6939/2904/files/RSTurbo-03.jpg?v=1797503815",
       "expectedProductTitle": "HeyGears UltraCraft Reflex RS Turbo",
-      "expectedVariantTitle": "Default Title"
+      "expectedVariantTitle": "Default Title",
+      "imageSourceUrl": "https://www.123-3d.co.uk/products/heygears-ultracraft-reflex-rs-turbo"
     },
     "candidate-e24f88f7a64f1f145f6f": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551433945407,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/PLA_Vivid_Yellow_8c833c96-b7f8-4db7-bee8-c2b6d5e08002.jpg?v=1793095242",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Vivid Yellow"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Vivid Yellow",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-08514ac53abfae7aac90": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551434076479,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Mint_IceNew_Transparent_PLA.jpg?v=1779934963",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Mint Ice Transparent"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Mint Ice Transparent",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-13db4306efc4dd9304e9": {
       "priceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg",
       "variantId": 68551434142015,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0851/3159/1999/files/Mist_Black_New_Transparent_PLA.jpg?v=1779934963",
       "expectedProductTitle": "SUNLU Essential Basic Filament Collection – PLA, PLA+, PLA+ 2.0, PLA Meta, Matte, From Daily Printing to Professional Projects",
-      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Mist Black Transparent"
+      "expectedVariantTitle": "Essential Basic Filament Collection / PLA Refill 1KG / Mist Black Transparent",
+      "imageSourceUrl": "https://uk.store.sunlu.com/products/hot-sale-pla-serie-collection-pla-pla-pla-2-0-pla-meta-pla-matte-silk-pla-pla-wood-high-speed-pla-filament-1kg"
     },
     "candidate-c910c06b8e676b49485e": {
       "priceUrl": "https://uk.elegoo.com/products/elegoo-abs-like-resin-v-3-0",
       "variantId": 69372023111961,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/1KG_0dbb24df-eb1d-47a8-9bd1-678fe55aa877.jpg?v=1797583241",
       "expectedProductTitle": "ABS-Like Resin V3.0",
-      "expectedVariantTitle": "1 kg / #Yellow"
+      "expectedVariantTitle": "1 kg / #Yellow",
+      "imageSourceUrl": "https://uk.elegoo.com/products/elegoo-abs-like-resin-v-3-0"
     },
     "candidate-a9d1b501832505c32995": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371023129,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Black / Brown / Black"
+      "expectedVariantTitle": "Black / Brown / Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-eba315931f69c1c30f30": {
       "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
       "variantId": 54472805581113,
       "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE2Pro_4KG_PLA_8ff06b38-0a77-4c98-a0da-32a4a12dc295.jpg?v=1788773010",
       "expectedProductTitle": "Anycubic Kobra X",
-      "expectedVariantTitle": "Kobra X Combo (7 Colors) / 4KG PLA Special"
+      "expectedVariantTitle": "Kobra X Combo (7 Colors) / 4KG PLA Special",
+      "imageSourceUrl": "https://uk.anycubic3d.com/products/kobra-x"
     },
     "candidate-795a909fc78b6daa7514": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841866461465,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Translucent / #Clear Blue / #Black"
+      "expectedVariantTitle": "#Translucent / #Clear Blue / #Black",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
     },
     "candidate-f36f69b287cc5fafc257": {
       "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
       "variantId": 68842371055897,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
       "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
-      "expectedVariantTitle": "Black / Brown / White"
+      "expectedVariantTitle": "Black / Brown / White",
+      "imageSourceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg"
     },
     "candidate-2fa91f7d273bb8bba114": {
       "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
       "variantId": 68841866494233,
       "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
       "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
-      "expectedVariantTitle": "#Translucent / #Clear Blue / #Translucent"
+      "expectedVariantTitle": "#Translucent / #Clear Blue / #Translucent",
+      "imageSourceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle"
+    },
+    "candidate-c33c9ff0fcf64ea5aecd": {
+      "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
+      "variantId": 54472805876025,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE_2_Pro_2_11_4KG_PLA_4566403f-703d-4590-bab8-3651d847840b.jpg?v=1789714535",
+      "expectedProductTitle": "Anycubic Kobra X",
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PLA Special"
+    },
+    "candidate-802810dd23b42e350762": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842374856985,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Brown / Space Grey"
+    },
+    "candidate-13fc72608cf717b71cc8": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841867510041,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Mint Green / #Grey / #Maroon"
+    },
+    "candidate-fc6cef30cf6490a90805": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842374889753,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Red / Brown / Wood"
+    },
+    "candidate-6978c5796455cb98f7e6": {
+      "priceUrl": "https://uk.anycubic3d.com/products/kobra-x",
+      "variantId": 54472805712185,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/1010/7581/2665/files/KX_ACE2Pro_2_11_4KGPLA.jpg?v=1788773011",
+      "expectedProductTitle": "Anycubic Kobra X",
+      "expectedVariantTitle": "Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PLA+"
+    },
+    "candidate-d99ab7c1b6a245772d7f": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841868198169,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Mint Green / #White / #Grey"
+    },
+    "candidate-f6162c9bce2ff42eba41": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842374955289,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Purple / Black"
+    },
+    "candidate-4810bcbad3bb4a19ed04": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841868230937,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Mint Green / #White / #Black"
+    },
+    "candidate-418db3ea44834869ccd0": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842374988057,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Purple / White"
+    },
+    "candidate-e66610814e92a8adbd8d": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841868263705,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Mint Green / #White / #Translucent"
+    },
+    "candidate-6b30e887e2012524b72a": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842375020825,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Purple / Grey"
+    },
+    "candidate-ff43ef5122ac85f7da7c": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841868394777,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Mint Green / #White / #Maroon"
+    },
+    "candidate-2d1491cd4ddd8c65cff8": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842375053593,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Purple / Blue"
+    },
+    "candidate-0e69ce6a2387a0d2b92b": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841868787993,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Mint Green / #Clear Blue / #Grey"
+    },
+    "candidate-1a10ee2d4c52874460b8": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842375086361,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Purple / Red"
+    },
+    "candidate-ea86fb9190975935fc8a": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841868820761,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Mint Green / #Clear Blue / #Black"
+    },
+    "candidate-9fdfb319a064bb8b155e": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842375119129,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Purple / Space Grey"
+    },
+    "candidate-ff58d65824edb6541518": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841868853529,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Mint Green / #Clear Blue / #Translucent"
+    },
+    "candidate-929331d05641cbc8e357": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842375151897,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Purple / Wood"
+    },
+    "candidate-ab6d2bc3fc3eb6cc5bc8": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841868984601,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Mint Green / #Clear Blue / #Maroon"
+    },
+    "candidate-52d6437737421df72c20": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842375217433,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Translucent / Black"
+    },
+    "candidate-d0b581d761d08cf0e179": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841869377817,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Mint Green / #Smoky Black / #Grey"
+    },
+    "candidate-bc3e9fb020e0b176c680": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842375250201,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Translucent / White"
+    },
+    "candidate-a9c717b303094dffca02": {
+      "priceUrl": "https://uk.elegoo.com/products/saturn-4-ultra-16k-christmas-bundle",
+      "variantId": 68841869410585,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/S4U-Xmas.jpg?v=1795501749",
+      "expectedProductTitle": "Saturn 4 Ultra 16K Christmas Bundle",
+      "expectedVariantTitle": "#Mint Green / #Smoky Black / #Black"
+    },
+    "candidate-06d78f09b02729691a27": {
+      "priceUrl": "https://uk.elegoo.com/products/christmas-filament-custom-bundle-5kg",
+      "variantId": 68842375282969,
+      "imageUrl": "https://cdn.shopify.com/s/files/1/0766/1715/4841/files/FilamentXMASCustomBundle-5_1kg.jpg?v=1795503694",
+      "expectedProductTitle": "Christmas Custom Filament Bundle 5 kg",
+      "expectedVariantTitle": "Yellow / Translucent / Grey"
     }
   },
   "approvedProductDetails": {},

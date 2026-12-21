@@ -1936,5 +1936,17 @@ window.PRINTPROFIT_PRINTER_PRICES={
   "HeyGears UltraCraft Reflex RS Turbo": 915.0,
   "Anycubic Kobra X — Kobra X Combo (7 Colors) / 4KG PLA Special": 468.0,
   "Saturn 4 Ultra 16K Christmas Bundle — #Translucent / #Clear Blue / #Black": 444.96,
-  "Saturn 4 Ultra 16K Christmas Bundle — #Translucent / #Clear Blue / #Translucent": 444.96
+  "Saturn 4 Ultra 16K Christmas Bundle — #Translucent / #Clear Blue / #Translucent": 444.96,
+  "Anycubic Kobra X — Kobra X Combo + ACE 2 Pro*1 (11 Colors) / 4KG PLA Special": 654.0,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #Grey / #Maroon": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #White / #Grey": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #White / #Black": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #White / #Translucent": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #White / #Maroon": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #Clear Blue / #Grey": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #Clear Blue / #Black": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #Clear Blue / #Translucent": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #Clear Blue / #Maroon": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #Smoky Black / #Grey": 444.96,
+  "Saturn 4 Ultra 16K Christmas Bundle — #Mint Green / #Smoky Black / #Black": 444.96
 };

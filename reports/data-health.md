@@ -1,6 +1,6 @@
 # PrintProfit data health
 
-2026-12-20T03:55:45.999528+00:00
+2026-12-21T04:04:54.628536+00:00
 
 ## Attention needed
 - inpost: failed; last verified 2026-12-06
@@ -55,7 +55,7 @@
 | 3DGBIRE | 620 | 617 |
 | Bambu Lab UK | 234 | 234 |
 | Creality UK | 12 | 5 |
-| ELEGOO UK | 3258 | 3146 |
+| ELEGOO UK | 3281 | 3169 |
 | Amazon UK | 0 | 0 |
 | Prusa Research | 0 | 0 |
 | Subliblanks | 6 | 6 |
@@ -63,7 +63,7 @@
 | Additive-X | 13 | 10 |
 | Ooznest | 0 | 0 |
 | 3D FilaPrint | 0 | 0 |
-| Anycubic UK | 837 | 778 |
+| Anycubic UK | 839 | 780 |
 | QIDI UK Store | 123 | 106 |
 | Flashforge UK | 21 | 10 |
 | Sovol UK | 20 | 20 |
