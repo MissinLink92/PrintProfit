@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-21T04:04:54.628536+00:00",
+  "checkedAt": "2026-12-22T05:37:39.148290+00:00",
   "warnings": [
     "inpost: failed; last verified 2026-12-06",
     "royalmail-first: failed; last verified 2026-12-06",
@@ -112,11 +112,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 3281,
-      "verified": 3169,
+      "listed": 3303,
+      "verified": 3191,
       "categories": {
-        "printer": 1744,
-        "filament": 1139,
+        "printer": 1755,
+        "filament": 1150,
         "resin-material": 347,
         "accessory": 47,
         "equipment": 4
@@ -176,11 +176,11 @@
     },
     {
       "name": "Anycubic UK",
-      "listed": 839,
-      "verified": 780,
+      "listed": 841,
+      "verified": 782,
       "categories": {
         "filament": 487,
-        "printer": 168,
+        "printer": 170,
         "resin-material": 145,
         "accessory": 39
       }
@@ -196,11 +196,11 @@
     },
     {
       "name": "Flashforge UK",
-      "listed": 21,
+      "listed": 20,
       "verified": 10,
       "categories": {
         "printer": 6,
-        "filament": 15
+        "filament": 14
       }
     },
     {
@@ -261,7 +261,7 @@
   ],
   "manualVerifications": [],
   "exchangeRates": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "status": "verified",
     "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
