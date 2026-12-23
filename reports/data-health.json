@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-22T05:37:39.148290+00:00",
+  "checkedAt": "2026-12-23T04:55:47.990641+00:00",
   "warnings": [
     "inpost: failed; last verified 2026-12-06",
     "royalmail-first: failed; last verified 2026-12-06",
@@ -112,11 +112,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 3303,
-      "verified": 3191,
+      "listed": 3325,
+      "verified": 3213,
       "categories": {
-        "printer": 1755,
-        "filament": 1150,
+        "printer": 1766,
+        "filament": 1161,
         "resin-material": 347,
         "accessory": 47,
         "equipment": 4
@@ -144,13 +144,13 @@
     },
     {
       "name": "NSE Imports",
-      "listed": 484,
-      "verified": 472,
+      "listed": 482,
+      "verified": 470,
       "categories": {
         "filament": 432,
         "printer": 12,
         "equipment": 2,
-        "computer": 19,
+        "computer": 17,
         "accessory": 19
       }
     },
@@ -176,11 +176,11 @@
     },
     {
       "name": "Anycubic UK",
-      "listed": 841,
-      "verified": 782,
+      "listed": 837,
+      "verified": 778,
       "categories": {
-        "filament": 487,
-        "printer": 170,
+        "filament": 488,
+        "printer": 165,
         "resin-material": 145,
         "accessory": 39
       }
@@ -261,7 +261,7 @@
   ],
   "manualVerifications": [],
   "exchangeRates": {
-    "date": "2026-12-21",
+    "date": "2026-12-22",
     "status": "verified",
     "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
