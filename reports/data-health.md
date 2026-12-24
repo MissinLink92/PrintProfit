@@ -1,8 +1,9 @@
 # PrintProfit data health
 
-2026-12-23T04:55:47.990641+00:00
+2026-12-24T05:15:51.558861+00:00
 
 ## Attention needed
+- ofgem-suppliers: failed; last verified 2026-12-23
 - inpost: failed; last verified 2026-12-06
 - royalmail-first: failed; last verified 2026-12-06
 - royalmail-second: failed; last verified 2026-12-06
@@ -49,13 +50,13 @@
 | Retailer | Listings | Verified |
 |---|---:|---:|
 | 3DJake UK | 7 | 3 |
-| 3D Prima UK | 17 | 11 |
+| 3D Prima UK | 17 | 10 |
 | 123-3D UK | 1747 | 1658 |
 | iDig3Dprinting | 4 | 1 |
 | 3DGBIRE | 620 | 617 |
 | Bambu Lab UK | 234 | 234 |
 | Creality UK | 12 | 5 |
-| ELEGOO UK | 3325 | 3213 |
+| ELEGOO UK | 3326 | 3214 |
 | Amazon UK | 0 | 0 |
 | Prusa Research | 0 | 0 |
 | Subliblanks | 6 | 6 |
@@ -68,7 +69,7 @@
 | Flashforge UK | 20 | 10 |
 | Sovol UK | 20 | 20 |
 | Snapmaker UK | 1 | 0 |
-| SUNLU UK | 1868 | 477 |
+| SUNLU UK | 1850 | 477 |
 | Polymaker UK | 0 | 0 |
 | eSUN UK | 0 | 0 |
 | 3DQF UK | 0 | 0 |
