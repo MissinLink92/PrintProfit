@@ -1,7 +1,6 @@
 {
-  "checkedAt": "2026-12-24T05:15:51.558861+00:00",
+  "checkedAt": "2026-12-25T04:55:25.281234+00:00",
   "warnings": [
-    "ofgem-suppliers: failed; last verified 2026-12-23",
     "inpost: failed; last verified 2026-12-06",
     "royalmail-first: failed; last verified 2026-12-06",
     "royalmail-second: failed; last verified 2026-12-06",
@@ -55,7 +54,7 @@
     {
       "name": "3D Prima UK",
       "listed": 17,
-      "verified": 10,
+      "verified": 0,
       "categories": {
         "filament": 17
       }
@@ -113,11 +112,11 @@
     },
     {
       "name": "ELEGOO UK",
-      "listed": 3326,
-      "verified": 3214,
+      "listed": 3327,
+      "verified": 3215,
       "categories": {
         "printer": 1766,
-        "filament": 1162,
+        "filament": 1163,
         "resin-material": 347,
         "accessory": 47,
         "equipment": 4
@@ -262,7 +261,7 @@
   ],
   "manualVerifications": [],
   "exchangeRates": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "status": "verified",
     "sourceUrl": "https://www.ecb.europa.eu/stats/eurofxref/eurofxref-daily.xml"
   },
