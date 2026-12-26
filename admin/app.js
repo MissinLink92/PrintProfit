@@ -60,6 +60,15 @@ async function loadDashboard(){
   daily.append(row);
  }
  $('traffic-daily-note').textContent=t.available&&t.dailyAvailable?'Only dates with recorded analytics are shown. Daily visitor counts do not add up to unique visitors for the whole period.':'';
+ const info=t.insights||{};
+ const eventNames={calculate_results:'Calculate results',calculator_stage_view:'Calculator stage views',project_save:'Project saves',navigation_click:'Tracked navigation clicks',file_selected:'Files selected'};
+ const labels={new:'New',returning:'Returning',desktop:'Desktop',mobile:'Mobile',tablet:'Tablet'};
+ for(const [id,key] of [['insight-visitor-types','visitorTypes'],['insight-devices','devices'],['insight-channels','channels'],['insight-pages','pages'],['insight-events','events']]){
+  const list=$(id);list.replaceChildren();const items=Array.isArray(info[key])?info[key]:[];
+  if(!t.available||!t.insightsAvailable||!items.length){const li=document.createElement('li');li.textContent=!t.available||!t.insightsAvailable?'Not available':'No data recorded';list.append(li);continue;}
+  for(const item of items){const li=document.createElement('li'),label=document.createElement('span'),value=document.createElement('strong');label.textContent=eventNames[item.label]||labels[item.label]||item.label;value.textContent=Number(item.count).toLocaleString('en-GB');li.append(label,value);list.append(li);}
+ }
+ $('insight-note').textContent=t.available&&t.insightsAvailable?'Feature activity counts recorded events, not individual people. Some visits may have unknown sources.':'Additional analytics are temporarily unavailable.';
  health('health-ga4',t.available?'Connected':'Needs setup',t.available?'ok':'warn');
  health('health-affiliate','Not connected','unavailable');
  $('dashboard-message').textContent='Affiliate earnings will appear after a trustworthy partner report is connected.';
